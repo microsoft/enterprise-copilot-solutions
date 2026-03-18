@@ -3,6 +3,9 @@ layout: sample
 title: Google ADK + Copilot Studio Delegated Auth
 category: For Your Employees
 category_url: /for-your-employees/
+summary: An ADK orchestrator agent that calls a Copilot Studio agent with delegated user authentication via Entra ID OAuth2 and the M365 Agents SDK.
+tech: Python
+order: 2
 ---
 
 # Google ADK + Copilot Studio Delegated Auth

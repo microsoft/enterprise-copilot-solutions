@@ -8,4 +8,21 @@ layout: default
   <p>{{ page.description }}</p>
 </div>
 
+{% assign samples = site.pages | where: "layout", "sample" | where: "category", page.title | sort: "order" %}
+
+{% if samples.size > 0 %}
+  {% for sample in samples %}
+  <a href="{{ sample.url | relative_url }}" class="sample-card">
+    <h3>{{ sample.title }}</h3>
+    <p>{{ sample.tech }} &middot; {{ sample.summary }}</p>
+  </a>
+  {% endfor %}
+{% else %}
+  <div class="tile" style="text-align:center; padding:3rem; cursor:default;">
+    <div class="tile-icon">&#x1F6A7;</div>
+    <h3>Coming Soon</h3>
+    <p>Samples for this category are in development. Check back soon or watch the repo for updates.</p>
+  </div>
+{% endif %}
+
 {{ content }}

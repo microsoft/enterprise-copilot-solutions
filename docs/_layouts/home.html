@@ -6,4 +6,24 @@ layout: default
   <p>{{ page.subtitle }}</p>
 </div>
 
+{% assign categories = site.pages | where: "layout", "category" | sort: "order" %}
+
+<div class="tile-grid">
+  {% for cat in categories %}
+  <a href="{{ cat.url | relative_url }}" class="tile">
+    <div class="tile-icon">{{ cat.icon }}</div>
+    <h3>{{ cat.title }}</h3>
+    <p>{{ cat.description }}</p>
+    {% assign count = site.pages | where: "layout", "sample" | where: "category", cat.title | size %}
+    <div class="tile-arrow">
+      {% if count > 0 %}
+        {{ count }} sample{% if count != 1 %}s{% endif %} &rarr;
+      {% else %}
+        Coming soon
+      {% endif %}
+    </div>
+  </a>
+  {% endfor %}
+</div>
+
 {{ content }}

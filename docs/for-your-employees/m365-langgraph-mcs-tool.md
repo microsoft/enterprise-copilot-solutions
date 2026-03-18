@@ -3,6 +3,9 @@ layout: sample
 title: M365 Agents SDK + LangGraph + Copilot Studio Tool
 category: For Your Employees
 category_url: /for-your-employees/
+summary: A custom engine agent deployed to M365 Copilot that uses LangGraph for orchestration and calls a Copilot Studio agent as a tool, with full SSO and streaming.
+tech: TypeScript
+order: 1
 ---
 
 # M365 Agents SDK + LangGraph + Copilot Studio Tool
