@@ -2,7 +2,7 @@
 
 Production-ready samples for building enterprise agents with **Microsoft Copilot Studio** and the **M365 Agents SDK** using pro-code patterns.
 
-**[Browse the docs site](https://turbo-adventure-1qkg5n5.pages.github.io/)**
+**[Browse the docs site](https://turbo-adventure-1qkg5n5.pages.github.io/copilot-enterprise-agents-procode/)**
 
 ## Samples
 
@@ -47,7 +47,7 @@ pwsh docs/tools/install.ps1   # Install Ruby, Bundler, gems
 pwsh docs/tools/run.ps1        # Jekyll serve with live reload
 ```
 
-Open [http://127.0.0.1:4000/](http://127.0.0.1:4000/).
+Open [http://127.0.0.1:4000/copilot-enterprise-agents-procode/](http://127.0.0.1:4000/copilot-enterprise-agents-procode/).
 
 ## Contributing
 
