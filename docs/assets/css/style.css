@@ -222,6 +222,30 @@ a.badge-link:hover {
 .sample-detail li { margin-bottom: .35rem; }
 .sample-detail p  { margin-bottom: .75rem; }
 
+/* ── Tables ───────────────────────────────────────────────── */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  font-size: .875rem;
+}
+th, td {
+  text-align: left;
+  padding: .6rem .85rem;
+  border: 1px solid var(--border);
+}
+th {
+  background: var(--bg-surface);
+  color: var(--accent-cyan);
+  font-weight: 600;
+  font-size: .8rem;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+td { color: var(--text); }
+tr:nth-child(even) td { background: rgba(22, 27, 34, .5); }
+tr:hover td { background: rgba(88, 166, 255, .04); }
+
 /* ── Code Blocks ──────────────────────────────────────────── */
 pre {
   background: var(--bg-surface);
