@@ -6,20 +6,18 @@ category_url: /for-your-employees/
 summary: An ADK orchestrator agent that calls a Copilot Studio agent with delegated user authentication via Entra ID OAuth2 and the M365 Agents SDK.
 tech: Python
 order: 2
+tags:
+  - Python
+  - Google ADK
+  - Gemini 2.5 Flash
+  - Copilot Studio
+  - M365 Agents SDK
+  - Entra ID OAuth2
 ---
 
 # Google ADK + Copilot Studio Delegated Auth
 
 A **Google ADK** orchestrator agent that calls a **Copilot Studio** agent using delegated user authentication via Entra ID OAuth2 and the **M365 Agents SDK** for Python.
-
-<div class="badges">
-  <span class="badge">Python</span>
-  <span class="badge">Google ADK</span>
-  <span class="badge">Gemini 2.5 Flash</span>
-  <span class="badge">Copilot Studio</span>
-  <span class="badge">M365 Agents SDK</span>
-  <span class="badge">Entra ID OAuth2</span>
-</div>
 
 ## Architecture
 

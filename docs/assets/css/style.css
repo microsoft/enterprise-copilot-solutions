@@ -170,6 +170,29 @@ img { max-width: 100%; }
   font-family: var(--font-mono);
   color: var(--accent-cyan);
 }
+a.badge-link {
+  text-decoration: none;
+  color: var(--accent-cyan);
+  transition: border-color .2s, background .2s, color .2s;
+  cursor: pointer;
+}
+a.badge-link:hover {
+  border-color: var(--accent-cyan);
+  background: rgba(88, 166, 255, .1);
+  color: #79c0ff;
+}
+
+/* ── Tag Sections ─────────────────────────────────────────── */
+.tag-section { margin-bottom: 2.5rem; }
+.tag-section h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--accent-cyan);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: .35rem;
+  margin-bottom: .75rem;
+  scroll-margin-top: 4rem;
+}
 
 /* ── Sample Detail ────────────────────────────────────────── */
 .sample-detail h1 {

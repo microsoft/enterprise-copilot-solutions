@@ -1,0 +1,49 @@
+---
+layout: default
+title: Tags
+---
+
+<a href="{{ '/' | relative_url }}" class="back-link">&larr; Back to Home</a>
+
+<div class="category-header">
+  <h1>Browse by Tag</h1>
+  <p>All samples grouped by technology and capability.</p>
+</div>
+
+{% comment %} Collect every unique tag across all sample pages {% endcomment %}
+{% assign all_tags = "" | split: "" %}
+{% assign samples = site.pages | where: "layout", "sample" %}
+{% for sample in samples %}
+  {% for tag in sample.tags %}
+    {% unless all_tags contains tag %}
+      {% assign all_tags = all_tags | push: tag %}
+    {% endunless %}
+  {% endfor %}
+{% endfor %}
+{% assign all_tags = all_tags | sort %}
+
+{% comment %} Tag cloud at the top {% endcomment %}
+<div class="badges" style="margin-bottom: 2rem;">
+  {% for tag in all_tags %}
+    {% assign count = 0 %}
+    {% for sample in samples %}
+      {% if sample.tags contains tag %}{% assign count = count | plus: 1 %}{% endif %}
+    {% endfor %}
+    <a href="#{{ tag | slugify }}" class="badge badge-link">{{ tag }} ({{ count }})</a>
+  {% endfor %}
+</div>
+
+{% comment %} Per-tag sections {% endcomment %}
+{% for tag in all_tags %}
+<div class="tag-section" id="{{ tag | slugify }}">
+  <h2>{{ tag }}</h2>
+  {% for sample in samples %}
+    {% if sample.tags contains tag %}
+    <a href="{{ sample.url | relative_url }}" class="sample-card">
+      <h3>{{ sample.title }}</h3>
+      <p>{{ sample.tech }} &middot; {{ sample.summary }}</p>
+    </a>
+    {% endif %}
+  {% endfor %}
+</div>
+{% endfor %}

@@ -6,20 +6,18 @@ category_url: /for-your-employees/
 summary: A custom engine agent deployed to M365 Copilot that uses LangGraph for orchestration and calls a Copilot Studio agent as a tool, with full SSO and streaming.
 tech: TypeScript
 order: 1
+tags:
+  - TypeScript
+  - M365 Agents SDK
+  - LangGraph
+  - Azure OpenAI
+  - Copilot Studio
+  - SSO
 ---
 
 # M365 Agents SDK + LangGraph + Copilot Studio Tool
 
 A custom engine agent deployed to M365 Copilot and Teams that uses **LangGraph** for orchestration and calls a **Copilot Studio agent as a tool** — with full SSO and streaming.
-
-<div class="badges">
-  <span class="badge">TypeScript</span>
-  <span class="badge">M365 Agents SDK</span>
-  <span class="badge">LangGraph</span>
-  <span class="badge">Azure OpenAI</span>
-  <span class="badge">Copilot Studio</span>
-  <span class="badge">SSO</span>
-</div>
 
 ## Architecture
 
