@@ -1,0 +1,21 @@
+title: Copilot Enterprise Agents — Pro-Code Patterns
+description: Enterprise pro-code patterns for Microsoft Copilot Studio and M365 Agents
+baseurl: /copilot-enterprise-agents-procode
+url: https://microsoft.github.io
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

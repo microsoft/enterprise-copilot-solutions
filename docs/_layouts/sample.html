@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<div class="breadcrumb">
+  <a href="{{ '/' | relative_url }}">Home</a>
+  <span>/</span>
+  <a href="{{ page.category_url | relative_url }}">{{ page.category }}</a>
+  <span>/</span>
+  {{ page.title }}
+</div>
+
+<div class="sample-detail">
+  {{ content }}
+</div>

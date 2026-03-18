@@ -1,18 +1,57 @@
-# Project
+# Copilot Enterprise Agents — Pro-Code Patterns
 
-> This repo has been populated by an initial template to help get you started. Please
-> make sure to update the content to build a great experience for community-building.
+Production-ready samples for building enterprise agents with **Microsoft Copilot Studio** and the **M365 Agents SDK** using pro-code patterns.
 
-As the maintainer of this project, please make a few updates:
+**[Browse the docs site](https://microsoft.github.io/copilot-enterprise-agents-procode/)**
 
-- Improving this README.MD file to provide a great experience
-- Updating SUPPORT.MD with content about this project's support experience
-- Understanding the security reporting process in SECURITY.MD
-- Remove this section from the README
+## Samples
+
+### For Your Employees
+
+| Sample | Stack | Description |
+|--------|-------|-------------|
+| [M365 + LangGraph + MCS Tool](samples/m365-langgraph-mcs-tool/) | TypeScript, LangGraph, Azure OpenAI | Custom engine agent in M365 Copilot that uses LangGraph for orchestration and calls a Copilot Studio agent as a tool, with SSO and streaming |
+| [ADK + MCS Delegated Auth](samples/adk-mcs-delegated-auth/) | Python, Google ADK, Gemini | ADK orchestrator that calls a Copilot Studio agent with delegated user auth via Entra ID OAuth2 |
+
+### For Your Customers
+
+Coming soon.
+
+## Repository Structure
+
+```
+├── docs/                   # GitHub Pages site (Jekyll)
+│   ├── _layouts/           # Custom dark + neon theme
+│   ├── for-your-employees/ # Employee scenario docs
+│   ├── for-your-customers/ # Customer scenario docs (coming soon)
+│   └── tools/              # Install & run scripts
+├── samples/
+│   ├── m365-langgraph-mcs-tool/    # Sample 1 source code
+│   └── adk-mcs-delegated-auth/     # Sample 2 source code
+└── README.md
+```
+
+## Local Development (Docs Site)
+
+### macOS / Linux
+
+```bash
+bash docs/tools/install.sh   # Install Ruby, Bundler, gems
+bash docs/tools/run.sh        # Jekyll serve with live reload
+```
+
+### Windows (PowerShell)
+
+```powershell
+pwsh docs/tools/install.ps1   # Install Ruby, Bundler, gems
+pwsh docs/tools/run.ps1        # Jekyll serve with live reload
+```
+
+Open [http://127.0.0.1:4000/copilot-enterprise-agents-procode/](http://127.0.0.1:4000/copilot-enterprise-agents-procode/).
 
 ## Contributing
 
-This project welcomes contributions and suggestions.  Most contributions require you to agree to a
+This project welcomes contributions and suggestions. Most contributions require you to agree to a
 Contributor License Agreement (CLA) declaring that you have the right to, and actually do, grant us
 the rights to use your contribution. For details, visit [Contributor License Agreements](https://cla.opensource.microsoft.com).
 
