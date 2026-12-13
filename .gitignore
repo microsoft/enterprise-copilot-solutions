@@ -1,4 +1,6 @@
-# Jekyll build artifacts
+# Documentation build artifacts
+docs/dist/
+docs/.astro/
 docs/_site/
 docs/.jekyll-cache/
 docs/.jekyll-metadata

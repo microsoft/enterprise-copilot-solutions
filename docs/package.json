@@ -1,0 +1,24 @@
+{
+  "name": "enterprise-copilot-solutions-docs",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1 --port 4000",
+    "check": "astro check",
+    "test": "node --experimental-strip-types --test scripts/search.test.mjs",
+    "build": "astro build && node scripts/check-site.mjs",
+    "preview": "astro preview --host 127.0.0.1 --port 4000"
+  },
+  "dependencies": {
+    "@astrojs/markdown-remark": "^7.3.10",
+    "astro": "^7.4.14",
+    "mermaid": "^12.4.1"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "typescript": "~5.9.3"
+  }
+}
