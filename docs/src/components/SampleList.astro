@@ -1,0 +1,33 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { sitePath, tagId } from "../lib/site";
+
+interface Props {
+  samples: CollectionEntry<"samples">[];
+}
+
+const { samples } = Astro.props;
+---
+
+<ul id="sample-list" class="sample-list">
+  {samples.map((sample) => (
+    <li class="sample-row" data-search={[sample.data.title, sample.data.summary, sample.data.language, ...sample.data.tags].join(" ")}>
+      <div class="sample-description">
+        <h2><a href={sitePath(`samples/${sample.id}/`)}>{sample.data.title}</a></h2>
+        <p>{sample.data.summary}</p>
+        <div class="sample-actions">
+          <a href={sitePath(`samples/${sample.id}/`)}>Read guide<span class="sr-only">: {sample.data.title}</span></a>
+          <a href={sample.data.source}>Source code<span class="sr-only">: {sample.data.title}</span></a>
+        </div>
+      </div>
+      <div class="sample-meta">
+        <p class="sample-language">{sample.data.language}</p>
+        <ul class="tags" aria-label={`Tags for ${sample.data.title}`}>
+          {sample.data.tags.filter((tag) => tag !== sample.data.language).map((tag) => (
+            <li><a href={`${sitePath("tags/")}#${tagId(tag)}`}>{tag}</a></li>
+          ))}
+        </ul>
+      </div>
+    </li>
+  ))}
+</ul>

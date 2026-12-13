@@ -1,0 +1,29 @@
+---
+import SiteLayout from "../../layouts/SiteLayout.astro";
+import { getSamples, sitePath, tagId } from "../../lib/site";
+
+const samples = await getSamples();
+const tags = [...new Set(samples.flatMap((sample) => sample.data.tags))].sort();
+---
+
+<SiteLayout title="Tags" description="Browse enterprise agent samples by capability, framework, language, and integration." section="tags">
+  <header class="page-intro">
+    <h1>Browse by tag</h1>
+    <p>Explore sample capabilities, languages, frameworks, and integrations.</p>
+  </header>
+  <ul class="tags tag-index" aria-label="Tags">
+    {tags.map((tag) => <li><a href={`#${tagId(tag)}`}>{tag}</a></li>)}
+  </ul>
+  <div class="tag-groups">
+    {tags.map((tag) => (
+      <section class="tag-group" aria-labelledby={tagId(tag)}>
+        <h2 id={tagId(tag)}>{tag}</h2>
+        <ul>
+          {samples.filter((sample) => sample.data.tags.includes(tag)).map((sample) => (
+            <li><a href={sitePath(`samples/${sample.id}/`)}>{sample.data.title}</a></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</SiteLayout>
