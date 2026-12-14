@@ -46,6 +46,12 @@ Add guides in `docs/samples/`. Frontmatter defines `title`, `summary`, `language
 
 Use fenced `mermaid` blocks for diagrams; the theme loads the pinned Mermaid library from jsDelivr. Without JavaScript or CDN access, the diagram source remains readable. Just the Docs searches page content locally in the browser; it does not send queries to a service. The complete catalog, sidebar links, and tag index remain available without JavaScript.
 
+### Site icon
+
+The header uses Microsoft's **People Team** Fluent system icon to represent collaboration, not the Microsoft 365 product logo or app icon. The SVG is unmodified from [Fluent UI System Icons, revision `e4d15eae757a9b04c9b22186c0b1806f7a7134cc`](https://github.com/microsoft/fluentui-system-icons/blob/e4d15eae757a9b04c9b22186c0b1806f7a7134cc/assets/People%20Team/SVG/ic_fluent_people_team_32_color.svg), used under the [MIT license](docs/assets/images/fluentui-icons-LICENSE.txt). Keep that license with the asset.
+
+[Microsoft's icon guidance](https://fluent2.microsoft.design/iconography) permits MIT-licensed system icons. This does not grant rights to Microsoft 365 brand marks: the [Microsoft 365 trademark guidelines](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mscle/documents/presentations/Microsoft_365_trademark_guidelines_2024_.pdf) require a trademark-use license for the product logo/app icons and distinguish app icons from logos. Do not substitute a product mark for the site icon without confirming authorization for that use.
+
 ### GitHub Pages deployment
 
 The **Documentation site** workflow builds Jekyll and checks generated pages for pull requests, then builds and deploys `main` to GitHub Pages. In **Settings > Pages > Build and deployment**, select **GitHub Actions** as the source if it is not already selected. The workflow uses the locked gems and uploads `docs/_site`; branch-based Pages publishing is not the supported build path.

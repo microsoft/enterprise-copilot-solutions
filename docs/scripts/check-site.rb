@@ -41,6 +41,11 @@ pages.each do |file, document|
   check(document.css("h1").size == 1, "Expected one page heading in #{file}")
   check(!document.to_html.match?(/turbo-adventure-1qkg5n5|copilot-enterprise-agents-procode/),
         "Stale host or repository in #{file}")
+  unless file.to_s.include?("/for-your-")
+    title = document.at_css(".site-title")
+    check(title&.text&.strip == config.fetch("title"), "Missing readable site title in #{file}")
+    check(title.at_css('img[alt=""]'), "Header icon must not duplicate the title for screen readers in #{file}")
+  end
   document.css("[href], [src]").each do |node|
     %w[href src].each do |attribute|
       check_local_link.call(node[attribute], file) if node[attribute]
@@ -103,4 +108,6 @@ end
 
 check(!output.join("Gemfile").exist? && !output.join("scripts").exist?,
       "Development files leaked into the published site")
+check(output.join("assets/images/fluentui-icons-LICENSE.txt").file?,
+      "Missing distributed Fluent icon license")
 puts "Checked #{pages.size} pages: local links, fragments, headings, navigation, search, Mermaid, and legacy redirects."

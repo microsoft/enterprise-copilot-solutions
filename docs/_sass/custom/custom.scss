@@ -1,0 +1,8 @@
+.site-title {
+  gap: 0.75rem;
+  @include fs-5;
+}
+
+.site-title-icon {
+  flex: 0 0 32px;
+}
