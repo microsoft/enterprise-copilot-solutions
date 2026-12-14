@@ -1,17 +1,3 @@
-.site-header {
-  height: auto;
-  max-height: none;
-}
-
 .site-title {
-  flex-direction: column;
-  align-items: flex-start;
   @include fs-5;
-}
-
-.site-title-logo {
-  width: 100%;
-  max-width: 200px;
-  height: auto;
-  padding: 2px;
 }

@@ -46,14 +46,6 @@ Add guides in `docs/samples/`. Frontmatter defines `title`, `summary`, `language
 
 Use fenced `mermaid` blocks for diagrams; the theme loads the pinned Mermaid library from jsDelivr. Without JavaScript or CDN access, the diagram source remains readable. Just the Docs searches page content locally in the browser; it does not send queries to a service. The complete catalog, sidebar links, and tag index remain available without JavaScript.
 
-### Site branding
-
-The header uses the official full-color, horizontal **Microsoft 365** logo, with authorization confirmed for this Microsoft documentation site. It is the product logo, not an app-launch icon or a newly constructed lockup. The readable site title remains separate below it.
-
-The asset was extracted losslessly from the complete embedded positive-logo image on page 4 of the [June 2026 Microsoft 365 trademark guidelines](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mscle/documents/presentations/FY27_Microsoft_365_trademark_guidelines.pdf) (image XObject 1239). Its original 1260 x 464 pixels, colors, alpha channel, proportions, and surrounding clear space are preserved in PNG form, with no cropping or redrawing. The header scales the entire image proportionally and adds padding so clear space is at least the symbol height on every side. The gray logotype sits on the theme's light background.
-
-The logo remains Microsoft's proprietary brand asset, not MIT-licensed artwork; see the [asset notice](docs/assets/images/microsoft-365-logo.NOTICE.txt). Authorization for this site does not grant downstream users permission to reuse the mark. Follow the published guidelines and do not recolor, crop, animate, rearrange, or combine it into another logo.
-
 ### GitHub Pages deployment
 
 The **Documentation site** workflow builds Jekyll and checks generated pages for pull requests, then builds and deploys `main` to GitHub Pages. In **Settings > Pages > Build and deployment**, select **GitHub Actions** as the source if it is not already selected. The workflow uses the locked gems and uploads `docs/_site`; branch-based Pages publishing is not the supported build path.
