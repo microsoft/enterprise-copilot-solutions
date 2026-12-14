@@ -1,0 +1,14 @@
+Microsoft 365 logo
+Copyright Microsoft Corporation. All rights reserved.
+
+Used with authorization for this Microsoft documentation site.
+This proprietary brand asset is not covered by the repository's MIT license.
+Its presence here does not grant permission to reuse Microsoft trademarks.
+
+Source: Microsoft 365 Trademark Guidelines, June 2026, page 4,
+complete embedded positive-logo image (PDF image XObject 1239).
+https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mscle/documents/presentations/FY27_Microsoft_365_trademark_guidelines.pdf
+
+The PNG preserves the complete original 1260 x 464 image pixels, palette
+colors, alpha channel, and surrounding clear space. It was extracted
+losslessly, not redrawn, cropped, or recolored.

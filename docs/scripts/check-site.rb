@@ -44,7 +44,7 @@ pages.each do |file, document|
   unless file.to_s.include?("/for-your-")
     title = document.at_css(".site-title")
     check(title&.text&.strip == config.fetch("title"), "Missing readable site title in #{file}")
-    check(title.at_css('img[alt=""]'), "Header icon must not duplicate the title for screen readers in #{file}")
+    check(title.at_css('img[alt="Microsoft 365"]'), "Missing accessible Microsoft 365 logo in #{file}")
   end
   document.css("[href], [src]").each do |node|
     %w[href src].each do |attribute|
@@ -108,6 +108,6 @@ end
 
 check(!output.join("Gemfile").exist? && !output.join("scripts").exist?,
       "Development files leaked into the published site")
-check(output.join("assets/images/fluentui-icons-LICENSE.txt").file?,
-      "Missing distributed Fluent icon license")
+check(output.join("assets/images/microsoft-365-logo.NOTICE.txt").file?,
+      "Missing distributed Microsoft 365 logo notice")
 puts "Checked #{pages.size} pages: local links, fragments, headings, navigation, search, Mermaid, and legacy redirects."
