@@ -14,11 +14,11 @@ Working examples for building enterprise agents, with implementation guides and 
 ## Repository Structure
 
 ```
-├── docs/                   # Static Astro site for GitHub Pages
-│   ├── src/content/samples/ # Markdown guides and sample metadata
-│   ├── src/layouts/         # Shared site layout
-│   ├── src/pages/           # Catalog, guides, tags, legacy redirects
-│   └── src/styles/          # System-driven light and dark styling
+├── docs/                   # Just the Docs (Jekyll) site for GitHub Pages
+│   ├── _config.yml         # Theme, search, navigation, and Pages base path
+│   ├── samples/            # Markdown guides and sample metadata
+│   ├── index.md            # Sample catalog
+│   └── tags.md             # Generated tag index
 ├── samples/
 │   ├── m365-langgraph-mcs-tool/    # Sample 1 source code
 │   └── adk-mcs-delegated-auth/     # Sample 2 source code
@@ -27,34 +27,32 @@ Working examples for building enterprise agents, with implementation guides and 
 
 ## Local Development (Docs Site)
 
-Use Node.js **22.23.4 or newer**. From the repository root, on macOS, Linux, or Windows:
+Use Ruby **3.2 or newer** with Bundler (on Windows, use RubyInstaller with Devkit or WSL). No Node.js tooling is required for the docs. From the repository root:
 
 ```sh
 cd docs
-npm ci
-npm run dev
+bundle install
+bundle exec jekyll serve --host 127.0.0.1 --port 4000
 ```
 
-Open [http://127.0.0.1:4000/enterprise-copilot-solutions/](http://127.0.0.1:4000/enterprise-copilot-solutions/). The site follows your operating system's light or dark appearance.
+Open [http://127.0.0.1:4000/enterprise-copilot-solutions/](http://127.0.0.1:4000/enterprise-copilot-solutions/). The site uses the standard Just the Docs light layout, sidebar navigation, and full-text search.
 
 ```sh
-npm run check    # Check Astro templates, TypeScript, and content
-npm test         # Check catalog search matching
-npm run build    # Build static pages and check local links and redirects
-npm run preview  # Serve the production build on port 4000
+bundle exec jekyll build --trace       # Build static pages into docs/_site
+bundle exec ruby scripts/check-site.rb # Check links, fragments, search, and redirects
 ```
 
-Add guides in `docs/src/content/samples/`. Frontmatter defines the title, summary, language, tags, display order, and source URL. Tags can describe capabilities and scenarios as well as technologies. Set an optional `architecture` URL only when a matching Learn article exists. Use fenced `mermaid` blocks for diagrams. The catalog and tag index are generated from the collection.
+Add guides in `docs/samples/`. Frontmatter defines `title`, `summary`, `language`, `tags`, `nav_order`, `permalink`, and `source`. Set `permalink` to `/samples/<slug>/` and include one H1 in the Markdown body. The default configuration makes guides children of **Samples** in the sidebar. The catalog and tag index are generated from these pages. Tags can describe capabilities and scenarios as well as technologies.
 
-Catalog search filters sample titles, descriptions, languages, and tags locally in the browser. Search is case-insensitive, and every space-separated term must match. No search query is sent to a service. Without JavaScript, the complete catalog and tag index remain available.
+Use fenced `mermaid` blocks for diagrams; the theme loads the pinned Mermaid library from jsDelivr. Without JavaScript or CDN access, the diagram source remains readable. Just the Docs searches page content locally in the browser; it does not send queries to a service. The complete catalog, sidebar links, and tag index remain available without JavaScript.
 
 ### GitHub Pages deployment
 
-The documentation workflow checks pull requests and builds and deploys `main` to GitHub Pages. **For the Astro cutover, a repository administrator must change Settings > Pages > Build and deployment > Source to GitHub Actions.** The previous `main:/docs` Jekyll publishing mode cannot build Astro. Until that setting is switched and the workflow deploys successfully, the public site remains the previous deployment.
+The **Documentation site** workflow builds Jekyll and checks generated pages for pull requests, then builds and deploys `main` to GitHub Pages. In **Settings > Pages > Build and deployment**, select **GitHub Actions** as the source if it is not already selected. The workflow uses the locked gems and uploads `docs/_site`; branch-based Pages publishing is not the supported build path.
 
 The workflow does not change repository settings. After merging and switching the Pages source, run **Documentation site** from the Actions tab on `main` if a new deployment is needed.
 
-Astro is configured for `https://microsoft.github.io/enterprise-copilot-solutions/`, including the project path during local development. The old employee/customer landing URLs redirect to the catalog; previously published guide URLs redirect to the new sample pages. Redirects preserve query strings and heading fragments in browsers with JavaScript, and provide a fallback link without it.
+Jekyll is configured for `https://microsoft.github.io/enterprise-copilot-solutions/`, including the project path during local development. Existing `/samples/<slug>/` guide URLs and `/tags/` remain unchanged. The old employee/customer landing URLs redirect to the catalog; legacy `/for-your-employees/<slug>.html` guide URLs redirect to their sample pages. Redirects preserve query strings and heading fragments in browsers with JavaScript, and provide a fallback link without it. Keep redirect pages excluded from navigation and search.
 
 ## Contributing
 
