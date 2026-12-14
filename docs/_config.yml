@@ -1,0 +1,42 @@
+title: Microsoft Copilot agent samples
+description: Working examples for building enterprise agents, with implementation guides and source code.
+url: https://microsoft.github.io
+baseurl: /enterprise-copilot-solutions
+theme: just-the-docs
+permalink: pretty
+
+search_enabled: true
+heading_anchors: true
+color_scheme: light
+favicon_ico: /favicon.svg
+
+mermaid:
+  version: "11.12.2"
+
+aux_links:
+  Source on GitHub:
+    - https://github.com/microsoft/enterprise-copilot-solutions
+
+gh_edit_link: true
+gh_edit_link_text: Edit this page on GitHub
+gh_edit_repository: https://github.com/microsoft/enterprise-copilot-solutions
+gh_edit_branch: main
+gh_edit_source: docs
+gh_edit_view_mode: edit
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+  - scope:
+      path: samples
+    values:
+      parent: Samples
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - scripts
+  - vendor
+  - node_modules

@@ -2,7 +2,8 @@
 title: M365 Agents SDK + LangGraph + Copilot Studio Tool
 summary: A custom engine agent deployed to M365 Copilot that uses LangGraph for orchestration and calls a Copilot Studio agent as a tool, with full SSO and streaming.
 language: TypeScript
-order: 1
+nav_order: 1
+permalink: /samples/m365-langgraph-mcs-tool/
 source: https://github.com/microsoft/enterprise-copilot-solutions/tree/main/samples/m365-langgraph-mcs-tool
 tags:
   - TypeScript

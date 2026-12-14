@@ -2,7 +2,8 @@
 title: Google ADK + Copilot Studio Delegated Auth
 summary: An ADK orchestrator agent that calls a Copilot Studio agent with delegated user authentication via Entra ID OAuth2 and the M365 Agents SDK.
 language: Python
-order: 2
+nav_order: 2
+permalink: /samples/adk-mcs-delegated-auth/
 source: https://github.com/microsoft/enterprise-copilot-solutions/tree/main/samples/adk-mcs-delegated-auth
 tags:
   - Python
