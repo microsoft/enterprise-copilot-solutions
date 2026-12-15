@@ -9,3 +9,4 @@ output/
 *.cache
 .token-cache*.json
 *.local.*
+logs/

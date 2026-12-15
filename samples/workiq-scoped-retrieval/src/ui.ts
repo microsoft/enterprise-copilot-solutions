@@ -17,7 +17,7 @@ export class Console {
   private timer?: NodeJS.Timeout;
   private names = new Map<string, string>();
 
-  constructor(private readonly scope: Scope, private readonly debug = false) {}
+  constructor(private readonly scope: Scope | undefined, private readonly debug = false) {}
 
   readonly event = (event: AgentEvent) => {
     this.stop();
@@ -53,10 +53,10 @@ export class Console {
   }
 }
 
-function summary(event: Extract<AgentEvent, { type: "tool_call" }>, scope: Scope): string {
+function summary(event: Extract<AgentEvent, { type: "tool_call" }>, scope: Scope | undefined): string {
   const { name, args } = event;
   if (name === "retrieve") {
-    const outside = retrieveInScope(args, scope) ? "" : ` ${yellow("(not limited to the configured scope)")}`;
+    const outside = !scope || retrieveInScope(args, scope) ? "" : ` ${yellow("(not limited to the configured scope)")}`;
     return dim(`  query=${JSON.stringify(String(args.query ?? "")).slice(0, 120)}`) + outside;
   }
   if (name === "call_function") return dim(`  ${String(args.functionUrl)}`);

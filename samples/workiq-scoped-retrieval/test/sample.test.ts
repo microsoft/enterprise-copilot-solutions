@@ -1,12 +1,15 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { spawnSync } from "node:child_process";
-import { readFile } from "node:fs/promises";
+import { mkdtemp, readFile, rm, stat } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { AIMessage, ToolMessage, type BaseMessage } from "@langchain/core/messages";
 import { tool } from "@langchain/core/tools";
 import { z } from "zod";
 import { canonicalUrl, inScope, positiveInteger, retrieveInScope, selectScope } from "../src/config.js";
 import { maxTurns, runAgent, startConversation, systemPrompt, type ToolModel } from "../src/agent.js";
+import { RunLog } from "../src/log.js";
 import { allowedFunctions, authSettings, checkToolCall, selectTools, structuredAsText } from "../src/workiq.js";
 
 const site = "https://example.sharepoint.com/sites/Project";
@@ -44,6 +47,13 @@ test("invalid config exits before authentication or model setup", () => {
   assert.equal(result.status, 1);
   assert.match(result.stderr, /Unknown scope profile/u);
   assert(!result.stderr.includes("devicelogin"));
+});
+
+test("--unscoped cannot be combined with a scope profile", () => {
+  const result = spawnSync(process.execPath, ["dist/cli.js", "--unscoped", "--config", "scopes.example.json",
+    "--scope", "project-docs", "--query", "test"], { encoding: "utf8", env: { PATH: process.env.PATH } });
+  assert.equal(result.status, 1);
+  assert.match(result.stderr, /not both/u);
 });
 
 test("authentication needs an explicit tenant and existing app", () => {
@@ -84,6 +94,9 @@ test("the system prompt carries the skill, scope and budgets as guidance", async
   assert(prompt.includes(library));
   assert.match(prompt, /at most 3 distinct documents/u);
   assert.match(prompt, /6 most relevant passages/u);
+  const unscoped = systemPrompt(skill, undefined, { documents: 3, passages: 6 });
+  assert.match(unscoped, /Unscoped/u);
+  assert(!unscoped.includes(library));
 });
 
 test("retrieve calls are reported as in or out of the configured scope", () => {
@@ -151,3 +164,19 @@ function toolCall(name: string, args: Record<string, unknown>) {
 function lastTool(messages: BaseMessage[]): string {
   return String(messages.filter((m) => m instanceof ToolMessage).at(-1)!.content);
 }
+
+test("the run log records complete JSON lines in a new owner-only file", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "workiq-log-"));
+  try {
+    const path = join(dir, "nested", "run.jsonl");
+    const log = new RunLog(path);
+    const output = "x".repeat(10_000);
+    log.write({ type: "tool_result", id: "1", content: output });
+    const [entry] = (await readFile(path, "utf8")).trim().split("\n").map((line) => JSON.parse(line));
+    assert.equal(entry.content, output);
+    assert.equal((await stat(path)).mode & 0o777, 0o600);
+    assert.throws(() => new RunLog(path), /EEXIST/u);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});

@@ -31,6 +31,12 @@ export MODEL_API_KEY="<provider-credential>"
 npm start -- --config scopes.local.json --scope project-docs
 ```
 
+To search everything the signed-in user can access instead of a scope profile, use `--unscoped` in place of `--config` and `--scope`:
+
+```sh
+npm start -- --unscoped
+```
+
 Without `--query`, the CLI starts a multi-turn chat. Follow-up questions keep the earlier conversation, including documents already read; `/new` starts over and `/exit` quits. Add `--query "..."` for a single question. A spinner shows while the agent works, and each tool call is printed as `⚙ tool call`.
 
 Options:
@@ -38,11 +44,12 @@ Options:
 - `--debug` prints each tool call's full input and output, with nested JSON decoded.
 - `--max-documents` sets how many distinct documents the agent should read. The default is 5.
 - `--max-passages` sets how many passages to use from each `semantic_search` call. The default is 8.
+- `--log <path>` sets where the run log is written. By default each run writes `logs/<timestamp>.local.jsonl`, with every question, each tool call's full input and output, and each answer, so you can review a run without rerunning it with `--debug`. Logs contain document content, are ignored by Git and are readable only by you; delete them when you're done.
 - `--output <path>` writes the full transcript to a new file that only you can read.
 
 Sign-in uses the device code flow, pinned to `WORKIQ_TENANT_ID`. For local development you can set `WORKIQ_TOKEN_CACHE=.token-cache.local.json` to reuse tokens between runs. That file contains plaintext refresh tokens, is ignored by Git and must not be used on shared machines. Delete it to sign out.
 
-Answers are followed by a numbered list of sources. Tool calls are printed as they happen, and a `retrieve` call that is not limited to the configured locations is flagged.
+Answers are followed by a numbered list of sources. Tool calls are printed as they happen, and in a scoped run a `retrieve` call that is not limited to the configured locations is flagged.
 
 ```sh
 npm run typecheck
@@ -53,15 +60,15 @@ npm test
 
 | Enforced in code | Guidance in the skill and the run's prompt |
 |---|---|
-| Delegated access: Work IQ returns only what the signed-in user can open | Search only the configured sites or libraries |
-| Only `retrieve` and `call_function` are exposed | Find passages with `semantic_search` before reading pages |
+| Delegated access: Work IQ returns only what the signed-in user can open | Search only the configured sites or libraries (or, with `--unscoped`, all accessible SharePoint and OneDrive content) |
+| Only `retrieve` and `call_function` are exposed | Locate passages with `semantic_search`, then read those pages before answering |
 | `call_function` is limited to `get_site_key`, `semantic_search`, `get_table_of_contents` and `get_document_pages` | Document and passage budgets |
 | A disallowed call is refused, never rewritten | Cite the document and page for each claim |
 | Run deadline and a limit on model turns | |
 
 Work IQ returns results as MCP `structuredContent`. An `afterToolCall` hook passes that structured result to the model as JSON text, unchanged, because the adapter otherwise keeps it out of the model's context.
 
-Scope is guidance in this sample. The model is told which locations to search and passes them in `retrieve`'s `OneDriveAndSharePoint.items_by_url`. A site key routes a request to a site; it is not a permission boundary. To make scope a hard boundary, add checks in the same `beforeToolCall` hook: verify `retrieve` arguments against the configured locations, and only accept file IDs that came from in-scope results. Refuse calls that fail a check rather than rewriting them, so the model knows exactly what ran.
+Scope is guidance in this sample. With `--unscoped`, the model is told to search without `items_by_url`, so results can come from any SharePoint site or OneDrive the user can open. In a scoped run, the model is told which locations to search and passes them in `retrieve`'s `OneDriveAndSharePoint.items_by_url`. A site key routes a request to a site; it is not a permission boundary. To make scope a hard boundary, add checks in the same `beforeToolCall` hook: verify `retrieve` arguments against the configured locations, and only accept file IDs that came from in-scope results. Refuse calls that fail a check rather than rewriting them, so the model knows exactly what ran.
 
 ## Boundaries and references
 

@@ -30,13 +30,13 @@ Work IQ publishes a few general MCP tools. `retrieve` searches indexed Microsoft
 
 A [skill file](https://github.com/microsoft/enterprise-copilot-solutions/blob/main/samples/workiq-scoped-retrieval/skills/workiq-sharepoint-retrieval/SKILL.md) teaches the model how to use them:
 
-1. **Find candidate files** with `retrieve`. Limit it to the configured locations with `OneDriveAndSharePoint.items_by_url` and the `grounding` strategy. Each result includes a `driveId`, an `itemId` and an indexed excerpt.
+1. **Find candidate files** with `retrieve`. Limit it to the configured locations with `OneDriveAndSharePoint.items_by_url` and the `grounding` strategy. An unscoped run (`--unscoped`) omits `items_by_url` and searches all SharePoint and OneDrive content the user can access. Each result includes a `driveId`, an `itemId` and an indexed excerpt.
 2. **Get the site key** with `/sharepoint/get_site_key`. The other SharePoint tools require it.
-3. **Find passages** with `/sharepoint/semantic_search` across the most promising files. It returns scored passages with page numbers. It doesn't find files, and it can return passages even for unrelated questions, so the model should judge them by their text and score and use only the best.
-4. **Read more only when needed.** Use `/sharepoint/get_table_of_contents` to find your way around long documents, and `/sharepoint/get_document_pages` for the text of specific pages.
+3. **Locate passages** with `/sharepoint/semantic_search` across the most promising files. It returns scored passages with page numbers. It doesn't find files, and it can return passages even for unrelated questions, so the model should judge them by their text and score and use only the best.
+4. **Read the pages before answering.** Passages point to pages; they are not a full reading. Use `/sharepoint/get_document_pages` to read the pages the best passages point to, plus adjacent pages, and `/sharepoint/get_table_of_contents` to find your way around long documents.
 5. **Answer** with the document and page for each claim.
 
-The run's prompt adds the configured locations, a document budget (default 5) and a passage budget (default 8) as guidance.
+The run's prompt adds the configured locations (or says the run is unscoped), a document budget (default 5) and a passage budget (default 8) as guidance.
 
 ## Allow lists and hooks
 
@@ -46,7 +46,7 @@ The adapter's hooks keep the model to the tools this workflow needs:
 - **Functions:** a `beforeToolCall` hook allows `call_function` only for `get_site_key`, `semantic_search`, `get_table_of_contents` and `get_document_pages`. It refuses any other call with an explicit error and never rewrites arguments, so the model always knows what actually ran.
 - **Structured results:** Work IQ returns results as MCP `structuredContent`. An `afterToolCall` hook gives that structured result to the model as JSON text, unchanged.
 
-Scope itself is guidance here. Work IQ always applies the signed-in user's permissions, and the CLI flags any `retrieve` call that wasn't limited to the configured locations. To make scope a hard boundary, add checks to the same `beforeToolCall` hook: validate `retrieve` locations and accept only file IDs that came from in-scope results. A SharePoint site key routes a request to a site; it does not limit access.
+Scope itself is guidance here. Work IQ always applies the signed-in user's permissions, and in a scoped run the CLI flags any `retrieve` call that wasn't limited to the configured locations. To make scope a hard boundary, add checks to the same `beforeToolCall` hook: validate `retrieve` locations and accept only file IDs that came from in-scope results. A SharePoint site key routes a request to a site; it does not limit access.
 
 ## Identity, model and hosting
 
@@ -54,7 +54,7 @@ Work IQ uses delegated Entra identity. Set `WORKIQ_TENANT_ID` and `WORKIQ_CLIENT
 
 Set `MODEL_BASE_URL`, `MODEL_NAME` and `MODEL_API_KEY` for any OpenAI-compatible model that supports tool calling. An Azure OpenAI deployment works through its `/openai/v1` endpoint. Model access and billing are separate from Work IQ access.
 
-A hosted multi-user app needs per-user delegated OAuth or on-behalf-of (OBO) tokens, never a developer's token cache or app-only Work IQ access. Document text reaches the model provider, so apply your organization's data-handling rules.
+A hosted multi-user app needs per-user delegated OAuth or on-behalf-of (OBO) tokens, never a developer's token cache or app-only Work IQ access. Document text reaches the model provider, so apply your organization's data-handling rules. The CLI also writes a local run log with full tool inputs and outputs, so treat those log files like the documents they contain.
 
 ## Limits
 

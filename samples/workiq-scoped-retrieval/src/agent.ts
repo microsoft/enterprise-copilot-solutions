@@ -27,15 +27,20 @@ export function checkModelSettings(env: NodeJS.ProcessEnv): void {
   }
 }
 
-/** The skill teaches the workflow; the run context gives this run's scope and budgets as guidance. */
-export function systemPrompt(skill: string, scope: Scope, budgets: { documents: number; passages: number }): string {
+/**
+ * The skill teaches the workflow; the run context gives this run's scope and budgets as guidance.
+ * Without a scope, the agent searches all SharePoint and OneDrive content the signed-in user can access.
+ */
+export function systemPrompt(skill: string, scope: Scope | undefined, budgets: { documents: number; passages: number }): string {
+  const location = scope ? `- Scope profile: ${scope.name}
+- Search only these SharePoint locations. Pass exactly these in retrieve's OneDriveAndSharePoint items_by_url (or a subset):
+${scope.urls.map((url) => `  - ${url}`).join("\n")}` :
+    `- Unscoped: search all SharePoint and OneDrive content the user can access. Pass the OneDriveAndSharePoint capability without items_by_url.`;
   return `${skill.trim()}
 
 ## This run
 
-- Scope profile: ${scope.name}
-- Search only these SharePoint locations. Pass exactly these in retrieve's OneDriveAndSharePoint items_by_url (or a subset):
-${scope.urls.map((url) => `  - ${url}`).join("\n")}
+${location}
 - Read at most ${budgets.documents} distinct documents in total, including failed attempts.
 - Use at most the ${budgets.passages} most relevant passages from each semantic_search.
 - You have ${maxTurns} turns. Answer before you run out.`;
