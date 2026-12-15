@@ -10,7 +10,7 @@ Working examples for building enterprise agents, with implementation guides and 
 |--------|-------|-------------|
 | [M365 + LangGraph + MCS Tool](samples/m365-langgraph-mcs-tool/) | TypeScript, LangGraph, Azure OpenAI | Custom engine agent in M365 Copilot that uses LangGraph for orchestration and calls a Copilot Studio agent as a tool, with SSO and streaming |
 | [ADK + MCS Delegated Auth](samples/adk-mcs-delegated-auth/) | Python, Google ADK, Gemini | ADK orchestrator that calls a Copilot Studio agent with delegated user auth via Entra ID OAuth2 |
-| [Scoped Work IQ Retrieval](samples/workiq-scoped-retrieval/) | TypeScript, LangGraph, Work IQ MCP | Agent that answers from selected SharePoint sites with Work IQ retrieve and server-side SharePoint document tools, with a skill file, tool allow lists and cited answers |
+| [Scoped Work IQ Retrieval](samples/workiq-scoped-retrieval/) | TypeScript, LangGraph, Work IQ MCP | Ground a custom agent in Microsoft 365 documents with named SharePoint scopes, server-side document reading, and page citations |
 
 ## Repository Structure
 

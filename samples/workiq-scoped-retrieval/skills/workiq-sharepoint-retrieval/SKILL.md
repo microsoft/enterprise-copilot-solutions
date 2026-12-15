@@ -27,10 +27,13 @@ Use two Work IQ MCP tools: `retrieve` to find files, and `call_function` to read
    `{ "siteKey", "driveId", "itemId", "pageNumbers" | "pageRanges" }` to read the pages that the best passages point to,
    plus the adjacent pages when the content may continue (tables, lists, decisions, numbers). Base the answer on the page
    text, not on passage fragments. Read up to 25 pages per call; prefer a few targeted calls over one large one.
-   - For long documents, or when passages don't show where a topic lives, call `/sharepoint/get_table_of_contents`
-     `{ "siteKey", "driveId", "itemId" }` first and read the sections it points to.
+   - Call `/sharepoint/get_table_of_contents` `{ "siteKey", "driveId", "itemId" }` when headings will help select
+     pages—for example, when the user asks about a named section, or the answer needs coverage across several sections
+     and search passages don't identify all the relevant pages. If passages identify the pages clearly, read them
+     directly. If the table of contents has no useful headings, use the passage page numbers or refine the search.
    - If the user names specific pages, read them directly; `semantic_search` isn't needed.
-   - A page can come back as several text chunks; `pageCount` counts returned chunks, not the document's length.
+   - A page can come back as several text chunks. `pageCount` counts returned chunks, not total document pages; don't
+     use it as a measure of document length.
    - In a follow-up question, reuse pages you already read when they cover it; read more pages when they don't.
 5. **Answer**, in this format and nothing else:
    - The answer itself, with numbered citations such as `[1]` after each factual claim.

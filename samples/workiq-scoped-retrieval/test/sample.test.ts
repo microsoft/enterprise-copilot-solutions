@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { spawnSync } from "node:child_process";
 import { mkdtemp, readFile, rm, stat } from "node:fs/promises";
-import { tmpdir } from "node:os";
+import { homedir, tmpdir } from "node:os";
 import { join } from "node:path";
 import { AIMessage, ToolMessage, type BaseMessage } from "@langchain/core/messages";
 import { tool } from "@langchain/core/tools";
@@ -10,12 +10,16 @@ import { z } from "zod";
 import { canonicalUrl, inScope, positiveInteger, retrieveInScope, selectScope } from "../src/config.js";
 import { maxTurns, runAgent, startConversation, systemPrompt, type ToolModel } from "../src/agent.js";
 import { RunLog } from "../src/log.js";
-import { allowedFunctions, authSettings, checkToolCall, selectTools, structuredAsText } from "../src/workiq.js";
+import { allowedFunctions, authSettings, checkToolCall, secureCache, selectTools, structuredAsText } from "../src/workiq.js";
 
 const site = "https://example.sharepoint.com/sites/Project";
 const library = `${site}/Shared%20Documents`;
 const scope = selectScope({ profiles: { docs: { urls: [library] } } }, "docs");
 const signal = () => AbortSignal.timeout(20_000);
+const authEnv = {
+  WORKIQ_TENANT_ID: "10000000-0000-4000-8000-000000000001",
+  WORKIQ_CLIENT_ID: "20000000-0000-4000-8000-000000000002",
+};
 
 test("named profiles are immutable, canonical unions of sites or libraries", () => {
   const input = { profiles: { union: { urls: [library, "https://example.sharepoint.com/teams/Research"] } } };
@@ -59,6 +63,21 @@ test("--unscoped cannot be combined with a scope profile", () => {
 test("authentication needs an explicit tenant and existing app", () => {
   assert.throws(() => authSettings({}));
   assert.throws(() => authSettings({ WORKIQ_TENANT_ID: "common", WORKIQ_CLIENT_ID: "x" }));
+});
+
+test("the secure cache defaults to a per-tenant, per-app file and accepts an override", () => {
+  const { tenant, clientId, cachePath } = authSettings(authEnv);
+  assert.equal(cachePath, join(homedir(), ".workiq-scoped-retrieval", tenant, `${clientId}.json`));
+  assert.equal(authSettings({ ...authEnv, WORKIQ_TOKEN_CACHE: "cache.local.json" }).cachePath, "cache.local.json");
+});
+
+test("a secure cache initialization failure warns and leaves MSAL in memory", async (t) => {
+  const dir = await mkdtemp(join(tmpdir(), "workiq-secure-cache-"));
+  t.after(() => rm(dir, { recursive: true, force: true }));
+  const warn = t.mock.method(console, "warn", () => {});
+  const cache = await secureCache(authSettings({ ...authEnv, WORKIQ_TOKEN_CACHE: dir }));
+  assert.equal(cache, undefined);
+  assert.match(String(warn.mock.calls[0]?.arguments[0]), /using an in-memory cache for this run/u);
 });
 
 test("only allow-listed Work IQ tools reach the model", () => {

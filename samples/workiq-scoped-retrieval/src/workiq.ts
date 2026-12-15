@@ -1,3 +1,5 @@
+import { homedir } from "node:os";
+import { join } from "node:path";
 import { PublicClientApplication, type DeviceCodeRequest, type ICachePlugin } from "@azure/msal-node";
 import { MCPAdapter } from "@langchain/mcp-adapters";
 
@@ -50,38 +52,35 @@ export function authSettings(env: NodeJS.ProcessEnv) {
   if (!uuid.test(tenant) || !uuid.test(clientId)) {
     throw new Error("Set WORKIQ_TENANT_ID and WORKIQ_CLIENT_ID to your tenant and an existing delegated public-client app. No app is created.");
   }
-  return { tenant, clientId, cachePath: env.WORKIQ_TOKEN_CACHE || undefined };
+  const cachePath = env.WORKIQ_TOKEN_CACHE || join(homedir(), ".workiq-scoped-retrieval", tenant, `${clientId}.json`);
+  return { tenant, clientId, cachePath };
 }
 
-/**
- * Opt-in token cache in the operating system's secure storage: Keychain on macOS, DPAPI on Windows and libsecret on
- * Linux, through MSAL's extensions. It never falls back to a plaintext file. Loaded only when enabled because it
- * uses native modules.
- */
-async function secureCache(settings: ReturnType<typeof authSettings>): Promise<ICachePlugin> {
-  let extensions;
+export async function secureCache(settings: ReturnType<typeof authSettings>): Promise<ICachePlugin | undefined> {
   try {
     const packageName = "@azure/msal-node-extensions";
-    extensions = await import(packageName);
+    const { DataProtectionScope, PersistenceCachePlugin, PersistenceCreator } = await import(packageName);
+    const persistence = await PersistenceCreator.createPersistence({
+      cachePath: settings.cachePath, dataProtectionScope: DataProtectionScope.CurrentUser,
+      serviceName: "workiq-scoped-retrieval", accountName: `${settings.tenant}/${settings.clientId}`,
+      usePlaintextFileOnLinux: false,
+    });
+    return new PersistenceCachePlugin(persistence);
   } catch (error) {
-    throw new Error(
-      "Secure token caching is unavailable. Reinstall optional dependencies; on Linux, install the libsecret development package first.",
-      { cause: error },
+    const reason = error instanceof Error && "code" in error && typeof error.code === "string" ?
+      error.code : error instanceof Error ? error.name : "unknown error";
+    console.warn(
+      `Secure token cache unavailable (${reason}); using an in-memory cache for this run. ` +
+      "Check the MSAL extensions installation, OS credential store, and cache path.",
     );
+    return undefined;
   }
-  const { DataProtectionScope, PersistenceCachePlugin, PersistenceCreator } = extensions;
-  const persistence = await PersistenceCreator.createPersistence({
-    cachePath: settings.cachePath, dataProtectionScope: DataProtectionScope.CurrentUser,
-    serviceName: "workiq-scoped-retrieval", accountName: `${settings.tenant}/${settings.clientId}`,
-    usePlaintextFileOnLinux: false,
-  });
-  return new PersistenceCachePlugin(persistence);
 }
 
 async function signIn(settings: ReturnType<typeof authSettings>, signal: AbortSignal): Promise<string> {
   const app = new PublicClientApplication({
     auth: { clientId: settings.clientId, authority: `https://login.microsoftonline.com/${settings.tenant}` },
-    cache: settings.cachePath ? { cachePlugin: await secureCache(settings) } : undefined,
+    cache: { cachePlugin: await secureCache(settings) },
     system: { loggerOptions: { piiLoggingEnabled: false, loggerCallback: () => undefined } },
   });
   const account = (await app.getTokenCache().getAllAccounts())
