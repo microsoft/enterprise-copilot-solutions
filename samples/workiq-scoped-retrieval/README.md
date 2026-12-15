@@ -47,7 +47,7 @@ Options:
 - `--log <path>` sets where the run log is written. By default each run writes `logs/<timestamp>.local.jsonl`, with every question, each tool call's full input and output, and each answer, so you can review a run without rerunning it with `--debug`. Logs contain document content, are ignored by Git and are readable only by you; delete them when you're done.
 - `--output <path>` writes the full transcript to a new file that only you can read.
 
-Sign-in uses the device code flow, pinned to `WORKIQ_TENANT_ID`. For local development you can set `WORKIQ_TOKEN_CACHE=.token-cache.local.json` to reuse tokens between runs. That file contains plaintext refresh tokens, is ignored by Git and must not be used on shared machines. Delete it to sign out.
+Sign-in uses the device code flow, pinned to `WORKIQ_TENANT_ID`. To reuse tokens between runs during local development, set `WORKIQ_TOKEN_CACHE=.token-cache.local.json`. Tokens are stored with [MSAL Node extensions](https://www.npmjs.com/package/@azure/msal-node-extensions) in the operating system's secure storage: Keychain on macOS, a DPAPI-encrypted file at that path on Windows, and libsecret on Linux. On macOS and Linux the file only records when the cache changed. There's no plaintext fallback; if secure storage isn't available, sign-in fails. To sign out, delete the `workiq-scoped-retrieval` entry from your OS credential store and the file.
 
 Answers are followed by a numbered list of sources. Tool calls are printed as they happen, and in a scoped run a `retrieve` call that is not limited to the configured locations is flagged.
 

@@ -1,4 +1,3 @@
-import { open, readFile } from "node:fs/promises";
 import { PublicClientApplication, type DeviceCodeRequest, type ICachePlugin } from "@azure/msal-node";
 import { MCPAdapter } from "@langchain/mcp-adapters";
 
@@ -54,37 +53,25 @@ export function authSettings(env: NodeJS.ProcessEnv) {
   return { tenant, clientId, cachePath: env.WORKIQ_TOKEN_CACHE || undefined };
 }
 
-/** Writes the token cache owner-only, tightening an existing file's permissions before any token is written. */
-export async function writeTokenCache(path: string, contents: string): Promise<void> {
-  const file = await open(path, "w", 0o600);
-  try {
-    await file.chmod(0o600);
-    await file.writeFile(contents);
-  } finally {
-    await file.close();
-  }
-}
-
-// Opt-in plaintext MSAL cache (owner-only file). Off unless WORKIQ_TOKEN_CACHE is set; never use on shared hosts.
-function fileCache(path: string): ICachePlugin {
-  return {
-    async beforeCacheAccess(context) {
-      try {
-        context.tokenCache.deserialize(await readFile(path, "utf8"));
-      } catch (error) {
-        if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
-      }
-    },
-    async afterCacheAccess(context) {
-      if (context.cacheHasChanged) await writeTokenCache(path, context.tokenCache.serialize());
-    },
-  };
+/**
+ * Opt-in token cache in the operating system's secure storage: Keychain on macOS, DPAPI on Windows and libsecret on
+ * Linux, through MSAL's extensions. It never falls back to a plaintext file. Loaded only when enabled because it
+ * uses native modules.
+ */
+async function secureCache(settings: ReturnType<typeof authSettings>): Promise<ICachePlugin> {
+  const { DataProtectionScope, PersistenceCachePlugin, PersistenceCreator } = await import("@azure/msal-node-extensions");
+  const persistence = await PersistenceCreator.createPersistence({
+    cachePath: settings.cachePath, dataProtectionScope: DataProtectionScope.CurrentUser,
+    serviceName: "workiq-scoped-retrieval", accountName: `${settings.tenant}/${settings.clientId}`,
+    usePlaintextFileOnLinux: false,
+  });
+  return new PersistenceCachePlugin(persistence);
 }
 
 async function signIn(settings: ReturnType<typeof authSettings>, signal: AbortSignal): Promise<string> {
   const app = new PublicClientApplication({
     auth: { clientId: settings.clientId, authority: `https://login.microsoftonline.com/${settings.tenant}` },
-    cache: settings.cachePath ? { cachePlugin: fileCache(settings.cachePath) } : undefined,
+    cache: settings.cachePath ? { cachePlugin: await secureCache(settings) } : undefined,
     system: { loggerOptions: { piiLoggingEnabled: false, loggerCallback: () => undefined } },
   });
   const account = (await app.getTokenCache().getAllAccounts())
