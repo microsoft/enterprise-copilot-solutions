@@ -49,6 +49,8 @@ Options:
 
 Sign-in uses the device code flow, pinned to `WORKIQ_TENANT_ID`. To reuse tokens between runs during local development, set `WORKIQ_TOKEN_CACHE=.token-cache.local.json`. Tokens are stored with [MSAL Node extensions](https://www.npmjs.com/package/@azure/msal-node-extensions) in the operating system's secure storage: Keychain on macOS, a DPAPI-encrypted file at that path on Windows, and libsecret on Linux. On macOS and Linux the file only records when the cache changed. There's no plaintext fallback; if secure storage isn't available, sign-in fails. To sign out, delete the `workiq-scoped-retrieval` entry from your OS credential store and the file.
 
+The MSAL extensions package is optional, so installs can work without native secure-storage support when token caching is disabled. To use the cache on Linux, install the platform's libsecret development package before `npm ci` (for example, `libsecret-1-dev` on Debian/Ubuntu, `libsecret-devel` on Fedora/RHEL, or `libsecret` on Arch); caching fails explicitly if the secure store is unavailable. To sign out, delete the `workiq-scoped-retrieval` credential-store entry on macOS/Linux, or delete the DPAPI cache file on Windows. Also remove the cache marker file and its `.lockfile` sidecar.
+
 Answers are followed by a numbered list of sources. Tool calls are printed as they happen, and in a scoped run a `retrieve` call that is not limited to the configured locations is flagged.
 
 ```sh

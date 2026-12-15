@@ -50,7 +50,7 @@ Scope itself is guidance here. Work IQ always applies the signed-in user's permi
 
 ## Identity, model and hosting
 
-Work IQ uses delegated Entra identity. Set `WORKIQ_TENANT_ID` and `WORKIQ_CLIENT_ID` to your tenant and an existing public-client app with consent for the delegated `WorkIQAgent.Ask` and `WorkIQ.Read` permissions. See [Work IQ permissions](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/permissions). The CLI signs in with the device code flow. An optional token cache, kept in the operating system's secure storage through MSAL Node extensions, skips repeat sign-ins during development.
+Work IQ uses delegated Entra identity. Set `WORKIQ_TENANT_ID` and `WORKIQ_CLIENT_ID` to your tenant and an existing public-client app with consent for the delegated `WorkIQAgent.Ask` and `WorkIQ.Read` permissions. See [Work IQ permissions](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/permissions). The CLI signs in with the device code flow. An optional token cache, kept in the operating system's secure storage through MSAL Node extensions, skips repeat sign-ins during development. The extensions are an optional package dependency; using the cache on Linux requires libsecret development packages.
 
 Set `MODEL_BASE_URL`, `MODEL_NAME` and `MODEL_API_KEY` for any OpenAI-compatible model that supports tool calling. An Azure OpenAI deployment works through its `/openai/v1` endpoint. Model access and billing are separate from Work IQ access.
 

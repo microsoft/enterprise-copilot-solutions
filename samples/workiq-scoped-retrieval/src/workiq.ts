@@ -59,7 +59,17 @@ export function authSettings(env: NodeJS.ProcessEnv) {
  * uses native modules.
  */
 async function secureCache(settings: ReturnType<typeof authSettings>): Promise<ICachePlugin> {
-  const { DataProtectionScope, PersistenceCachePlugin, PersistenceCreator } = await import("@azure/msal-node-extensions");
+  let extensions;
+  try {
+    const packageName = "@azure/msal-node-extensions";
+    extensions = await import(packageName);
+  } catch (error) {
+    throw new Error(
+      "Secure token caching is unavailable. Reinstall optional dependencies; on Linux, install the libsecret development package first.",
+      { cause: error },
+    );
+  }
+  const { DataProtectionScope, PersistenceCachePlugin, PersistenceCreator } = extensions;
   const persistence = await PersistenceCreator.createPersistence({
     cachePath: settings.cachePath, dataProtectionScope: DataProtectionScope.CurrentUser,
     serviceName: "workiq-scoped-retrieval", accountName: `${settings.tenant}/${settings.clientId}`,

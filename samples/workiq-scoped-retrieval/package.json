@@ -14,12 +14,14 @@
   },
   "dependencies": {
     "@azure/msal-node": "^7.2.4",
-    "@azure/msal-node-extensions": "^5.6.4",
     "@langchain/core": "^1.5.2",
     "@langchain/langgraph": "^1.7.7",
     "@langchain/mcp-adapters": "^2.0.3",
     "@langchain/openai": "^1.8.6",
     "zod": "^4.6.7"
+  },
+  "optionalDependencies": {
+    "@azure/msal-node-extensions": "^5.6.4"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
