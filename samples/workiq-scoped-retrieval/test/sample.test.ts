@@ -1,0 +1,137 @@
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { spawnSync } from "node:child_process";
+import { readFile } from "node:fs/promises";
+import { AIMessage, ToolMessage, type BaseMessage } from "@langchain/core/messages";
+import { tool } from "@langchain/core/tools";
+import { z } from "zod";
+import { canonicalUrl, inScope, positiveInteger, retrieveInScope, selectScope } from "../src/config.js";
+import { maxTurns, runAgent, systemPrompt, type ToolModel } from "../src/agent.js";
+import { allowedFunctions, authSettings, checkToolCall, selectTools, structuredAsText } from "../src/workiq.js";
+
+const site = "https://example.sharepoint.com/sites/Project";
+const library = `${site}/Shared%20Documents`;
+const scope = selectScope({ profiles: { docs: { urls: [library] } } }, "docs");
+const signal = () => AbortSignal.timeout(20_000);
+
+test("named profiles are immutable, canonical unions of sites or libraries", () => {
+  const input = { profiles: { union: { urls: [library, "https://example.sharepoint.com/teams/Research"] } } };
+  const selected = selectScope(input, "union");
+  input.profiles.union.urls.push(site);
+  assert.equal(selected.urls.length, 2);
+  assert(Object.isFrozen(selected) && Object.isFrozen(selected.urls));
+  assert(inScope(`${library}/a.docx`, selected));
+  assert(!inScope(`${site}/Other/a.docx`, selected));
+  assert.equal(canonicalUrl(`${site}/Shared%20Documents/`), library);
+});
+
+test("invalid profiles and locations fail before sign-in", () => {
+  for (const value of [{}, { profiles: {} }, { profiles: { docs: { urls: [] } } }, { profiles: { docs: { urls: [null] } } }]) {
+    assert.throws(() => selectScope(value, "docs"));
+  }
+  for (const url of ["http://example.sharepoint.com/sites/Project", `${site}?view=all`, `${library}/a.docx`,
+    "https://example.sharepoint.com/:f:/s/Project/link", `${site}/_layouts/view.aspx`, "https://other.example/sites/Project"]) {
+    assert.throws(() => selectScope({ profiles: { docs: { urls: [url] } } }, "docs"), url);
+  }
+  for (const url of [`${library}2/a.docx`, `${library}/../Other/a.docx`, `${library}/%2e%2e/a.docx`]) assert(!inScope(url, scope), url);
+  assert.equal(positiveInteger(undefined), 5);
+  for (const n of ["0", "1.5", "21"]) assert.throws(() => positiveInteger(n));
+});
+
+test("invalid config exits before authentication or model setup", () => {
+  const result = spawnSync(process.execPath, ["dist/cli.js", "--config", "scopes.example.json",
+    "--scope", "missing", "--query", "test"], { encoding: "utf8", env: { PATH: process.env.PATH } });
+  assert.equal(result.status, 1);
+  assert.match(result.stderr, /Unknown scope profile/u);
+  assert(!result.stderr.includes("devicelogin"));
+});
+
+test("authentication needs an explicit tenant and existing app", () => {
+  assert.throws(() => authSettings({}));
+  assert.throws(() => authSettings({ WORKIQ_TENANT_ID: "common", WORKIQ_CLIENT_ID: "x" }));
+});
+
+test("only allow-listed Work IQ tools reach the model", () => {
+  const named = (name: string) => ({ name });
+  const tools = ["ask", "retrieve", "fetch", "call_function", "do_action", "delete_entity"].map(named);
+  assert.deepEqual(selectTools(tools).map((t) => t.name), ["retrieve", "call_function"]);
+  assert.throws(() => selectTools([named("retrieve")]), /call_function/u);
+});
+
+test("call_function only reaches allow-listed functions and is never rewritten", () => {
+  for (const functionUrl of allowedFunctions) {
+    assert.equal(checkToolCall({ name: "call_function", args: { functionUrl, jsonBody: "{}" } }), undefined);
+  }
+  for (const functionUrl of ["/me/messages", "/sharepoint/find_items", "/sharepoint/semantic_search?x=1", undefined]) {
+    assert.throws(() => checkToolCall({ name: "call_function", args: { functionUrl } }), /only allows/u);
+  }
+  assert.throws(() => checkToolCall({ name: "do_action", args: {} }), /not available/u);
+  assert.equal(checkToolCall({ name: "retrieve", args: { query: "x" } }), undefined);
+});
+
+test("Work IQ structured results reach the model as JSON text, unchanged", () => {
+  const data = { "application/vnd.ms-workiq.retrieval": { results: [{ markdown: "Minutes" }] } };
+  const artifacts = [{ type: "mcp_structured_content", data }];
+  for (const empty of ["", []]) assert.deepEqual(structuredAsText({ result: [empty, artifacts] }), { result: [JSON.stringify(data), artifacts] });
+  assert.equal(structuredAsText({ result: ["already text", artifacts] }), undefined);
+  assert.equal(structuredAsText({ result: ["", []] }), undefined);
+});
+
+test("the system prompt carries the skill, scope and budgets as guidance", async () => {
+  const skill = await readFile(new URL("../../skills/workiq-sharepoint-retrieval/SKILL.md", import.meta.url), "utf8");
+  const prompt = systemPrompt(skill, scope, { documents: 3, passages: 6 });
+  assert.match(prompt, /get_document_pages/u);
+  assert(prompt.includes(library));
+  assert.match(prompt, /at most 3 distinct documents/u);
+  assert.match(prompt, /6 most relevant passages/u);
+});
+
+test("retrieve calls are reported as in or out of the configured scope", () => {
+  const scoped = (url: unknown) => ({ query: "x", capabilities: [{ name: "OneDriveAndSharePoint", items_by_url: [{ url }] }] });
+  assert(retrieveInScope(scoped(library), scope));
+  assert(!retrieveInScope(scoped(`${site}/Other`), scope));
+  assert(!retrieveInScope({ query: "x" }, scope));
+  assert(!retrieveInScope({ query: "x", capabilities: [{ name: "Email" }] }, scope));
+});
+
+test("the LangGraph loop runs tools, returns their output to the model and answers", async () => {
+  const calls: string[] = [];
+  const retrieve = tool(async ({ query }) => { calls.push(query); return JSON.stringify({ results: [{ title: "Plan" }] }); },
+    { name: "retrieve", description: "search", schema: z.object({ query: z.string() }) });
+  const failing = tool(async () => { throw new Error("call_function only allows these functionUrl values"); },
+    { name: "call_function", description: "fn", schema: z.object({ functionUrl: z.string() }) });
+  let turn = 0;
+  const model: ToolModel = {
+    async invoke(messages) {
+      turn++;
+      if (turn === 1) return toolCall("retrieve", { query: "launch risks" });
+      if (turn === 2) {
+        assert.match(lastTool(messages), /Plan/u);
+        return toolCall("call_function", { functionUrl: "/me/messages" });
+      }
+      assert.match(lastTool(messages), /only allows/u);
+      return new AIMessage("Launch risks are in the plan [S1].");
+    },
+  };
+  const result = await runAgent(model, [retrieve, failing], "system", "Launch risks?", signal());
+  assert.equal(result.answer, "Launch risks are in the plan [S1].");
+  assert.equal(result.stopped, false);
+  assert.deepEqual(calls, ["launch risks"]);
+  assert.deepEqual(result.toolCalls.map((c) => c.name), ["retrieve", "call_function"]);
+});
+
+test("the loop always ends at the turn limit", async () => {
+  const retrieve = tool(async () => "[]", { name: "retrieve", description: "search", schema: z.object({ query: z.string() }) });
+  const model: ToolModel = { async invoke() { return toolCall("retrieve", { query: "again" }); } };
+  const result = await runAgent(model, [retrieve], "system", "q", signal());
+  assert.equal(result.stopped, true);
+  assert.equal(result.turns, maxTurns);
+  assert.match(result.answer, /turn limit/u);
+});
+
+function toolCall(name: string, args: Record<string, unknown>) {
+  return new AIMessage({ content: "", tool_calls: [{ id: `call-${Math.random()}`, name, args }] });
+}
+function lastTool(messages: BaseMessage[]): string {
+  return String(messages.filter((m) => m instanceof ToolMessage).at(-1)!.content);
+}

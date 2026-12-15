@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "project-site": {
+      "urls": ["https://example.sharepoint.com/sites/Project"]
+    },
+    "project-docs": {
+      "urls": [
+        "https://example.sharepoint.com/sites/Project/Shared%20Documents",
+        "https://example.sharepoint.com/sites/Research/Approved"
+      ]
+    }
+  }
+}
