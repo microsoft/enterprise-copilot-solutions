@@ -1,4 +1,4 @@
-import { readFile, writeFile } from "node:fs/promises";
+import { open, readFile } from "node:fs/promises";
 import { PublicClientApplication, type DeviceCodeRequest, type ICachePlugin } from "@azure/msal-node";
 import { MCPAdapter } from "@langchain/mcp-adapters";
 
@@ -54,6 +54,17 @@ export function authSettings(env: NodeJS.ProcessEnv) {
   return { tenant, clientId, cachePath: env.WORKIQ_TOKEN_CACHE || undefined };
 }
 
+/** Writes the token cache owner-only, tightening an existing file's permissions before any token is written. */
+export async function writeTokenCache(path: string, contents: string): Promise<void> {
+  const file = await open(path, "w", 0o600);
+  try {
+    await file.chmod(0o600);
+    await file.writeFile(contents);
+  } finally {
+    await file.close();
+  }
+}
+
 // Opt-in plaintext MSAL cache (owner-only file). Off unless WORKIQ_TOKEN_CACHE is set; never use on shared hosts.
 function fileCache(path: string): ICachePlugin {
   return {
@@ -65,7 +76,7 @@ function fileCache(path: string): ICachePlugin {
       }
     },
     async afterCacheAccess(context) {
-      if (context.cacheHasChanged) await writeFile(path, context.tokenCache.serialize(), { mode: 0o600 });
+      if (context.cacheHasChanged) await writeTokenCache(path, context.tokenCache.serialize());
     },
   };
 }

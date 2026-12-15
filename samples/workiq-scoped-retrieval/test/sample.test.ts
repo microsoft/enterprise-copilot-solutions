@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { spawnSync } from "node:child_process";
-import { mkdtemp, readFile, rm, stat } from "node:fs/promises";
+import { chmod, mkdtemp, readFile, rm, stat, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { AIMessage, ToolMessage, type BaseMessage } from "@langchain/core/messages";
@@ -10,7 +10,7 @@ import { z } from "zod";
 import { canonicalUrl, inScope, positiveInteger, retrieveInScope, selectScope } from "../src/config.js";
 import { maxTurns, runAgent, startConversation, systemPrompt, type ToolModel } from "../src/agent.js";
 import { RunLog } from "../src/log.js";
-import { allowedFunctions, authSettings, checkToolCall, selectTools, structuredAsText } from "../src/workiq.js";
+import { allowedFunctions, authSettings, checkToolCall, selectTools, structuredAsText, writeTokenCache } from "../src/workiq.js";
 
 const site = "https://example.sharepoint.com/sites/Project";
 const library = `${site}/Shared%20Documents`;
@@ -176,6 +176,20 @@ test("the run log records complete JSON lines in a new owner-only file", async (
     assert.equal(entry.content, output);
     assert.equal((await stat(path)).mode & 0o777, 0o600);
     assert.throws(() => new RunLog(path), /EEXIST/u);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});
+
+test("the token cache is made owner-only even when the file already exists", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "workiq-cache-"));
+  try {
+    const path = join(dir, "cache.json");
+    await writeFile(path, "old");
+    await chmod(path, 0o644);
+    await writeTokenCache(path, "tokens");
+    assert.equal((await stat(path)).mode & 0o777, 0o600);
+    assert.equal(await readFile(path, "utf8"), "tokens");
   } finally {
     await rm(dir, { recursive: true, force: true });
   }
