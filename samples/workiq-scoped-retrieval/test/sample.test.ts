@@ -6,7 +6,7 @@ import { AIMessage, ToolMessage, type BaseMessage } from "@langchain/core/messag
 import { tool } from "@langchain/core/tools";
 import { z } from "zod";
 import { canonicalUrl, inScope, positiveInteger, retrieveInScope, selectScope } from "../src/config.js";
-import { maxTurns, runAgent, systemPrompt, type ToolModel } from "../src/agent.js";
+import { maxTurns, runAgent, startConversation, systemPrompt, type ToolModel } from "../src/agent.js";
 import { allowedFunctions, authSettings, checkToolCall, selectTools, structuredAsText } from "../src/workiq.js";
 
 const site = "https://example.sharepoint.com/sites/Project";
@@ -113,7 +113,11 @@ test("the LangGraph loop runs tools, returns their output to the model and answe
       return new AIMessage("Launch risks are in the plan [S1].");
     },
   };
-  const result = await runAgent(model, [retrieve, failing], "system", "Launch risks?", signal());
+  const events: string[] = [];
+  const result = await runAgent(model, [retrieve, failing], startConversation("system"), "Launch risks?", signal(),
+    (event) => events.push(event.type === "thinking" ? "thinking" : `${event.type}:${event.name ?? ""}`));
+  assert.deepEqual(events, ["thinking", "tool_call:retrieve", "tool_result:retrieve", "thinking", "tool_call:call_function",
+    "tool_result:call_function", "thinking"]);
   assert.equal(result.answer, "Launch risks are in the plan [S1].");
   assert.equal(result.stopped, false);
   assert.deepEqual(calls, ["launch risks"]);
@@ -123,10 +127,22 @@ test("the LangGraph loop runs tools, returns their output to the model and answe
 test("the loop always ends at the turn limit", async () => {
   const retrieve = tool(async () => "[]", { name: "retrieve", description: "search", schema: z.object({ query: z.string() }) });
   const model: ToolModel = { async invoke() { return toolCall("retrieve", { query: "again" }); } };
-  const result = await runAgent(model, [retrieve], "system", "q", signal());
+  const result = await runAgent(model, [retrieve], startConversation("system"), "q", signal());
   assert.equal(result.stopped, true);
   assert.equal(result.turns, maxTurns);
   assert.match(result.answer, /turn limit/u);
+});
+
+test("follow-up questions continue the same conversation", async () => {
+  const retrieve = tool(async () => "[]", { name: "retrieve", description: "search", schema: z.object({ query: z.string() }) });
+  const seen: number[] = [];
+  const model: ToolModel = { async invoke(messages) { seen.push(messages.length); return new AIMessage(`answer ${seen.length}`); } };
+  const first = await runAgent(model, [retrieve], startConversation("system"), "first", signal());
+  const second = await runAgent(model, [retrieve], first.messages, "and then?", signal());
+  assert.deepEqual(seen, [2, 4]);
+  assert.equal(second.answer, "answer 2");
+  assert.match(String(second.messages[1]!.content), /first/u);
+  assert.deepEqual(second.toolCalls, []);
 });
 
 function toolCall(name: string, args: Record<string, unknown>) {

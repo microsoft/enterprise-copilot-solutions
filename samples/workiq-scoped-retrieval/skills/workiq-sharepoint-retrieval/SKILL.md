@@ -27,8 +27,11 @@ Use two Work IQ MCP tools: `retrieve` to find files, and `call_function` to read
      pages (at most 25 per call) for context around a passage, tables or exact wording. It does not search; choose pages
      from passages or the outline. A page can come back as several text chunks; `pageCount` counts returned chunks, not
      the document's length.
-5. **Answer.** Cite each factual claim with the document title and page, for example `(Launch Plan.docx, p. 4)`, and
-   include its location. Say what you could not read or verify.
+5. **Answer**, in this format and nothing else:
+   - The answer itself, with numbered citations such as `[1]` after each factual claim.
+   - A `Sources` list: `[1] <document title>, p. <pages> - <location>`, one line per document.
+   - No notes, caveats or summary sections. Only if something relevant could not be read or verified, add one short
+     sentence saying so before `Sources`.
 
 ## Rules
 

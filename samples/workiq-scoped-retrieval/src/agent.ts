@@ -1,4 +1,4 @@
-import { AIMessage, HumanMessage, SystemMessage, type BaseMessage } from "@langchain/core/messages";
+import { AIMessage, HumanMessage, SystemMessage, ToolMessage, type BaseMessage } from "@langchain/core/messages";
 import type { StructuredToolInterface } from "@langchain/core/tools";
 import { Annotation, END, MessagesAnnotation, START, StateGraph } from "@langchain/langgraph";
 import { ToolNode } from "@langchain/langgraph/prebuilt";
@@ -46,12 +46,27 @@ const State = Annotation.Root({
   turns: Annotation<number>({ reducer: (_, next) => next, default: () => 0 }),
 });
 
-export async function runAgent(model: ToolModel, tools: StructuredToolInterface[], system: string, query: string,
-  signal: AbortSignal) {
+/** Runs one user question through the model/tools loop, continuing from earlier messages in the conversation. */
+export type AgentEvent =
+  | { type: "thinking" }
+  | { type: "tool_call"; id?: string; name: string; args: Record<string, unknown> }
+  | { type: "tool_result"; id: string; name?: string; content: string };
+
+export async function runAgent(model: ToolModel, tools: StructuredToolInterface[], history: BaseMessage[], query: string,
+  signal: AbortSignal, onEvent?: (event: AgentEvent) => void) {
   const graph = new StateGraph(State)
-    .addNode("model", async (state) => ({
-      messages: [await model.invoke(state.messages, { signal })], turns: state.turns + 1,
-    }))
+    .addNode("model", async (state) => {
+      // Report the tool results that came back since the model last ran.
+      for (const message of state.messages.slice(state.messages.findLastIndex((m) => m instanceof AIMessage) + 1)) {
+        if (message instanceof ToolMessage) {
+          onEvent?.({ type: "tool_result", id: message.tool_call_id, name: message.name, content: String(message.content) });
+        }
+      }
+      onEvent?.({ type: "thinking" });
+      const message = await model.invoke(state.messages, { signal });
+      for (const { id, name, args } of message.tool_calls ?? []) onEvent?.({ type: "tool_call", id, name, args });
+      return { messages: [message], turns: state.turns + 1 };
+    })
     .addNode("tools", new ToolNode(tools))
     .addEdge(START, "model")
     .addConditionalEdges("model", (state) => {
@@ -60,14 +75,16 @@ export async function runAgent(model: ToolModel, tools: StructuredToolInterface[
     }, ["tools", END])
     .addEdge("tools", "model")
     .compile();
-  const result = await graph.invoke({ messages: [new SystemMessage(system), new HumanMessage(query)] },
+  const result = await graph.invoke({ messages: [...history, new HumanMessage(query)] },
     { signal, recursionLimit: maxTurns * 2 + 2 });
+  const added = result.messages.slice(history.length);
   const last = result.messages.at(-1) as AIMessage;
   const stopped = !!last.tool_calls?.length;
   return {
     answer: stopped ? "Stopped: the turn limit was reached before a final answer." : String(last.content),
-    toolCalls: result.messages.flatMap((m) => m instanceof AIMessage ? m.tool_calls ?? [] : [])
-      .map(({ name, args }) => ({ name, args })),
+    toolCalls: added.flatMap((m) => m instanceof AIMessage ? m.tool_calls ?? [] : []).map(({ name, args }) => ({ name, args })),
     turns: result.turns, stopped, messages: result.messages,
   };
 }
+
+export const startConversation = (system: string): BaseMessage[] => [new SystemMessage(system)];

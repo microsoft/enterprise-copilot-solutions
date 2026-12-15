@@ -28,18 +28,21 @@ export WORKIQ_CLIENT_ID="<public-client-app-uuid>"
 export MODEL_BASE_URL="https://api.openai.com/v1"   # or an Azure OpenAI .../openai/v1 endpoint
 export MODEL_NAME="<tool-calling-model>"
 export MODEL_API_KEY="<provider-credential>"
-npm start -- --config scopes.local.json --scope project-docs --query "What were the decisions in the kickoff minutes?"
+npm start -- --config scopes.local.json --scope project-docs
 ```
+
+Without `--query`, the CLI starts a multi-turn chat. Follow-up questions keep the earlier conversation, including documents already read; `/new` starts over and `/exit` quits. Add `--query "..."` for a single question. A spinner shows while the agent works, and each tool call is printed as `⚙ tool call`.
 
 Options:
 
+- `--debug` prints each tool call's full input and output, with nested JSON decoded.
 - `--max-documents` sets how many distinct documents the agent should read. The default is 5.
 - `--max-passages` sets how many passages to use from each `semantic_search` call. The default is 8.
 - `--output <path>` writes the full transcript to a new file that only you can read.
 
 Sign-in uses the device code flow, pinned to `WORKIQ_TENANT_ID`. For local development you can set `WORKIQ_TOKEN_CACHE=.token-cache.local.json` to reuse tokens between runs. That file contains plaintext refresh tokens, is ignored by Git and must not be used on shared machines. Delete it to sign out.
 
-The CLI prints the answer, then every tool call the model made. It flags any `retrieve` call that was not limited to the configured locations.
+Answers are followed by a numbered list of sources. Tool calls are printed as they happen, and a `retrieve` call that is not limited to the configured locations is flagged.
 
 ```sh
 npm run typecheck
