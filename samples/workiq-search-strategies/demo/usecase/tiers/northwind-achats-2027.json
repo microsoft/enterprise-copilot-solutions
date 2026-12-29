@@ -1,0 +1,918 @@
+{
+  "id": "northwind-achats-2027",
+  "lang": "fr",
+  "role": "decoy",
+  "title": "Northwind Hôtellerie — Politique Achats et Fournisseurs 2027",
+  "fileName": "Northwind - Politique Achats et Fournisseurs 2027 (synthetique).docx",
+  "titleKeyword": "northwind",
+  "docKeyword": "achats et fournisseurs",
+  "synthetic": "DOCUMENT SYNTHÉTIQUE DE TEST. Document entièrement fictif, créé pour tester la recherche et la lecture de documents. Northwind Hôtellerie et toutes les règles et valeurs de ce document sont inventées. Ne pas appliquer.",
+  "pages": [
+    {
+      "blocks": [
+        {
+          "title": "Northwind Hôtellerie"
+        },
+        {
+          "subtitle": "Politique Achats et Fournisseurs 2027"
+        },
+        {
+          "p": "Version 2027 — applicable au 1er janvier 2027. Propriétaire : Direction des achats."
+        },
+        {
+          "note": "DOCUMENT SYNTHÉTIQUE DE TEST. Document entièrement fictif, créé pour tester la recherche et la lecture de documents. Northwind Hôtellerie et toutes les règles et valeurs de ce document sont inventées. Ne pas appliquer."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "Sommaire"
+        },
+        {
+          "table": [
+            [
+              "Chapitre",
+              "Page"
+            ],
+            [
+              "1. Principes généraux",
+              "3"
+            ],
+            [
+              "2. Expression du besoin",
+              "7"
+            ],
+            [
+              "3. Mise en concurrence",
+              "11"
+            ],
+            [
+              "4. Approbation des commandes",
+              "15"
+            ],
+            [
+              "5. Référencement des fournisseurs",
+              "19"
+            ],
+            [
+              "6. Contrats",
+              "23"
+            ],
+            [
+              "7. Réception et paiement",
+              "27"
+            ],
+            [
+              "8. Dérogations et contrôle",
+              "32"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "1. Principes généraux"
+        },
+        {
+          "h2": "1.1 Champ d’application des achats"
+        },
+        {
+          "p": "La présente section encadre champ d’application des achats au sein de Northwind Hôtellerie. Elle s’applique à toutes les agences et à tous les collaborateurs concernés, y compris les intérimaires et les stagiaires lorsqu’ils engagent l’entreprise."
+        },
+        {
+          "p": "Pour champ d’application des achats, le seuil de référence est fixé à 2 800 € hors taxes par commande. En dessous de ce seuil, le manager direct (N+1) valide seul ; au-delà, l’accord de la direction juridique est requis dans un délai de 9 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les agences ouvertes en cours d’année appliquent la présente section dès leur ouverture. Les règles transitoires éventuelles sont publiées par note de la direction concernée."
+        },
+        {
+          "p": "Les pièces justificatives sont conservées dans l’outil de gestion pendant dix ans. Le contrôle de gestion peut demander tout complément dans un délai de trente jours."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "1.2 Éthique et conflits d’intérêts"
+        },
+        {
+          "p": "Les dispositions qui suivent concernent éthique et conflits d’intérêts. Elles visent à garantir un traitement homogène entre les directions régionales et à faciliter le contrôle a posteriori."
+        },
+        {
+          "p": "Pour éthique et conflits d’intérêts, le seuil de référence est fixé à 2 200 € hors taxes par commande. En dessous de ce seuil, le directeur régional valide seul ; au-delà, l’accord de le responsable administratif et financier (RAF) régional est requis dans un délai de 17 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Toute dérogation est tracée dans l’outil, avec son motif et le nom de la personne qui l’a accordée. Une dérogation ne vaut que pour l’opération concernée et ne crée pas de précédent."
+        },
+        {
+          "p": "En cas de doute sur l’application de cette section, le collaborateur consulte son correspondant administratif et financier avant d’engager la dépense, et non après."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "1.3 Séparation des tâches"
+        },
+        {
+          "p": "Les dispositions qui suivent concernent séparation des tâches. Elles visent à garantir un traitement homogène entre les directions régionales et à faciliter le contrôle a posteriori."
+        },
+        {
+          "p": "Pour séparation des tâches, le seuil de référence est fixé à 4 000 € hors taxes par commande. En dessous de ce seuil, le contrôle de gestion valide seul ; au-delà, l’accord de le directeur régional est requis dans un délai de 11 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "table": [
+            [
+              "Situation",
+              "Montant",
+              "Validation"
+            ],
+            [
+              "Cas 1",
+              "700 € maximum",
+              "contrôle de gestion"
+            ],
+            [
+              "Cas 2",
+              "3 800 € maximum",
+              "manager direct (N+1)"
+            ],
+            [
+              "Cas 3",
+              "1 550 € maximum",
+              "responsable de l’agence"
+            ]
+          ]
+        },
+        {
+          "p": "En cas de doute sur l’application de cette section, le collaborateur consulte son correspondant administratif et financier avant d’engager la dépense, et non après."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "1.4 Achats responsables"
+        },
+        {
+          "p": "La présente section encadre achats responsables au sein de Northwind Hôtellerie. Elle s’applique à toutes les agences et à tous les collaborateurs concernés, y compris les intérimaires et les stagiaires lorsqu’ils engagent l’entreprise."
+        },
+        {
+          "p": "Pour achats responsables, le seuil de référence est fixé à 3 700 € hors taxes par commande. En dessous de ce seuil, la direction juridique valide seul ; au-delà, l’accord de le contrôle de gestion est requis dans un délai de 19 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les données personnelles collectées à cette occasion sont limitées au strict nécessaire et traitées conformément à la politique de protection des données du groupe."
+        },
+        {
+          "p": "Les pièces justificatives sont conservées dans l’outil de gestion pendant dix ans. Le contrôle de gestion peut demander tout complément dans un délai de trente jours."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "2. Expression du besoin"
+        },
+        {
+          "h2": "2.1 Demande d’achat"
+        },
+        {
+          "p": "Cette section précise les règles relatives à demande d’achat. Elle complète les principes généraux de la politique et prévaut sur les usages locaux des agences en cas de divergence."
+        },
+        {
+          "p": "Pour demande d’achat, le seuil de référence est fixé à 7 700 € hors taxes par commande. En dessous de ce seuil, le responsable de l’agence valide seul ; au-delà, l’accord de la direction des ressources humaines est requis dans un délai de 3 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Le contrôle interne vérifie chaque trimestre un échantillon d’opérations tiré au hasard. Les écarts constatés sont signalés au responsable de l’agence, qui dispose de quinze jours pour y répondre."
+        },
+        {
+          "p": "Toute dérogation est tracée dans l’outil, avec son motif et le nom de la personne qui l’a accordée. Une dérogation ne vaut que pour l’opération concernée et ne crée pas de précédent."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "2.2 Budget et engagement"
+        },
+        {
+          "p": "Objet : fixer le cadre applicable à budget et engagement. Les responsables d’agence veillent à ce que leurs équipes en aient connaissance avant toute opération concernée."
+        },
+        {
+          "p": "Pour budget et engagement, le seuil de référence est fixé à 7 400 € hors taxes par commande. En dessous de ce seuil, le contrôle de gestion valide seul ; au-delà, l’accord de le responsable de l’agence est requis dans un délai de 19 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "table": [
+            [
+              "Situation",
+              "Montant",
+              "Validation"
+            ],
+            [
+              "Cas 1",
+              "2 300 € maximum",
+              "direction des achats"
+            ],
+            [
+              "Cas 2",
+              "2 850 € maximum",
+              "responsable administratif et financier (RAF) régional"
+            ],
+            [
+              "Cas 3",
+              "1 300 € maximum",
+              "direction des achats"
+            ]
+          ]
+        },
+        {
+          "p": "Les montants s’entendent toutes taxes comprises, sauf mention contraire. Les opérations en devises sont converties au cours du jour de l’engagement publié par la trésorerie."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "2.3 Achats récurrents"
+        },
+        {
+          "p": "La présente section encadre achats récurrents au sein de Northwind Hôtellerie. Elle s’applique à toutes les agences et à tous les collaborateurs concernés, y compris les intérimaires et les stagiaires lorsqu’ils engagent l’entreprise."
+        },
+        {
+          "p": "Pour achats récurrents, le seuil de référence est fixé à 7 500 € hors taxes par commande. En dessous de ce seuil, le manager direct (N+1) valide seul ; au-delà, l’accord de le contrôle de gestion est requis dans un délai de 5 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les montants s’entendent toutes taxes comprises, sauf mention contraire. Les opérations en devises sont converties au cours du jour de l’engagement publié par la trésorerie."
+        },
+        {
+          "p": "En cas de doute sur l’application de cette section, le collaborateur consulte son correspondant administratif et financier avant d’engager la dépense, et non après."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "2.4 Achats immobilisés"
+        },
+        {
+          "p": "Cette section précise les règles relatives à achats immobilisés. Elle complète les principes généraux de la politique et prévaut sur les usages locaux des agences en cas de divergence."
+        },
+        {
+          "p": "Pour achats immobilisés, le seuil de référence est fixé à 9 800 € hors taxes par commande. En dessous de ce seuil, le responsable de l’agence valide seul ; au-delà, l’accord de le manager direct (N+1) est requis dans un délai de 5 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "En cas de doute sur l’application de cette section, le collaborateur consulte son correspondant administratif et financier avant d’engager la dépense, et non après."
+        },
+        {
+          "p": "Toute dérogation est tracée dans l’outil, avec son motif et le nom de la personne qui l’a accordée. Une dérogation ne vaut que pour l’opération concernée et ne crée pas de précédent."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "3. Mise en concurrence"
+        },
+        {
+          "h2": "3.1 Nombre de devis"
+        },
+        {
+          "p": "Cette section précise les règles relatives à nombre de devis. Elle complète les principes généraux de la politique et prévaut sur les usages locaux des agences en cas de divergence."
+        },
+        {
+          "p": "Pour nombre de devis, le seuil de référence est fixé à 7 300 € hors taxes par commande. En dessous de ce seuil, le responsable de l’agence valide seul ; au-delà, l’accord de la direction des achats est requis dans un délai de 12 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "table": [
+            [
+              "Situation",
+              "Montant",
+              "Validation"
+            ],
+            [
+              "Cas 1",
+              "1 000 € maximum",
+              "direction des achats"
+            ],
+            [
+              "Cas 2",
+              "1 950 € maximum",
+              "responsable de l’agence"
+            ],
+            [
+              "Cas 3",
+              "400 € maximum",
+              "contrôle de gestion"
+            ]
+          ]
+        },
+        {
+          "p": "Les données personnelles collectées à cette occasion sont limitées au strict nécessaire et traitées conformément à la politique de protection des données du groupe."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "3.2 Appel d’offres"
+        },
+        {
+          "p": "La présente section encadre appel d’offres au sein de Northwind Hôtellerie. Elle s’applique à toutes les agences et à tous les collaborateurs concernés, y compris les intérimaires et les stagiaires lorsqu’ils engagent l’entreprise."
+        },
+        {
+          "p": "Pour appel d’offres, le seuil de référence est fixé à 2 600 € hors taxes par commande. En dessous de ce seuil, la direction juridique valide seul ; au-delà, l’accord de le directeur régional est requis dans un délai de 9 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Toute dérogation est tracée dans l’outil, avec son motif et le nom de la personne qui l’a accordée. Une dérogation ne vaut que pour l’opération concernée et ne crée pas de précédent."
+        },
+        {
+          "p": "Les données personnelles collectées à cette occasion sont limitées au strict nécessaire et traitées conformément à la politique de protection des données du groupe."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "3.3 Critères de sélection"
+        },
+        {
+          "p": "Les dispositions qui suivent concernent critères de sélection. Elles visent à garantir un traitement homogène entre les directions régionales et à faciliter le contrôle a posteriori."
+        },
+        {
+          "p": "Pour critères de sélection, le seuil de référence est fixé à 7 000 € hors taxes par commande. En dessous de ce seuil, le manager direct (N+1) valide seul ; au-delà, l’accord de le contrôle de gestion est requis dans un délai de 18 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les montants s’entendent toutes taxes comprises, sauf mention contraire. Les opérations en devises sont converties au cours du jour de l’engagement publié par la trésorerie."
+        },
+        {
+          "p": "Le contrôle interne vérifie chaque trimestre un échantillon d’opérations tiré au hasard. Les écarts constatés sont signalés au responsable de l’agence, qui dispose de quinze jours pour y répondre."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "3.4 Négociation"
+        },
+        {
+          "p": "Cette section précise les règles relatives à négociation. Elle complète les principes généraux de la politique et prévaut sur les usages locaux des agences en cas de divergence."
+        },
+        {
+          "p": "Pour négociation, le seuil de référence est fixé à 8 800 € hors taxes par commande. En dessous de ce seuil, la direction des ressources humaines valide seul ; au-delà, l’accord de la direction des achats est requis dans un délai de 11 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "table": [
+            [
+              "Situation",
+              "Montant",
+              "Validation"
+            ],
+            [
+              "Cas 1",
+              "4 500 € maximum",
+              "responsable de l’agence"
+            ],
+            [
+              "Cas 2",
+              "3 000 € maximum",
+              "responsable administratif et financier (RAF) régional"
+            ],
+            [
+              "Cas 3",
+              "600 € maximum",
+              "contrôle de gestion"
+            ]
+          ]
+        },
+        {
+          "p": "Toute dérogation est tracée dans l’outil, avec son motif et le nom de la personne qui l’a accordée. Une dérogation ne vaut que pour l’opération concernée et ne crée pas de précédent."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "4. Approbation des commandes"
+        },
+        {
+          "h2": "4.1 Niveaux d’approbation"
+        },
+        {
+          "p": "La présente section encadre niveaux d’approbation au sein de Northwind Hôtellerie. Elle s’applique à toutes les agences et à tous les collaborateurs concernés, y compris les intérimaires et les stagiaires lorsqu’ils engagent l’entreprise."
+        },
+        {
+          "p": "Pour niveaux d’approbation, le seuil de référence est fixé à 5 200 € hors taxes par commande. En dessous de ce seuil, le responsable administratif et financier (RAF) régional valide seul ; au-delà, l’accord de le contrôle de gestion est requis dans un délai de 14 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les données personnelles collectées à cette occasion sont limitées au strict nécessaire et traitées conformément à la politique de protection des données du groupe."
+        },
+        {
+          "p": "Les manquements répétés peuvent entraîner la suspension des délégations accordées, sans préjudice des suites disciplinaires prévues par le règlement intérieur."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "4.2 Commandes urgentes"
+        },
+        {
+          "p": "Les dispositions qui suivent concernent commandes urgentes. Elles visent à garantir un traitement homogène entre les directions régionales et à faciliter le contrôle a posteriori."
+        },
+        {
+          "p": "Pour commandes urgentes, le seuil de référence est fixé à 1 100 € hors taxes par commande. En dessous de ce seuil, le contrôle de gestion valide seul ; au-delà, l’accord de la direction juridique est requis dans un délai de 16 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Le contrôle interne vérifie chaque trimestre un échantillon d’opérations tiré au hasard. Les écarts constatés sont signalés au responsable de l’agence, qui dispose de quinze jours pour y répondre."
+        },
+        {
+          "p": "Les montants s’entendent toutes taxes comprises, sauf mention contraire. Les opérations en devises sont converties au cours du jour de l’engagement publié par la trésorerie."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "4.3 Fractionnement interdit"
+        },
+        {
+          "p": "Cette section précise les règles relatives à fractionnement interdit. Elle complète les principes généraux de la politique et prévaut sur les usages locaux des agences en cas de divergence."
+        },
+        {
+          "p": "Pour fractionnement interdit, le seuil de référence est fixé à 800 € hors taxes par commande. En dessous de ce seuil, le manager direct (N+1) valide seul ; au-delà, l’accord de le responsable de l’agence est requis dans un délai de 3 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "table": [
+            [
+              "Situation",
+              "Montant",
+              "Validation"
+            ],
+            [
+              "Cas 1",
+              "2 900 € maximum",
+              "direction des ressources humaines"
+            ],
+            [
+              "Cas 2",
+              "2 150 € maximum",
+              "responsable administratif et financier (RAF) régional"
+            ],
+            [
+              "Cas 3",
+              "4 550 € maximum",
+              "responsable administratif et financier (RAF) régional"
+            ]
+          ]
+        },
+        {
+          "p": "Les données personnelles collectées à cette occasion sont limitées au strict nécessaire et traitées conformément à la politique de protection des données du groupe."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "4.4 Délégations de signature"
+        },
+        {
+          "p": "Objet : fixer le cadre applicable à délégations de signature. Les responsables d’agence veillent à ce que leurs équipes en aient connaissance avant toute opération concernée."
+        },
+        {
+          "p": "Pour délégations de signature, le seuil de référence est fixé à 4 000 € hors taxes par commande. En dessous de ce seuil, le contrôle de gestion valide seul ; au-delà, l’accord de le responsable administratif et financier (RAF) régional est requis dans un délai de 5 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Toute dérogation est tracée dans l’outil, avec son motif et le nom de la personne qui l’a accordée. Une dérogation ne vaut que pour l’opération concernée et ne crée pas de précédent."
+        },
+        {
+          "p": "Le contrôle interne vérifie chaque trimestre un échantillon d’opérations tiré au hasard. Les écarts constatés sont signalés au responsable de l’agence, qui dispose de quinze jours pour y répondre."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "5. Référencement des fournisseurs"
+        },
+        {
+          "h2": "5.1 Évaluation initiale"
+        },
+        {
+          "p": "Cette section précise les règles relatives à évaluation initiale. Elle complète les principes généraux de la politique et prévaut sur les usages locaux des agences en cas de divergence."
+        },
+        {
+          "p": "Pour évaluation initiale, le seuil de référence est fixé à 5 200 € hors taxes par commande. En dessous de ce seuil, le responsable administratif et financier (RAF) régional valide seul ; au-delà, l’accord de le contrôle de gestion est requis dans un délai de 12 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "En cas de doute sur l’application de cette section, le collaborateur consulte son correspondant administratif et financier avant d’engager la dépense, et non après."
+        },
+        {
+          "p": "Toute dérogation est tracée dans l’outil, avec son motif et le nom de la personne qui l’a accordée. Une dérogation ne vaut que pour l’opération concernée et ne crée pas de précédent."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "5.2 Fournisseurs locaux des agences"
+        },
+        {
+          "p": "Cette section précise les règles relatives à fournisseurs locaux des agences. Elle complète les principes généraux de la politique et prévaut sur les usages locaux des agences en cas de divergence."
+        },
+        {
+          "p": "Pour fournisseurs locaux des agences, le seuil de référence est fixé à 4 900 € hors taxes par commande. En dessous de ce seuil, le contrôle de gestion valide seul ; au-delà, l’accord de la direction des achats est requis dans un délai de 14 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "table": [
+            [
+              "Situation",
+              "Montant",
+              "Validation"
+            ],
+            [
+              "Cas 1",
+              "3 800 € maximum",
+              "direction juridique"
+            ],
+            [
+              "Cas 2",
+              "1 300 € maximum",
+              "manager direct (N+1)"
+            ],
+            [
+              "Cas 3",
+              "3 550 € maximum",
+              "direction des achats"
+            ]
+          ]
+        },
+        {
+          "p": "En cas de doute sur l’application de cette section, le collaborateur consulte son correspondant administratif et financier avant d’engager la dépense, et non après."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "5.3 Revue annuelle"
+        },
+        {
+          "p": "Cette section précise les règles relatives à revue annuelle. Elle complète les principes généraux de la politique et prévaut sur les usages locaux des agences en cas de divergence."
+        },
+        {
+          "p": "Pour revue annuelle, le seuil de référence est fixé à 6 900 € hors taxes par commande. En dessous de ce seuil, la direction juridique valide seul ; au-delà, l’accord de le manager direct (N+1) est requis dans un délai de 4 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les manquements répétés peuvent entraîner la suspension des délégations accordées, sans préjudice des suites disciplinaires prévues par le règlement intérieur."
+        },
+        {
+          "p": "Les données personnelles collectées à cette occasion sont limitées au strict nécessaire et traitées conformément à la politique de protection des données du groupe."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "5.4 Déréférencement"
+        },
+        {
+          "p": "Objet : fixer le cadre applicable à déréférencement. Les responsables d’agence veillent à ce que leurs équipes en aient connaissance avant toute opération concernée."
+        },
+        {
+          "p": "Pour déréférencement, le seuil de référence est fixé à 1 100 € hors taxes par commande. En dessous de ce seuil, la direction juridique valide seul ; au-delà, l’accord de le responsable de l’agence est requis dans un délai de 20 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les montants s’entendent toutes taxes comprises, sauf mention contraire. Les opérations en devises sont converties au cours du jour de l’engagement publié par la trésorerie."
+        },
+        {
+          "p": "Toute dérogation est tracée dans l’outil, avec son motif et le nom de la personne qui l’a accordée. Une dérogation ne vaut que pour l’opération concernée et ne crée pas de précédent."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "6. Contrats"
+        },
+        {
+          "h2": "6.1 Bons de commande et contrats cadres"
+        },
+        {
+          "p": "Objet : fixer le cadre applicable à bons de commande et contrats cadres. Les responsables d’agence veillent à ce que leurs équipes en aient connaissance avant toute opération concernée."
+        },
+        {
+          "p": "Pour bons de commande et contrats cadres, le seuil de référence est fixé à 1 500 € hors taxes par commande. En dessous de ce seuil, le responsable de l’agence valide seul ; au-delà, l’accord de le contrôle de gestion est requis dans un délai de 12 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "table": [
+            [
+              "Situation",
+              "Montant",
+              "Validation"
+            ],
+            [
+              "Cas 1",
+              "4 400 € maximum",
+              "direction des achats"
+            ],
+            [
+              "Cas 2",
+              "500 € maximum",
+              "direction juridique"
+            ],
+            [
+              "Cas 3",
+              "350 € maximum",
+              "manager direct (N+1)"
+            ]
+          ]
+        },
+        {
+          "p": "Les données personnelles collectées à cette occasion sont limitées au strict nécessaire et traitées conformément à la politique de protection des données du groupe."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "6.2 Clauses obligatoires"
+        },
+        {
+          "p": "Les dispositions qui suivent concernent clauses obligatoires. Elles visent à garantir un traitement homogène entre les directions régionales et à faciliter le contrôle a posteriori."
+        },
+        {
+          "p": "Pour clauses obligatoires, le seuil de référence est fixé à 1 500 € hors taxes par commande. En dessous de ce seuil, le manager direct (N+1) valide seul ; au-delà, l’accord de le directeur régional est requis dans un délai de 10 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "En cas de doute sur l’application de cette section, le collaborateur consulte son correspondant administratif et financier avant d’engager la dépense, et non après."
+        },
+        {
+          "p": "Le contrôle interne vérifie chaque trimestre un échantillon d’opérations tiré au hasard. Les écarts constatés sont signalés au responsable de l’agence, qui dispose de quinze jours pour y répondre."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "6.3 Renouvellement"
+        },
+        {
+          "p": "La présente section encadre renouvellement au sein de Northwind Hôtellerie. Elle s’applique à toutes les agences et à tous les collaborateurs concernés, y compris les intérimaires et les stagiaires lorsqu’ils engagent l’entreprise."
+        },
+        {
+          "p": "Pour renouvellement, le seuil de référence est fixé à 2 800 € hors taxes par commande. En dessous de ce seuil, le responsable de l’agence valide seul ; au-delà, l’accord de le contrôle de gestion est requis dans un délai de 8 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les manquements répétés peuvent entraîner la suspension des délégations accordées, sans préjudice des suites disciplinaires prévues par le règlement intérieur."
+        },
+        {
+          "p": "Les montants s’entendent toutes taxes comprises, sauf mention contraire. Les opérations en devises sont converties au cours du jour de l’engagement publié par la trésorerie."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "6.4 Résiliation"
+        },
+        {
+          "p": "La présente section encadre résiliation au sein de Northwind Hôtellerie. Elle s’applique à toutes les agences et à tous les collaborateurs concernés, y compris les intérimaires et les stagiaires lorsqu’ils engagent l’entreprise."
+        },
+        {
+          "p": "Pour résiliation, le seuil de référence est fixé à 3 300 € hors taxes par commande. En dessous de ce seuil, la direction des ressources humaines valide seul ; au-delà, l’accord de le contrôle de gestion est requis dans un délai de 15 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "table": [
+            [
+              "Situation",
+              "Montant",
+              "Validation"
+            ],
+            [
+              "Cas 1",
+              "1 100 € maximum",
+              "contrôle de gestion"
+            ],
+            [
+              "Cas 2",
+              "4 100 € maximum",
+              "responsable de l’agence"
+            ],
+            [
+              "Cas 3",
+              "200 € maximum",
+              "manager direct (N+1)"
+            ]
+          ]
+        },
+        {
+          "p": "Les manquements répétés peuvent entraîner la suspension des délégations accordées, sans préjudice des suites disciplinaires prévues par le règlement intérieur."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "7. Réception et paiement"
+        },
+        {
+          "h2": "7.1 Réception des prestations"
+        },
+        {
+          "p": "Les dispositions qui suivent concernent réception des prestations. Elles visent à garantir un traitement homogène entre les directions régionales et à faciliter le contrôle a posteriori."
+        },
+        {
+          "p": "Pour réception des prestations, le seuil de référence est fixé à 5 100 € hors taxes par commande. En dessous de ce seuil, la direction juridique valide seul ; au-delà, l’accord de la direction des ressources humaines est requis dans un délai de 13 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les manquements répétés peuvent entraîner la suspension des délégations accordées, sans préjudice des suites disciplinaires prévues par le règlement intérieur."
+        },
+        {
+          "p": "Les montants s’entendent toutes taxes comprises, sauf mention contraire. Les opérations en devises sont converties au cours du jour de l’engagement publié par la trésorerie."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "7.2 Rapprochement des factures"
+        },
+        {
+          "p": "Les dispositions qui suivent concernent rapprochement des factures. Elles visent à garantir un traitement homogène entre les directions régionales et à faciliter le contrôle a posteriori."
+        },
+        {
+          "p": "Pour rapprochement des factures, le seuil de référence est fixé à 7 600 € hors taxes par commande. En dessous de ce seuil, le manager direct (N+1) valide seul ; au-delà, l’accord de la direction des achats est requis dans un délai de 15 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les données personnelles collectées à cette occasion sont limitées au strict nécessaire et traitées conformément à la politique de protection des données du groupe."
+        },
+        {
+          "p": "Les pièces justificatives sont conservées dans l’outil de gestion pendant dix ans. Le contrôle de gestion peut demander tout complément dans un délai de trente jours."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "7.3 Délais de paiement"
+        },
+        {
+          "p": "La présente section encadre délais de paiement au sein de Northwind Hôtellerie. Elle s’applique à toutes les agences et à tous les collaborateurs concernés, y compris les intérimaires et les stagiaires lorsqu’ils engagent l’entreprise."
+        },
+        {
+          "p": "Pour délais de paiement, le seuil de référence est fixé à 6 900 € hors taxes par commande. En dessous de ce seuil, la direction juridique valide seul ; au-delà, l’accord de le directeur régional est requis dans un délai de 19 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "table": [
+            [
+              "Situation",
+              "Montant",
+              "Validation"
+            ],
+            [
+              "Cas 1",
+              "200 € maximum",
+              "contrôle de gestion"
+            ],
+            [
+              "Cas 2",
+              "4 900 € maximum",
+              "direction des ressources humaines"
+            ],
+            [
+              "Cas 3",
+              "4 650 € maximum",
+              "responsable administratif et financier (RAF) régional"
+            ]
+          ]
+        },
+        {
+          "p": "Le contrôle interne vérifie chaque trimestre un échantillon d’opérations tiré au hasard. Les écarts constatés sont signalés au responsable de l’agence, qui dispose de quinze jours pour y répondre."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "7.4 Litiges fournisseurs"
+        },
+        {
+          "p": "Cette section précise les règles relatives à litiges fournisseurs. Elle complète les principes généraux de la politique et prévaut sur les usages locaux des agences en cas de divergence."
+        },
+        {
+          "p": "Pour litiges fournisseurs, le seuil de référence est fixé à 4 900 € hors taxes par commande. En dessous de ce seuil, le responsable administratif et financier (RAF) régional valide seul ; au-delà, l’accord de la direction des achats est requis dans un délai de 14 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les montants s’entendent toutes taxes comprises, sauf mention contraire. Les opérations en devises sont converties au cours du jour de l’engagement publié par la trésorerie."
+        },
+        {
+          "p": "Les manquements répétés peuvent entraîner la suspension des délégations accordées, sans préjudice des suites disciplinaires prévues par le règlement intérieur."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "7.5 Avoirs et remises"
+        },
+        {
+          "p": "Les dispositions qui suivent concernent avoirs et remises. Elles visent à garantir un traitement homogène entre les directions régionales et à faciliter le contrôle a posteriori."
+        },
+        {
+          "p": "Pour avoirs et remises, le seuil de référence est fixé à 2 900 € hors taxes par commande. En dessous de ce seuil, le contrôle de gestion valide seul ; au-delà, l’accord de le responsable de l’agence est requis dans un délai de 14 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les données personnelles collectées à cette occasion sont limitées au strict nécessaire et traitées conformément à la politique de protection des données du groupe."
+        },
+        {
+          "p": "Les pièces justificatives sont conservées dans l’outil de gestion pendant dix ans. Le contrôle de gestion peut demander tout complément dans un délai de trente jours."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "8. Dérogations et contrôle"
+        },
+        {
+          "h2": "8.1 Procédure de dérogation achats"
+        },
+        {
+          "p": "Les dispositions qui suivent concernent procédure de dérogation achats. Elles visent à garantir un traitement homogène entre les directions régionales et à faciliter le contrôle a posteriori."
+        },
+        {
+          "p": "Pour procédure de dérogation achats, le seuil de référence est fixé à 8 100 € hors taxes par commande. En dessous de ce seuil, la direction juridique valide seul ; au-delà, l’accord de le manager direct (N+1) est requis dans un délai de 7 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "table": [
+            [
+              "Situation",
+              "Montant",
+              "Validation"
+            ],
+            [
+              "Cas 1",
+              "4 700 € maximum",
+              "contrôle de gestion"
+            ],
+            [
+              "Cas 2",
+              "4 650 € maximum",
+              "manager direct (N+1)"
+            ],
+            [
+              "Cas 3",
+              "1 400 € maximum",
+              "responsable administratif et financier (RAF) régional"
+            ]
+          ]
+        },
+        {
+          "p": "Les données personnelles collectées à cette occasion sont limitées au strict nécessaire et traitées conformément à la politique de protection des données du groupe."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "8.2 Audit des achats"
+        },
+        {
+          "p": "Cette section précise les règles relatives à audit des achats. Elle complète les principes généraux de la politique et prévaut sur les usages locaux des agences en cas de divergence."
+        },
+        {
+          "p": "Pour audit des achats, le seuil de référence est fixé à 3 800 € hors taxes par commande. En dessous de ce seuil, la direction des achats valide seul ; au-delà, l’accord de le responsable administratif et financier (RAF) régional est requis dans un délai de 12 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les données personnelles collectées à cette occasion sont limitées au strict nécessaire et traitées conformément à la politique de protection des données du groupe."
+        },
+        {
+          "p": "Les pièces justificatives sont conservées dans l’outil de gestion pendant dix ans. Le contrôle de gestion peut demander tout complément dans un délai de trente jours."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "8.3 Indicateurs"
+        },
+        {
+          "p": "Cette section précise les règles relatives à indicateurs. Elle complète les principes généraux de la politique et prévaut sur les usages locaux des agences en cas de divergence."
+        },
+        {
+          "p": "Pour indicateurs, le seuil de référence est fixé à 9 700 € hors taxes par commande. En dessous de ce seuil, le responsable de l’agence valide seul ; au-delà, l’accord de la direction des ressources humaines est requis dans un délai de 20 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "En cas de doute sur l’application de cette section, le collaborateur consulte son correspondant administratif et financier avant d’engager la dépense, et non après."
+        },
+        {
+          "p": "Les agences ouvertes en cours d’année appliquent la présente section dès leur ouverture. Les règles transitoires éventuelles sont publiées par note de la direction concernée."
+        }
+      ]
+    }
+  ],
+  "questions": []
+}

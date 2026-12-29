@@ -1,0 +1,887 @@
+{
+  "id": "northwind-teletravail-2027",
+  "lang": "fr",
+  "role": "decoy",
+  "title": "Northwind Hôtellerie — Télétravail et équipement 2027",
+  "fileName": "Northwind - Teletravail et equipement 2027 (synthetique).docx",
+  "titleKeyword": "northwind",
+  "docKeyword": "teletravail",
+  "synthetic": "DOCUMENT SYNTHÉTIQUE DE TEST. Document entièrement fictif, créé pour tester la recherche et la lecture de documents. Northwind Hôtellerie et toutes les règles et valeurs de ce document sont inventées. Ne pas appliquer.",
+  "pages": [
+    {
+      "blocks": [
+        {
+          "title": "Northwind Hôtellerie"
+        },
+        {
+          "subtitle": "Télétravail et équipement 2027"
+        },
+        {
+          "p": "Version 2027 — applicable au 1er janvier 2027. Propriétaire : Direction des ressources humaines."
+        },
+        {
+          "note": "DOCUMENT SYNTHÉTIQUE DE TEST. Document entièrement fictif, créé pour tester la recherche et la lecture de documents. Northwind Hôtellerie et toutes les règles et valeurs de ce document sont inventées. Ne pas appliquer."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "Sommaire"
+        },
+        {
+          "table": [
+            [
+              "Chapitre",
+              "Page"
+            ],
+            [
+              "1. Cadre du télétravail",
+              "3"
+            ],
+            [
+              "2. Organisation",
+              "7"
+            ],
+            [
+              "3. Équipement",
+              "10"
+            ],
+            [
+              "4. Frais",
+              "14"
+            ],
+            [
+              "5. Sécurité",
+              "18"
+            ],
+            [
+              "6. Santé",
+              "21"
+            ],
+            [
+              "7. Lieux",
+              "24"
+            ],
+            [
+              "8. Suivi",
+              "27"
+            ],
+            [
+              "9. Dispositions finales",
+              "31"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "1. Cadre du télétravail"
+        },
+        {
+          "h2": "1.1 Éligibilité au télétravail"
+        },
+        {
+          "p": "Cette section précise les règles relatives à éligibilité au télétravail. Elle complète les principes généraux de la politique et prévaut sur les usages locaux des agences en cas de divergence."
+        },
+        {
+          "p": "Pour éligibilité au télétravail, le seuil de référence est fixé à 1 000 € par collaborateur et par an. En dessous de ce seuil, le contrôle de gestion valide seul ; au-delà, l’accord de la direction des achats est requis dans un délai de 4 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Toute dérogation est tracée dans l’outil, avec son motif et le nom de la personne qui l’a accordée. Une dérogation ne vaut que pour l’opération concernée et ne crée pas de précédent."
+        },
+        {
+          "p": "Le contrôle interne vérifie chaque trimestre un échantillon d’opérations tiré au hasard. Les écarts constatés sont signalés au responsable de l’agence, qui dispose de quinze jours pour y répondre."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "1.2 Nombre de jours"
+        },
+        {
+          "p": "La présente section encadre nombre de jours au sein de Northwind Hôtellerie. Elle s’applique à toutes les agences et à tous les collaborateurs concernés, y compris les intérimaires et les stagiaires lorsqu’ils engagent l’entreprise."
+        },
+        {
+          "p": "Pour nombre de jours, le seuil de référence est fixé à 4 700 € par collaborateur et par an. En dessous de ce seuil, la direction juridique valide seul ; au-delà, l’accord de le manager direct (N+1) est requis dans un délai de 14 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les montants s’entendent toutes taxes comprises, sauf mention contraire. Les opérations en devises sont converties au cours du jour de l’engagement publié par la trésorerie."
+        },
+        {
+          "p": "Toute dérogation est tracée dans l’outil, avec son motif et le nom de la personne qui l’a accordée. Une dérogation ne vaut que pour l’opération concernée et ne crée pas de précédent."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "1.3 Avenant au contrat"
+        },
+        {
+          "p": "La présente section encadre avenant au contrat au sein de Northwind Hôtellerie. Elle s’applique à toutes les agences et à tous les collaborateurs concernés, y compris les intérimaires et les stagiaires lorsqu’ils engagent l’entreprise."
+        },
+        {
+          "p": "Pour avenant au contrat, le seuil de référence est fixé à 2 300 € par collaborateur et par an. En dessous de ce seuil, le manager direct (N+1) valide seul ; au-delà, l’accord de le directeur régional est requis dans un délai de 17 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "table": [
+            [
+              "Équipement",
+              "Budget",
+              "Validation"
+            ],
+            [
+              "Cas 1",
+              "3 200 € maximum",
+              "responsable de l’agence"
+            ],
+            [
+              "Cas 2",
+              "1 900 € maximum",
+              "direction des ressources humaines"
+            ],
+            [
+              "Cas 3",
+              "300 € maximum",
+              "responsable de l’agence"
+            ]
+          ]
+        },
+        {
+          "p": "Les manquements répétés peuvent entraîner la suspension des délégations accordées, sans préjudice des suites disciplinaires prévues par le règlement intérieur."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "1.4 Refus de la demande"
+        },
+        {
+          "p": "Les dispositions qui suivent concernent refus de la demande. Elles visent à garantir un traitement homogène entre les directions régionales et à faciliter le contrôle a posteriori."
+        },
+        {
+          "p": "Pour refus de la demande, le seuil de référence est fixé à 2 700 € par collaborateur et par an. En dessous de ce seuil, la direction juridique valide seul ; au-delà, l’accord de le responsable administratif et financier (RAF) régional est requis dans un délai de 9 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Le contrôle interne vérifie chaque trimestre un échantillon d’opérations tiré au hasard. Les écarts constatés sont signalés au responsable de l’agence, qui dispose de quinze jours pour y répondre."
+        },
+        {
+          "p": "Les montants s’entendent toutes taxes comprises, sauf mention contraire. Les opérations en devises sont converties au cours du jour de l’engagement publié par la trésorerie."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "2. Organisation"
+        },
+        {
+          "h2": "2.1 Plages de disponibilité"
+        },
+        {
+          "p": "Les dispositions qui suivent concernent plages de disponibilité. Elles visent à garantir un traitement homogène entre les directions régionales et à faciliter le contrôle a posteriori."
+        },
+        {
+          "p": "Pour plages de disponibilité, le seuil de référence est fixé à 700 € par collaborateur et par an. En dessous de ce seuil, le manager direct (N+1) valide seul ; au-delà, l’accord de la direction juridique est requis dans un délai de 12 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "En cas de doute sur l’application de cette section, le collaborateur consulte son correspondant administratif et financier avant d’engager la dépense, et non après."
+        },
+        {
+          "p": "Toute dérogation est tracée dans l’outil, avec son motif et le nom de la personne qui l’a accordée. Une dérogation ne vaut que pour l’opération concernée et ne crée pas de précédent."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "2.2 Droit à la déconnexion"
+        },
+        {
+          "p": "La présente section encadre droit à la déconnexion au sein de Northwind Hôtellerie. Elle s’applique à toutes les agences et à tous les collaborateurs concernés, y compris les intérimaires et les stagiaires lorsqu’ils engagent l’entreprise."
+        },
+        {
+          "p": "Pour droit à la déconnexion, le seuil de référence est fixé à 2 400 € par collaborateur et par an. En dessous de ce seuil, le directeur régional valide seul ; au-delà, l’accord de le manager direct (N+1) est requis dans un délai de 7 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "table": [
+            [
+              "Équipement",
+              "Budget",
+              "Validation"
+            ],
+            [
+              "Cas 1",
+              "650 € maximum",
+              "responsable de l’agence"
+            ],
+            [
+              "Cas 2",
+              "3 750 € maximum",
+              "manager direct (N+1)"
+            ],
+            [
+              "Cas 3",
+              "1 450 € maximum",
+              "directeur régional"
+            ]
+          ]
+        },
+        {
+          "p": "Les manquements répétés peuvent entraîner la suspension des délégations accordées, sans préjudice des suites disciplinaires prévues par le règlement intérieur."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "2.3 Réunions hybrides"
+        },
+        {
+          "p": "Les dispositions qui suivent concernent réunions hybrides. Elles visent à garantir un traitement homogène entre les directions régionales et à faciliter le contrôle a posteriori."
+        },
+        {
+          "p": "Pour réunions hybrides, le seuil de référence est fixé à 8 600 € par collaborateur et par an. En dessous de ce seuil, le responsable administratif et financier (RAF) régional valide seul ; au-delà, l’accord de le contrôle de gestion est requis dans un délai de 3 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les montants s’entendent toutes taxes comprises, sauf mention contraire. Les opérations en devises sont converties au cours du jour de l’engagement publié par la trésorerie."
+        },
+        {
+          "p": "Le contrôle interne vérifie chaque trimestre un échantillon d’opérations tiré au hasard. Les écarts constatés sont signalés au responsable de l’agence, qui dispose de quinze jours pour y répondre."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "3. Équipement"
+        },
+        {
+          "h2": "3.1 Ordinateur et écran"
+        },
+        {
+          "p": "Les dispositions qui suivent concernent ordinateur et écran. Elles visent à garantir un traitement homogène entre les directions régionales et à faciliter le contrôle a posteriori."
+        },
+        {
+          "p": "Pour ordinateur et écran, le seuil de référence est fixé à 4 600 € par collaborateur et par an. En dessous de ce seuil, le manager direct (N+1) valide seul ; au-delà, l’accord de le contrôle de gestion est requis dans un délai de 11 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les manquements répétés peuvent entraîner la suspension des délégations accordées, sans préjudice des suites disciplinaires prévues par le règlement intérieur."
+        },
+        {
+          "p": "Le contrôle interne vérifie chaque trimestre un échantillon d’opérations tiré au hasard. Les écarts constatés sont signalés au responsable de l’agence, qui dispose de quinze jours pour y répondre."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "3.2 Mobilier ergonomique"
+        },
+        {
+          "p": "Objet : fixer le cadre applicable à mobilier ergonomique. Les responsables d’agence veillent à ce que leurs équipes en aient connaissance avant toute opération concernée."
+        },
+        {
+          "p": "Pour mobilier ergonomique, le seuil de référence est fixé à 9 400 € par collaborateur et par an. En dessous de ce seuil, le contrôle de gestion valide seul ; au-delà, l’accord de le responsable administratif et financier (RAF) régional est requis dans un délai de 6 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "table": [
+            [
+              "Équipement",
+              "Budget",
+              "Validation"
+            ],
+            [
+              "Cas 1",
+              "900 € maximum",
+              "direction des ressources humaines"
+            ],
+            [
+              "Cas 2",
+              "2 800 € maximum",
+              "direction des achats"
+            ],
+            [
+              "Cas 3",
+              "4 550 € maximum",
+              "direction des achats"
+            ]
+          ]
+        },
+        {
+          "p": "En cas de doute sur l’application de cette section, le collaborateur consulte son correspondant administratif et financier avant d’engager la dépense, et non après."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "3.3 Téléphonie"
+        },
+        {
+          "p": "Cette section précise les règles relatives à téléphonie. Elle complète les principes généraux de la politique et prévaut sur les usages locaux des agences en cas de divergence."
+        },
+        {
+          "p": "Pour téléphonie, le seuil de référence est fixé à 7 900 € par collaborateur et par an. En dessous de ce seuil, le contrôle de gestion valide seul ; au-delà, l’accord de le manager direct (N+1) est requis dans un délai de 7 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les agences ouvertes en cours d’année appliquent la présente section dès leur ouverture. Les règles transitoires éventuelles sont publiées par note de la direction concernée."
+        },
+        {
+          "p": "Les manquements répétés peuvent entraîner la suspension des délégations accordées, sans préjudice des suites disciplinaires prévues par le règlement intérieur."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "3.4 Restitution du matériel"
+        },
+        {
+          "p": "Les dispositions qui suivent concernent restitution du matériel. Elles visent à garantir un traitement homogène entre les directions régionales et à faciliter le contrôle a posteriori."
+        },
+        {
+          "p": "Pour restitution du matériel, le seuil de référence est fixé à 4 900 € par collaborateur et par an. En dessous de ce seuil, le directeur régional valide seul ; au-delà, l’accord de le responsable administratif et financier (RAF) régional est requis dans un délai de 14 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les manquements répétés peuvent entraîner la suspension des délégations accordées, sans préjudice des suites disciplinaires prévues par le règlement intérieur."
+        },
+        {
+          "p": "Le contrôle interne vérifie chaque trimestre un échantillon d’opérations tiré au hasard. Les écarts constatés sont signalés au responsable de l’agence, qui dispose de quinze jours pour y répondre."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "4. Frais"
+        },
+        {
+          "h2": "4.1 Allocation forfaitaire de télétravail"
+        },
+        {
+          "p": "La présente section encadre allocation forfaitaire de télétravail au sein de Northwind Hôtellerie. Elle s’applique à toutes les agences et à tous les collaborateurs concernés, y compris les intérimaires et les stagiaires lorsqu’ils engagent l’entreprise."
+        },
+        {
+          "p": "Pour allocation forfaitaire de télétravail, le seuil de référence est fixé à 7 900 € par collaborateur et par an. En dessous de ce seuil, le responsable de l’agence valide seul ; au-delà, l’accord de le responsable administratif et financier (RAF) régional est requis dans un délai de 6 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "table": [
+            [
+              "Équipement",
+              "Budget",
+              "Validation"
+            ],
+            [
+              "Cas 1",
+              "1 300 € maximum",
+              "responsable administratif et financier (RAF) régional"
+            ],
+            [
+              "Cas 2",
+              "500 € maximum",
+              "responsable administratif et financier (RAF) régional"
+            ],
+            [
+              "Cas 3",
+              "950 € maximum",
+              "directeur régional"
+            ]
+          ]
+        },
+        {
+          "p": "Les montants s’entendent toutes taxes comprises, sauf mention contraire. Les opérations en devises sont converties au cours du jour de l’engagement publié par la trésorerie."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "4.2 Connexion internet"
+        },
+        {
+          "p": "Les dispositions qui suivent concernent connexion internet. Elles visent à garantir un traitement homogène entre les directions régionales et à faciliter le contrôle a posteriori."
+        },
+        {
+          "p": "Pour connexion internet, le seuil de référence est fixé à 1 000 € par collaborateur et par an. En dessous de ce seuil, la direction des ressources humaines valide seul ; au-delà, l’accord de la direction juridique est requis dans un délai de 4 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les manquements répétés peuvent entraîner la suspension des délégations accordées, sans préjudice des suites disciplinaires prévues par le règlement intérieur."
+        },
+        {
+          "p": "En cas de doute sur l’application de cette section, le collaborateur consulte son correspondant administratif et financier avant d’engager la dépense, et non après."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "4.3 Fournitures"
+        },
+        {
+          "p": "La présente section encadre fournitures au sein de Northwind Hôtellerie. Elle s’applique à toutes les agences et à tous les collaborateurs concernés, y compris les intérimaires et les stagiaires lorsqu’ils engagent l’entreprise."
+        },
+        {
+          "p": "Pour fournitures, le seuil de référence est fixé à 4 500 € par collaborateur et par an. En dessous de ce seuil, la direction juridique valide seul ; au-delà, l’accord de la direction des ressources humaines est requis dans un délai de 6 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les données personnelles collectées à cette occasion sont limitées au strict nécessaire et traitées conformément à la politique de protection des données du groupe."
+        },
+        {
+          "p": "Les pièces justificatives sont conservées dans l’outil de gestion pendant dix ans. Le contrôle de gestion peut demander tout complément dans un délai de trente jours."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "4.4 Électricité et chauffage"
+        },
+        {
+          "p": "Cette section précise les règles relatives à électricité et chauffage. Elle complète les principes généraux de la politique et prévaut sur les usages locaux des agences en cas de divergence."
+        },
+        {
+          "p": "Pour électricité et chauffage, le seuil de référence est fixé à 5 800 € par collaborateur et par an. En dessous de ce seuil, le manager direct (N+1) valide seul ; au-delà, l’accord de le directeur régional est requis dans un délai de 17 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "table": [
+            [
+              "Équipement",
+              "Budget",
+              "Validation"
+            ],
+            [
+              "Cas 1",
+              "1 100 € maximum",
+              "responsable de l’agence"
+            ],
+            [
+              "Cas 2",
+              "3 800 € maximum",
+              "contrôle de gestion"
+            ],
+            [
+              "Cas 3",
+              "4 600 € maximum",
+              "direction juridique"
+            ]
+          ]
+        },
+        {
+          "p": "Les agences ouvertes en cours d’année appliquent la présente section dès leur ouverture. Les règles transitoires éventuelles sont publiées par note de la direction concernée."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "5. Sécurité"
+        },
+        {
+          "h2": "5.1 Sécurité informatique à domicile"
+        },
+        {
+          "p": "La présente section encadre sécurité informatique à domicile au sein de Northwind Hôtellerie. Elle s’applique à toutes les agences et à tous les collaborateurs concernés, y compris les intérimaires et les stagiaires lorsqu’ils engagent l’entreprise."
+        },
+        {
+          "p": "Pour sécurité informatique à domicile, le seuil de référence est fixé à 5 000 € par collaborateur et par an. En dessous de ce seuil, le directeur régional valide seul ; au-delà, l’accord de le contrôle de gestion est requis dans un délai de 17 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les manquements répétés peuvent entraîner la suspension des délégations accordées, sans préjudice des suites disciplinaires prévues par le règlement intérieur."
+        },
+        {
+          "p": "Les pièces justificatives sont conservées dans l’outil de gestion pendant dix ans. Le contrôle de gestion peut demander tout complément dans un délai de trente jours."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "5.2 Confidentialité des documents"
+        },
+        {
+          "p": "Les dispositions qui suivent concernent confidentialité des documents. Elles visent à garantir un traitement homogène entre les directions régionales et à faciliter le contrôle a posteriori."
+        },
+        {
+          "p": "Pour confidentialité des documents, le seuil de référence est fixé à 8 100 € par collaborateur et par an. En dessous de ce seuil, le directeur régional valide seul ; au-delà, l’accord de la direction des ressources humaines est requis dans un délai de 10 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "En cas de doute sur l’application de cette section, le collaborateur consulte son correspondant administratif et financier avant d’engager la dépense, et non après."
+        },
+        {
+          "p": "Les montants s’entendent toutes taxes comprises, sauf mention contraire. Les opérations en devises sont converties au cours du jour de l’engagement publié par la trésorerie."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "5.3 Incidents"
+        },
+        {
+          "p": "Les dispositions qui suivent concernent incidents. Elles visent à garantir un traitement homogène entre les directions régionales et à faciliter le contrôle a posteriori."
+        },
+        {
+          "p": "Pour incidents, le seuil de référence est fixé à 4 000 € par collaborateur et par an. En dessous de ce seuil, la direction des achats valide seul ; au-delà, l’accord de le contrôle de gestion est requis dans un délai de 18 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "table": [
+            [
+              "Équipement",
+              "Budget",
+              "Validation"
+            ],
+            [
+              "Cas 1",
+              "2 700 € maximum",
+              "responsable de l’agence"
+            ],
+            [
+              "Cas 2",
+              "3 350 € maximum",
+              "direction juridique"
+            ],
+            [
+              "Cas 3",
+              "450 € maximum",
+              "direction des ressources humaines"
+            ]
+          ]
+        },
+        {
+          "p": "Les agences ouvertes en cours d’année appliquent la présente section dès leur ouverture. Les règles transitoires éventuelles sont publiées par note de la direction concernée."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "6. Santé"
+        },
+        {
+          "h2": "6.1 Prévention des risques"
+        },
+        {
+          "p": "Cette section précise les règles relatives à prévention des risques. Elle complète les principes généraux de la politique et prévaut sur les usages locaux des agences en cas de divergence."
+        },
+        {
+          "p": "Pour prévention des risques, le seuil de référence est fixé à 8 000 € par collaborateur et par an. En dessous de ce seuil, la direction des ressources humaines valide seul ; au-delà, l’accord de le manager direct (N+1) est requis dans un délai de 10 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les montants s’entendent toutes taxes comprises, sauf mention contraire. Les opérations en devises sont converties au cours du jour de l’engagement publié par la trésorerie."
+        },
+        {
+          "p": "Les données personnelles collectées à cette occasion sont limitées au strict nécessaire et traitées conformément à la politique de protection des données du groupe."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "6.2 Accident à domicile"
+        },
+        {
+          "p": "La présente section encadre accident à domicile au sein de Northwind Hôtellerie. Elle s’applique à toutes les agences et à tous les collaborateurs concernés, y compris les intérimaires et les stagiaires lorsqu’ils engagent l’entreprise."
+        },
+        {
+          "p": "Pour accident à domicile, le seuil de référence est fixé à 5 800 € par collaborateur et par an. En dessous de ce seuil, la direction des ressources humaines valide seul ; au-delà, l’accord de la direction des achats est requis dans un délai de 7 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les données personnelles collectées à cette occasion sont limitées au strict nécessaire et traitées conformément à la politique de protection des données du groupe."
+        },
+        {
+          "p": "Les données personnelles collectées à cette occasion sont limitées au strict nécessaire et traitées conformément à la politique de protection des données du groupe."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "6.3 Visite médicale"
+        },
+        {
+          "p": "La présente section encadre visite médicale au sein de Northwind Hôtellerie. Elle s’applique à toutes les agences et à tous les collaborateurs concernés, y compris les intérimaires et les stagiaires lorsqu’ils engagent l’entreprise."
+        },
+        {
+          "p": "Pour visite médicale, le seuil de référence est fixé à 1 500 € par collaborateur et par an. En dessous de ce seuil, le manager direct (N+1) valide seul ; au-delà, l’accord de la direction juridique est requis dans un délai de 5 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "table": [
+            [
+              "Équipement",
+              "Budget",
+              "Validation"
+            ],
+            [
+              "Cas 1",
+              "4 550 € maximum",
+              "responsable de l’agence"
+            ],
+            [
+              "Cas 2",
+              "3 550 € maximum",
+              "responsable administratif et financier (RAF) régional"
+            ],
+            [
+              "Cas 3",
+              "3 700 € maximum",
+              "directeur régional"
+            ]
+          ]
+        },
+        {
+          "p": "Les manquements répétés peuvent entraîner la suspension des délégations accordées, sans préjudice des suites disciplinaires prévues par le règlement intérieur."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "7. Lieux"
+        },
+        {
+          "h2": "7.1 Télétravail hors du domicile"
+        },
+        {
+          "p": "Cette section précise les règles relatives à télétravail hors du domicile. Elle complète les principes généraux de la politique et prévaut sur les usages locaux des agences en cas de divergence."
+        },
+        {
+          "p": "Pour télétravail hors du domicile, le seuil de référence est fixé à 500 € par collaborateur et par an. En dessous de ce seuil, le responsable de l’agence valide seul ; au-delà, l’accord de la direction juridique est requis dans un délai de 5 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les pièces justificatives sont conservées dans l’outil de gestion pendant dix ans. Le contrôle de gestion peut demander tout complément dans un délai de trente jours."
+        },
+        {
+          "p": "Toute dérogation est tracée dans l’outil, avec son motif et le nom de la personne qui l’a accordée. Une dérogation ne vaut que pour l’opération concernée et ne crée pas de précédent."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "7.2 Espaces de coworking"
+        },
+        {
+          "p": "Objet : fixer le cadre applicable à espaces de coworking. Les responsables d’agence veillent à ce que leurs équipes en aient connaissance avant toute opération concernée."
+        },
+        {
+          "p": "Pour espaces de coworking, le seuil de référence est fixé à 7 600 € par collaborateur et par an. En dessous de ce seuil, la direction des ressources humaines valide seul ; au-delà, l’accord de la direction juridique est requis dans un délai de 14 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les agences ouvertes en cours d’année appliquent la présente section dès leur ouverture. Les règles transitoires éventuelles sont publiées par note de la direction concernée."
+        },
+        {
+          "p": "Les montants s’entendent toutes taxes comprises, sauf mention contraire. Les opérations en devises sont converties au cours du jour de l’engagement publié par la trésorerie."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "7.3 Télétravail à l’étranger"
+        },
+        {
+          "p": "La présente section encadre télétravail à l’étranger au sein de Northwind Hôtellerie. Elle s’applique à toutes les agences et à tous les collaborateurs concernés, y compris les intérimaires et les stagiaires lorsqu’ils engagent l’entreprise."
+        },
+        {
+          "p": "Pour télétravail à l’étranger, le seuil de référence est fixé à 700 € par collaborateur et par an. En dessous de ce seuil, le directeur régional valide seul ; au-delà, l’accord de la direction des ressources humaines est requis dans un délai de 10 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "table": [
+            [
+              "Équipement",
+              "Budget",
+              "Validation"
+            ],
+            [
+              "Cas 1",
+              "3 150 € maximum",
+              "contrôle de gestion"
+            ],
+            [
+              "Cas 2",
+              "4 550 € maximum",
+              "direction des ressources humaines"
+            ],
+            [
+              "Cas 3",
+              "2 900 € maximum",
+              "direction des ressources humaines"
+            ]
+          ]
+        },
+        {
+          "p": "Les manquements répétés peuvent entraîner la suspension des délégations accordées, sans préjudice des suites disciplinaires prévues par le règlement intérieur."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "8. Suivi"
+        },
+        {
+          "h2": "8.1 Entretien annuel"
+        },
+        {
+          "p": "La présente section encadre entretien annuel au sein de Northwind Hôtellerie. Elle s’applique à toutes les agences et à tous les collaborateurs concernés, y compris les intérimaires et les stagiaires lorsqu’ils engagent l’entreprise."
+        },
+        {
+          "p": "Pour entretien annuel, le seuil de référence est fixé à 3 200 € par collaborateur et par an. En dessous de ce seuil, le contrôle de gestion valide seul ; au-delà, l’accord de la direction juridique est requis dans un délai de 18 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les montants s’entendent toutes taxes comprises, sauf mention contraire. Les opérations en devises sont converties au cours du jour de l’engagement publié par la trésorerie."
+        },
+        {
+          "p": "Les pièces justificatives sont conservées dans l’outil de gestion pendant dix ans. Le contrôle de gestion peut demander tout complément dans un délai de trente jours."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "8.2 Réversibilité"
+        },
+        {
+          "p": "Cette section précise les règles relatives à réversibilité. Elle complète les principes généraux de la politique et prévaut sur les usages locaux des agences en cas de divergence."
+        },
+        {
+          "p": "Pour réversibilité, le seuil de référence est fixé à 2 200 € par collaborateur et par an. En dessous de ce seuil, la direction des ressources humaines valide seul ; au-delà, l’accord de le manager direct (N+1) est requis dans un délai de 16 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Le contrôle interne vérifie chaque trimestre un échantillon d’opérations tiré au hasard. Les écarts constatés sont signalés au responsable de l’agence, qui dispose de quinze jours pour y répondre."
+        },
+        {
+          "p": "Les montants s’entendent toutes taxes comprises, sauf mention contraire. Les opérations en devises sont converties au cours du jour de l’engagement publié par la trésorerie."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "8.3 Indicateurs du télétravail"
+        },
+        {
+          "p": "Objet : fixer le cadre applicable à indicateurs du télétravail. Les responsables d’agence veillent à ce que leurs équipes en aient connaissance avant toute opération concernée."
+        },
+        {
+          "p": "Pour indicateurs du télétravail, le seuil de référence est fixé à 4 100 € par collaborateur et par an. En dessous de ce seuil, le responsable administratif et financier (RAF) régional valide seul ; au-delà, l’accord de le contrôle de gestion est requis dans un délai de 8 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "table": [
+            [
+              "Équipement",
+              "Budget",
+              "Validation"
+            ],
+            [
+              "Cas 1",
+              "400 € maximum",
+              "contrôle de gestion"
+            ],
+            [
+              "Cas 2",
+              "4 600 € maximum",
+              "manager direct (N+1)"
+            ],
+            [
+              "Cas 3",
+              "3 450 € maximum",
+              "contrôle de gestion"
+            ]
+          ]
+        },
+        {
+          "p": "Les pièces justificatives sont conservées dans l’outil de gestion pendant dix ans. Le contrôle de gestion peut demander tout complément dans un délai de trente jours."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "8.4 Bilan annuel du télétravail"
+        },
+        {
+          "p": "Objet : fixer le cadre applicable à bilan annuel du télétravail. Les responsables d’agence veillent à ce que leurs équipes en aient connaissance avant toute opération concernée."
+        },
+        {
+          "p": "Pour bilan annuel du télétravail, le seuil de référence est fixé à 4 200 € par collaborateur et par an. En dessous de ce seuil, la direction des achats valide seul ; au-delà, l’accord de le responsable de l’agence est requis dans un délai de 18 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les agences ouvertes en cours d’année appliquent la présente section dès leur ouverture. Les règles transitoires éventuelles sont publiées par note de la direction concernée."
+        },
+        {
+          "p": "En cas de doute sur l’application de cette section, le collaborateur consulte son correspondant administratif et financier avant d’engager la dépense, et non après."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "9. Dispositions finales"
+        },
+        {
+          "h2": "9.1 Situations exceptionnelles"
+        },
+        {
+          "p": "La présente section encadre situations exceptionnelles au sein de Northwind Hôtellerie. Elle s’applique à toutes les agences et à tous les collaborateurs concernés, y compris les intérimaires et les stagiaires lorsqu’ils engagent l’entreprise."
+        },
+        {
+          "p": "Pour situations exceptionnelles, le seuil de référence est fixé à 2 400 € par collaborateur et par an. En dessous de ce seuil, la direction des achats valide seul ; au-delà, l’accord de le contrôle de gestion est requis dans un délai de 7 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "p": "Les agences ouvertes en cours d’année appliquent la présente section dès leur ouverture. Les règles transitoires éventuelles sont publiées par note de la direction concernée."
+        },
+        {
+          "p": "Le contrôle interne vérifie chaque trimestre un échantillon d’opérations tiré au hasard. Les écarts constatés sont signalés au responsable de l’agence, qui dispose de quinze jours pour y répondre."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "9.2 Entrée en vigueur"
+        },
+        {
+          "p": "Les dispositions qui suivent concernent entrée en vigueur. Elles visent à garantir un traitement homogène entre les directions régionales et à faciliter le contrôle a posteriori."
+        },
+        {
+          "p": "Pour entrée en vigueur, le seuil de référence est fixé à 500 € par collaborateur et par an. En dessous de ce seuil, le responsable administratif et financier (RAF) régional valide seul ; au-delà, l’accord de la direction des ressources humaines est requis dans un délai de 8 jours ouvrés, faute de quoi la demande est réputée refusée."
+        },
+        {
+          "table": [
+            [
+              "Équipement",
+              "Budget",
+              "Validation"
+            ],
+            [
+              "Cas 1",
+              "1 800 € maximum",
+              "direction juridique"
+            ],
+            [
+              "Cas 2",
+              "4 500 € maximum",
+              "direction des achats"
+            ],
+            [
+              "Cas 3",
+              "4 350 € maximum",
+              "responsable administratif et financier (RAF) régional"
+            ]
+          ]
+        },
+        {
+          "p": "Le contrôle interne vérifie chaque trimestre un échantillon d’opérations tiré au hasard. Les écarts constatés sont signalés au responsable de l’agence, qui dispose de quinze jours pour y répondre."
+        }
+      ]
+    }
+  ],
+  "questions": []
+}

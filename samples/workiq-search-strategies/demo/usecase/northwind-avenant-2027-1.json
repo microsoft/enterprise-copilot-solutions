@@ -1,0 +1,110 @@
+{
+  "id": "northwind-avenant-2027-1",
+  "lang": "fr",
+  "role": "supplement",
+  "title": "Northwind Hôtellerie — Avenant n° 1 au Manuel Voyages et Frais 2027",
+  "fileName": "Northwind - Avenant 2027-1 au Manuel Voyages et Frais (synthetique).docx",
+  "titleKeyword": "northwind",
+  "docKeyword": "avenant",
+  "synthetic": "Document entièrement fictif, créé pour tester la recherche et la lecture de documents. Northwind Hôtellerie et toutes les règles et valeurs de ce document sont inventées.",
+  "pages": [
+    {
+      "blocks": [
+        {
+          "title": "Northwind Hôtellerie"
+        },
+        {
+          "subtitle": "Avenant n° 1 au Manuel Voyages et Notes de frais 2027"
+        },
+        {
+          "p": "Adopté par la Direction administrative et financière (DAF) le 15 janvier 2027."
+        },
+        {
+          "note": "DOCUMENT SYNTHÉTIQUE DE TEST. Document entièrement fictif, créé pour tester la recherche et la lecture de documents. Northwind Hôtellerie et toutes les règles et valeurs de ce document sont inventées. Ne pas appliquer."
+        },
+        {
+          "h1": "Préambule"
+        },
+        {
+          "p": "Le présent avenant modifie le Manuel Voyages et Notes de frais 2027 (version 3.2) sur deux points : les plafonds hôteliers de la zone B et l’indemnisation des véhicules personnels électriques. Toutes les autres dispositions du manuel restent applicables, en particulier la procédure d’exception de la section 11."
+        },
+        {
+          "h2": "Champ d’application"
+        },
+        {
+          "p": "L’avenant s’applique à tous les collaborateurs de Northwind Hôtellerie, quels que soient leur agence et leur niveau. En cas de contradiction, l’avenant prévaut sur le manuel pour les seuls points qu’il modifie."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "Article 1. Plafonds hôteliers de la zone B"
+        },
+        {
+          "p": "À compter des nuitées du 1er mars 2027, la colonne « Zone B » du tableau de l’article 9.3 du manuel est remplacée par les montants ci-dessous. Les colonnes des zones A, C et D sont inchangées."
+        },
+        {
+          "table": [
+            [
+              "Niveau",
+              "Zone B — ancien plafond (nuitées jusqu’au 28 février 2027)",
+              "Zone B — nouveau plafond (nuitées à compter du 1er mars 2027)"
+            ],
+            [
+              "N1",
+              "120 €",
+              "130 €"
+            ],
+            [
+              "N2",
+              "135 €",
+              "145 €"
+            ],
+            [
+              "N3",
+              "150 €",
+              "165 €"
+            ],
+            [
+              "N4",
+              "185 €",
+              "200 €"
+            ],
+            [
+              "N5",
+              "230 €",
+              "245 €"
+            ]
+          ]
+        },
+        {
+          "p": "Les montants s’entendent par nuit, en euros toutes taxes comprises, petit-déjeuner inclus. Les nuitées antérieures au 1er mars 2027 restent remboursées selon l’ancien plafond, même si la note de frais est déposée après cette date."
+        },
+        {
+          "p": "Tout dépassement du nouveau plafond reste soumis à la procédure d’exception de la section 11 du manuel ; la limite de dépassement de 25 % se calcule sur le nouveau plafond."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "Article 2. Véhicules personnels électriques"
+        },
+        {
+          "p": "À compter du 1er avril 2027, les trajets effectués avec un véhicule personnel 100 % électrique sont indemnisés à 0,40 € par kilomètre, quelle que soit la puissance fiscale. Ce taux remplace, pour ces seuls véhicules, le barème de l’annexe B du manuel."
+        },
+        {
+          "p": "Le plafond mensuel de kilométrage, l’attestation d’assurance et l’autorisation préalable prévus par le manuel restent applicables aux véhicules électriques. Les frais de recharge sont réputés couverts par l’indemnité."
+        },
+        {
+          "h1": "Article 3. Entrée en vigueur et publication"
+        },
+        {
+          "p": "L’article 1 s’applique aux nuitées du 1er mars 2027 et suivantes ; l’article 2 aux trajets du 1er avril 2027 et suivants. L’avenant est publié dans la bibliothèque documentaire Finance aux côtés du manuel et de la grille des zones et des approbateurs."
+        }
+      ]
+    }
+  ],
+  "questions": []
+}

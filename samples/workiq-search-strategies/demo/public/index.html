@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work IQ — démonstrateur grounding A/B</title>
+<script>
+  (() => {
+    const param = new URLSearchParams(window.location.search).get("theme");
+    const theme =
+      param || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    document.documentElement.setAttribute("data-theme", theme);
+  })();
+</script>
+<style>
+:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+</style>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/app.css">
+<script src="/fluent.js"></script>
+<script src="/app.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <div class="topline">
+      <span class="kicker" data-i18n="kicker">Work IQ · Démonstrateur technique</span>
+      <span class="topline-end">
+        <fluent-badge id="mode-badge" appearance="outline" color="informative" shape="rounded" size="large">Chargement…</fluent-badge>
+        <fluent-button id="lang-toggle" size="small" appearance="subtle" lang="en" aria-label="Switch the interface to English">English</fluent-button>
+      </span>
+    </div>
+    <div class="intro">
+      <h1 data-i18n-html="h1">Grounding générique, agent ou document complet&nbsp;?</h1>
+      <p class="muted" data-i18n-html="intro"></p>
+    </div>
+  </header>
+
+  <section class="card" aria-labelledby="config-title">
+    <div class="card-head"><h2 id="config-title" data-i18n="configTitle">Configuration et connexion</h2></div>
+    <dl class="config" id="config-list"></dl>
+    <div id="auth-box" class="auth"></div>
+  </section>
+
+  <section class="card question" aria-labelledby="question-title">
+    <h2 id="question-title" data-i18n="questionTitle">Prompt et périmètre</h2>
+    <div id="usecase-row" class="usecase" hidden>
+      <label for="usecase" data-i18n="usecaseLabel">Question du cas d’usage profond (facultatif)</label>
+      <select id="usecase" class="native-select" aria-describedby="usecase-help"></select>
+      <p id="usecase-help" class="fine" data-i18n="usecaseHelp"></p>
+    </div>
+    <fluent-field label-position="above">
+      <label slot="label" for="prompt" data-i18n="promptLabel">Prompt envoyé aux trois parcours</label>
+      <fluent-textarea slot="input" id="prompt" resize="vertical" maxlength="1000" block data-i18n-placeholder="promptPlaceholder"></fluent-textarea>
+    </fluent-field>
+    <fluent-field label-position="above">
+      <label slot="label" for="profile" data-i18n="profileLabel">Profil SharePoint pour les parcours B et C</label>
+      <fluent-dropdown slot="input" id="profile" data-i18n-placeholder="profilePlaceholder"></fluent-dropdown>
+    </fluent-field>
+    <ul class="urls fine" id="profile-urls" data-i18n-aria="profileUrls"></ul>
+    <div class="usecase">
+      <label for="max-searches" data-i18n="maxSearchesLabel">Recherches max par parcours</label>
+      <select id="max-searches" class="native-select" aria-describedby="max-searches-help">
+        <option value="1">1</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option>
+      </select>
+      <p id="max-searches-help" class="fine" data-i18n="maxSearchesHelp"></p>
+    </div>
+    <div class="actions">
+      <fluent-button id="run" appearance="primary" size="large" disabled data-i18n="run">Lancer la comparaison</fluent-button>
+      <fluent-button id="reset" size="large" disabled data-i18n="reset">Effacer les résultats</fluent-button>
+    </div>
+    <p id="status" class="muted" role="status" aria-live="polite"></p>
+  </section>
+
+  <fluent-message-bar id="stale" intent="warning" layout="multiline" hidden>
+    <span data-i18n="stale"></span>
+  </fluent-message-bar>
+
+  <section id="results" hidden aria-labelledby="results-title">
+    <div class="captured card">
+      <div class="card-head"><h2 id="results-title" data-i18n="resultsTitle">Comparaison</h2>
+        <fluent-button id="export" appearance="outline" size="small" data-i18n="exportMetrics">Exporter les mesures (JSON)</fluent-button></div>
+      <p class="fine"><span data-i18n="exportHelp"></span> <span id="export-status" role="status"></span></p>
+      <dl class="config" id="captured"></dl>
+      <div class="differences">
+        <h3 data-i18n="diffTitle">Ce qui diffère entre les parcours</h3>
+        <ul data-i18n-html="diffList"></ul>
+      </div>
+    </div>
+    <section class="card" id="evaluation" hidden aria-labelledby="evaluation-title"></section>
+    <div class="grid">
+      <article class="card path" id="path-a" aria-labelledby="title-a">
+        <div class="card-head"><fluent-badge class="marker" appearance="tint" color="brand" shape="rounded" size="large" aria-hidden="true">A</fluent-badge><h2 id="title-a" data-i18n="titleA">Grounding générique</h2></div>
+        <p class="muted" data-i18n-html="descA"></p>
+        <div class="path-body"></div>
+      </article>
+      <article class="card path" id="path-b" aria-labelledby="title-b">
+        <div class="card-head"><fluent-badge class="marker" appearance="tint" color="brand" shape="rounded" size="large" aria-hidden="true">B</fluent-badge><h2 id="title-b" data-i18n="titleB">Agent du sample</h2></div>
+        <p class="muted" data-i18n-html="descB"></p>
+        <div class="path-body"></div>
+      </article>
+      <article class="card path" id="path-c" aria-labelledby="title-c">
+        <div class="card-head"><fluent-badge class="marker" appearance="tint" color="brand" shape="rounded" size="large" aria-hidden="true">C</fluent-badge><h2 id="title-c" data-i18n="titleC">Document complet</h2></div>
+        <p class="muted" data-i18n-html="descC"></p>
+        <div class="path-body"></div>
+      </article>
+    </div>
+    <section class="card" id="summary" aria-labelledby="summary-title"></section>
+  </section>
+
+  <fluent-divider role="presentation"></fluent-divider>
+  <footer class="fine">
+    <p data-i18n-html="footer1"></p>
+    <p data-i18n-html="footer2"></p>
+    <p data-i18n-html="footer3"></p>
+  </footer>
+</main>
+
+<fluent-dialog id="consent" data-i18n-aria="consentAria" aria-label="Autoriser la comparaison réelle">
+  <fluent-dialog-body>
+    <h2 slot="title" data-i18n="consentTitle">Autoriser cette comparaison réelle</h2>
+    <div class="consent-text">
+      <p data-i18n-html="consent1"></p>
+      <p data-i18n-html="consent2"></p>
+      <p data-i18n-html="consent3"></p>
+      <p class="fine" data-i18n-html="consentPrompt"></p>
+      <fluent-checkbox id="consent-search"></fluent-checkbox><label for="consent-search" class="check-label" data-i18n="consentSearch"></label><br>
+      <fluent-checkbox id="consent-model-ok"></fluent-checkbox><label for="consent-model-ok" class="check-label" data-i18n="consentModel"></label>
+    </div>
+    <fluent-button slot="action" id="consent-cancel" data-i18n="cancel">Annuler</fluent-button>
+    <fluent-button slot="action" id="consent-go" appearance="primary" disabled data-i18n="consentGo">Autoriser et lancer</fluent-button>
+  </fluent-dialog-body>
+</fluent-dialog>
+</body>
+</html>

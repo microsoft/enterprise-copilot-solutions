@@ -1,0 +1,164 @@
+{
+  "id": "northwind-grid-2027-en",
+  "lang": "en",
+  "role": "supplement",
+  "title": "Northwind Hospitality — Zones and Approvers Grid 2027",
+  "fileName": "Northwind - Zones and Approvers Grid 2027 (synthetic).docx",
+  "titleKeyword": "northwind",
+  "docKeyword": "approvers grid",
+  "synthetic": "Entirely fictitious document, created to test document search and reading. Northwind Hospitality and every rule and value in this document are made up.",
+  "pages": [
+    {
+      "blocks": [
+        {
+          "title": "Northwind Hospitality"
+        },
+        {
+          "subtitle": "Zones and Approvers Grid 2027"
+        },
+        {
+          "p": "Effective January 1, 2027. Owner: Finance and Administration Department (FAD)."
+        },
+        {
+          "note": "SYNTHETIC TEST DOCUMENT. Entirely fictitious document, created to test document search and reading. Northwind Hospitality and every rule and value in this document are made up. Do not apply."
+        },
+        {
+          "h1": "1. Purpose"
+        },
+        {
+          "p": "For each branch, this grid gives the hotel zone of the main assignment cities and who holds each approval role required by the Travel and Expense Manual 2027. It sets no amount: caps are in the manual and its amendments."
+        },
+        {
+          "h1": "2. Cities, hotel zones and reporting lines"
+        },
+        {
+          "table": [
+            [
+              "City",
+              "Hotel zone",
+              "Branch",
+              "Regional division"
+            ],
+            [
+              "Paris",
+              "A",
+              "Paris Head Office",
+              "Head office"
+            ],
+            [
+              "Lyon",
+              "B",
+              "Lyon Part-Dieu",
+              "Centre-East Regional Division"
+            ],
+            [
+              "Grenoble",
+              "C",
+              "Grenoble Station",
+              "Centre-East Regional Division"
+            ],
+            [
+              "Marseille",
+              "B",
+              "Marseille Old Port",
+              "South Regional Division"
+            ],
+            [
+              "Nice",
+              "B",
+              "Nice Promenade",
+              "South Regional Division"
+            ],
+            [
+              "Toulouse",
+              "C",
+              "Toulouse Capitole",
+              "South-West Regional Division"
+            ]
+          ]
+        },
+        {
+          "p": "Reminder: the zone used is that of the town where the hotel is located (article 9.1 of the manual)."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "3. Approval of hotel cap overruns"
+        },
+        {
+          "p": "Section 11 of the manual requires approval by the second-level manager (N+2) for any exception to the hotel cap. The table below names who holds that role, by entity and employee level."
+        },
+        {
+          "table": [
+            [
+              "Employee entity",
+              "Levels N1 to N3",
+              "Levels N4 and N5"
+            ],
+            [
+              "Centre-East Regional Division branches",
+              "Regional Director Centre-East",
+              "Director of Operations France"
+            ],
+            [
+              "South Regional Division branches",
+              "Regional Director South",
+              "Director of Operations France"
+            ],
+            [
+              "South-West Regional Division branches",
+              "Regional Director South-West",
+              "Director of Operations France"
+            ],
+            [
+              "Head office",
+              "Director of the function concerned",
+              "Deputy CEO"
+            ]
+          ]
+        },
+        {
+          "p": "Above a 25% overrun, only the FAD may grant the exception, as stated in section 11 of the manual."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "4. Authorization to use a personal vehicle"
+        },
+        {
+          "p": "The prior authorization to use a personal vehicle required by section 7 of the manual is given by the following role, depending on the round-trip distance:"
+        },
+        {
+          "table": [
+            [
+              "Round-trip distance",
+              "Authorizing role"
+            ],
+            [
+              "Up to 400 km",
+              "Direct manager (N+1)"
+            ],
+            [
+              "More than 400 km",
+              "Administrative and Finance Manager (AFM) of the regional division"
+            ]
+          ]
+        },
+        {
+          "p": "For head office employees, the regional AFM is replaced by travel management control."
+        },
+        {
+          "h1": "5. Updates"
+        },
+        {
+          "p": "The FAD updates this grid whenever regional divisions are reorganized. The version published in the Finance library is authoritative."
+        }
+      ]
+    }
+  ],
+  "questions": []
+}

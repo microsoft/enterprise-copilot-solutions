@@ -1,0 +1,27 @@
+{
+  "name": "workiq-search-strategies-demo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "build": "esbuild ui-src/fluent-entry.js --bundle --minify --format=iife --outfile=public/fluent.js && node ui-src/build-assets.mjs",
+    "build:tokens": "node ui-src/gen-tokens.mjs",
+    "start": "node --env-file-if-exists=.env.local server/main.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@azure/msal-node": "^7.2.5",
+    "@modelcontextprotocol/sdk": "^1.32.3"
+  },
+  "devDependencies": {
+    "@fluentui/web-components": "^3.3.0",
+    "@types/node": "^22.20.8",
+    "docx": "^9.18.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2"
+  }
+}
