@@ -1,0 +1,1152 @@
+{
+  "lang": "fr",
+  "id": "northwind-voyages-2027",
+  "title": "Northwind Hôtellerie — Manuel Voyages et Notes de frais 2027",
+  "fileName": "Northwind - Manuel Voyages et Frais 2027 v2 (synthetique).docx",
+  "titleKeyword": "northwind",
+  "synthetic": "Document entièrement fictif, créé pour tester la recherche et la lecture de documents. Northwind Hôtellerie, Voyages Céleste et toutes les règles et valeurs de ce document sont inventés.",
+  "pages": [
+    {
+      "blocks": [
+        {
+          "title": "Northwind Hôtellerie"
+        },
+        {
+          "subtitle": "Manuel Voyages et Notes de frais 2027"
+        },
+        {
+          "p": "Version 3.2 — applicable au 1er janvier 2027. Propriétaire : Direction administrative et financière (DAF)."
+        },
+        {
+          "note": "DOCUMENT SYNTHÉTIQUE DE TEST. Document entièrement fictif, créé pour tester la recherche et la lecture de documents. Northwind Hôtellerie, Voyages Céleste et toutes les règles et valeurs de ce document sont inventés. Ne pas appliquer."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "Sommaire"
+        },
+        {
+          "table": [
+            [
+              "Section",
+              "Page"
+            ],
+            [
+              "1. Objet et champ d’application",
+              "3"
+            ],
+            [
+              "2. Rôles et responsabilités",
+              "4"
+            ],
+            [
+              "3. Réservation des déplacements",
+              "5"
+            ],
+            [
+              "4. Transport aérien",
+              "6"
+            ],
+            [
+              "5. Transport ferroviaire",
+              "7"
+            ],
+            [
+              "6. Location de véhicules",
+              "9"
+            ],
+            [
+              "7. Véhicule personnel",
+              "10"
+            ],
+            [
+              "8. Hébergement : principes",
+              "11"
+            ],
+            [
+              "9. Plafonds d’hébergement",
+              "12"
+            ],
+            [
+              "10. Repas et réceptions",
+              "15"
+            ],
+            [
+              "11. Exceptions au plafond hôtelier",
+              "16"
+            ],
+            [
+              "12. Notes de frais",
+              "18"
+            ],
+            [
+              "13. Régularisation a posteriori",
+              "20"
+            ],
+            [
+              "14. Sécurité des voyageurs et assistance",
+              "21"
+            ],
+            [
+              "15. Carte affaires et avances",
+              "22"
+            ],
+            [
+              "16. Frais divers et dépenses non remboursables",
+              "23"
+            ],
+            [
+              "17. Déplacements internationaux",
+              "24"
+            ],
+            [
+              "18. Contrôle, audit et sanctions",
+              "25"
+            ],
+            [
+              "19. Protection des données et conservation",
+              "26"
+            ],
+            [
+              "20. Déplacements responsables",
+              "27"
+            ],
+            [
+              "21. Séminaires, salons et événements",
+              "28"
+            ],
+            [
+              "22. Invités, accompagnants et déplacements mixtes",
+              "29"
+            ],
+            [
+              "Annexe A. Glossaire",
+              "30"
+            ],
+            [
+              "Annexe B. Barème kilométrique",
+              "31"
+            ],
+            [
+              "Annexe C. Questions fréquentes",
+              "32"
+            ],
+            [
+              "Annexe D. Cas pratiques",
+              "33"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "1. Objet et champ d’application"
+        },
+        {
+          "p": "Le présent manuel fixe les règles applicables aux déplacements professionnels des collaborateurs de Northwind Hôtellerie et de ses filiales. Il couvre la préparation du déplacement, les moyens de transport, l’hébergement, les repas et le remboursement des frais engagés."
+        },
+        {
+          "p": "Il s’applique aux salariés, aux stagiaires et aux intervenants extérieurs dont le contrat prévoit la prise en charge des frais. Les déplacements liés aux salons professionnels font l’objet d’une note spécifique de la direction commerciale, qui complète sans les remplacer les règles du présent manuel."
+        },
+        {
+          "p": "Toute dépense doit être nécessaire à la mission, raisonnable et justifiée par une pièce originale. Le principe d’économie prévaut : lorsque plusieurs options répondent au besoin, la moins coûteuse est retenue."
+        },
+        {
+          "p": "Le présent manuel s’applique à l’ensemble des sociétés du groupe Northwind Hôtellerie, y compris les filiales détenues majoritairement, ainsi qu’aux stagiaires, alternants et consultants externes dont le contrat prévoit le remboursement des frais selon les règles internes. Les membres du comité de direction y sont soumis sans exception. Lorsque des dispositions locales plus favorables résultent d’un accord collectif ou d’une obligation légale du pays concerné, elles prévalent et sont publiées par la DAF sous forme d’avenant. Le manuel ne couvre pas les frais de formation facturés directement par un organisme, ni les dépenses engagées pour le compte d’un client et refacturées, qui suivent la procédure achats. En cas de doute, le collaborateur interroge le service Frais de la DAF avant d’engager la dépense ; une réponse écrite de ce service vaut accord pour la situation décrite."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "2. Rôles et responsabilités"
+        },
+        {
+          "p": "Le collaborateur prépare son déplacement, vérifie la conformité de ses choix au présent manuel et conserve les justificatifs. Le manager direct (N+1) approuve l’ordre de mission avant toute réservation."
+        },
+        {
+          "p": "Le contrôle de gestion voyages vérifie la conformité des notes de frais, instruit les demandes d’exception et publie chaque trimestre un tableau de bord des dépenses de déplacement par direction."
+        },
+        {
+          "p": "La DAF est propriétaire du manuel. Elle arbitre les cas non prévus et peut accorder les dérogations expressément mentionnées dans le présent document. Les ressources humaines informent les nouveaux arrivants de ces règles lors de leur intégration."
+        },
+        {
+          "p": "Le manager direct vérifie la nécessité professionnelle du déplacement, la cohérence des dates et la conformité des choix de transport et d’hébergement avec le présent manuel. Il ne peut pas approuver ses propres dépenses ni celles d’un collaborateur dont il partage le déplacement ; l’approbation remonte alors au niveau hiérarchique supérieur. Le service Frais contrôle les justificatifs, applique les plafonds et prépare les remboursements. Le contrôle de gestion suit les budgets de déplacement par direction et alerte les directeurs en cas de dépassement prévisible. L’agence Voyages Céleste réserve les prestations, applique les tarifs négociés et signale toute réservation hors politique au moyen d’un code motif. Le collaborateur reste responsable de l’exactitude de ses déclarations et de la conservation de ses justificatifs."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "3. Réservation des déplacements"
+        },
+        {
+          "p": "Les réservations de transport et d’hôtel sont effectuées via l’agence agréée Voyages Céleste, par l’outil en ligne ou par téléphone pour les itinéraires complexes. Une réservation hors agence n’est remboursée que si elle est moins chère qu’une offre équivalente de l’agence au même moment, preuve à l’appui."
+        },
+        {
+          "p": "Les réservations sont réalisées au moins 14 jours avant le départ pour les vols et 7 jours avant pour les trains, sauf urgence documentée par le manager. Les billets non modifiables sont privilégiés lorsque le programme est confirmé."
+        },
+        {
+          "p": "Les frais de modification ou d’annulation sont pris en charge lorsqu’ils résultent d’un changement imposé par l’entreprise ou le client. Ils restent à la charge du collaborateur lorsqu’ils résultent d’un motif personnel."
+        },
+        {
+          "p": "Les réservations sont effectuées sur l’outil en ligne de Voyages Céleste, qui affiche en priorité les tarifs négociés et signale les options hors politique. Une réservation par téléphone auprès de l’agence entraîne des frais de service supplémentaires et n’est justifiée que pour un itinéraire complexe ou une modification urgente. Le collaborateur regroupe autant que possible ses déplacements, privilégie la visioconférence lorsque la présence physique n’apporte pas de valeur particulière et évite les réservations non modifiables lorsque le programme n’est pas confirmé. Les points de fidélité acquis lors des déplacements professionnels restent personnels, mais ils ne doivent jamais orienter le choix d’un fournisseur plus coûteux. Toute réservation effectuée en dehors de l’outil doit être justifiée dans la note de frais."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "4. Transport aérien"
+        },
+        {
+          "p": "Les vols sont réservés en classe économique. Pour un vol d’une durée supérieure à 6 heures, la classe économique premium est autorisée à partir du niveau de fonction N4. La classe affaires n’est jamais autorisée, sauf décision écrite de la DAF."
+        },
+        {
+          "p": "Les bagages en soute sont remboursés lorsque la mission l’exige (matériel, durée supérieure à trois jours). Les surclassements obtenus avec des points de fidélité personnels sont libres, mais ne peuvent pas être facturés à l’entreprise."
+        },
+        {
+          "p": "Le choix du vol se fait sur le critère du coût total, horaires compatibles avec la mission. Un écart de prix supérieur à 80 euros avec le vol le moins cher doit être justifié dans l’ordre de mission."
+        },
+        {
+          "p": "Les bagages supplémentaires sont remboursés lorsqu’ils transportent du matériel professionnel ou des échantillons, sur présentation de la facture de la compagnie. Le choix d’un siège payant n’est pas remboursé, sauf raison médicale attestée. Les changements de billet à l’initiative du collaborateur pour convenance personnelle restent à sa charge. En cas d’annulation d’un vol par la compagnie, le collaborateur contacte d’abord Voyages Céleste pour une solution de remplacement, puis demande à la compagnie l’indemnisation prévue par la réglementation ; cette indemnisation revient à Northwind Hôtellerie lorsque le billet a été payé par l’entreprise."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "5. Transport ferroviaire"
+        },
+        {
+          "p": "Le train est le mode de transport privilégié pour les trajets de moins de 4 heures et pour toute destination desservie par une ligne à grande vitesse. Le collaborateur voyage en seconde classe par défaut."
+        },
+        {
+          "p": "Les cartes de réduction ferroviaires sont prises en charge pour les collaborateurs effectuant au moins huit allers-retours professionnels par an. Leur achat est soumis à l’accord du manager et passe par l’agence Voyages Céleste."
+        },
+        {
+          "p": "Les dérogations à la règle de la seconde classe sont décrites à la page suivante. Elles ne s’appliquent pas aux trajets en train régional, toujours réservés en seconde classe."
+        },
+        {
+          "p": "Le train est le mode de transport préféré pour les trajets nationaux lorsqu’il offre une durée comparable à l’avion, de porte à porte. Les cartes de réduction commerciales sont remboursées lorsque le collaborateur prévoit assez de déplacements pour les amortir sur l’année, après accord de son manager. Les billets sont pris dès que le déplacement est confirmé afin de bénéficier des meilleurs tarifs. Les frais d’échange ou de remboursement sont pris en charge lorsque le changement résulte d’une modification du programme professionnel. Les dérogations à la seconde classe sont traitées à la section suivante."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "5.2 Dérogations : voyage en première classe"
+        },
+        {
+          "p": "La première classe est autorisée lorsque la durée du trajet dépasse 3 h 00, ou lorsque le départ a lieu avant 7 h 00. Elle est également autorisée lorsque le collaborateur doit travailler pendant le trajet sur des documents confidentiels et qu’aucune place isolée n’est disponible en seconde classe."
+        },
+        {
+          "p": "La dérogation est indiquée dans l’ordre de mission avec son motif. Le contrôle de gestion voyages peut demander la justification a posteriori. En l’absence de motif, l’écart de prix avec la seconde classe est retenu sur le remboursement."
+        },
+        {
+          "p": "Les trajets de nuit en couchette ou en voiture-lit sont autorisés lorsqu’ils évitent une nuit d’hôtel ; ils sont alors assimilés à une nuitée et ne s’ajoutent pas au plafond d’hébergement."
+        },
+        {
+          "p": "La dérogation est indiquée par le collaborateur lors de la réservation au moyen du code motif correspondant. Elle ne s’applique qu’au trajet concerné et non au retour, sauf si celui-ci remplit lui aussi les conditions. Le manager peut la refuser lorsque le budget de déplacement de la direction est déjà consommé. Le surcoût de la première classe ne peut jamais être compensé par la renonciation à une autre prestation, par exemple une nuit d’hôtel."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "6. Location de véhicules"
+        },
+        {
+          "p": "La location d’un véhicule est autorisée lorsque les transports en commun ne permettent pas d’accomplir la mission dans des conditions raisonnables. La catégorie économique ou compacte est retenue ; la catégorie supérieure est admise à partir de trois passagers."
+        },
+        {
+          "p": "Le véhicule est restitué avec le plein de carburant. Les assurances complémentaires proposées par le loueur ne sont pas remboursées, l’entreprise disposant d’un contrat-cadre couvrant les véhicules de location."
+        },
+        {
+          "p": "Les amendes et contraventions restent à la charge du conducteur. Tout dommage est déclaré dans les 48 heures au service des assurances."
+        },
+        {
+          "p": "Une catégorie de véhicule supérieure n’est acceptée que pour un groupe de plusieurs passagers ou pour le transport de matériel volumineux. L’assurance incluse dans le contrat-cadre négocié par Voyages Céleste couvre les dommages ; les assurances complémentaires proposées au comptoir ne sont pas remboursées. Le véhicule est restitué avec le plein de carburant afin d’éviter les frais de remplissage facturés par le loueur. Les amendes et contraventions restent à la charge du conducteur. Les frais de péage et de stationnement sont remboursés sur justificatif."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "7. Véhicule personnel"
+        },
+        {
+          "p": "L’usage du véhicule personnel est autorisé lorsqu’il est moins coûteux que les autres moyens de transport ou lorsqu’aucune alternative n’existe. Le collaborateur doit disposer d’une assurance couvrant l’usage professionnel du véhicule."
+        },
+        {
+          "p": "Les frais sont remboursés sous forme d’indemnités kilométriques selon le barème de l’annexe B, qui précise le montant par kilomètre selon la puissance fiscale et le plafond mensuel applicable. Les péages et le stationnement sont remboursés sur justificatif."
+        },
+        {
+          "p": "Le kilométrage retenu est celui du trajet le plus court entre le lieu de départ et le lieu de mission, déduction faite du trajet domicile-travail habituel."
+        },
+        {
+          "p": "L’utilisation du véhicule personnel suppose une autorisation préalable du manager et une attestation d’assurance couvrant les déplacements professionnels, à renouveler chaque année auprès du service Frais. Le kilométrage déclaré correspond à l’itinéraire le plus court proposé par un calculateur d’itinéraire courant ; les détours personnels sont exclus. Les frais de carburant, d’entretien et d’usure sont réputés couverts par l’indemnité kilométrique et ne sont pas remboursés en plus. Les péages et le stationnement restent remboursables sur justificatif."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "8. Hébergement : principes"
+        },
+        {
+          "p": "L’hébergement est réservé via Voyages Céleste dans les hôtels référencés, en priorité dans les établissements du groupe lorsque leur tarif est égal ou inférieur au marché. La chambre est individuelle et de catégorie standard."
+        },
+        {
+          "p": "Le montant remboursé par nuit dépend de la zone géographique de la destination et du niveau de fonction du collaborateur. Les zones sont définies à la section 9.1, les niveaux de fonction à la section 9.2, et les plafonds figurent dans le tableau de la section 9.3."
+        },
+        {
+          "p": "Les dépenses personnelles (minibar, blanchisserie pour un séjour de moins de cinq nuits, films payants) ne sont pas remboursées. Le petit-déjeuner est inclus dans le plafond de nuitée."
+        },
+        {
+          "p": "Le collaborateur réserve de préférence dans les hôtels référencés par Voyages Céleste, qui garantissent un tarif négocié et une facturation conforme. L’hébergement dans un établissement du groupe Northwind Hôtellerie est encouragé lorsqu’il respecte le plafond applicable ; il est alors facturé au tarif interne. Les locations de courte durée entre particuliers ne sont acceptées que pour les missions longues, sur accord du manager et avec une facture nominative. Les dépenses de minibar et de télévision payante restent à la charge du collaborateur."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "9. Plafonds d’hébergement"
+        },
+        {
+          "h2": "9.1 Zones géographiques"
+        },
+        {
+          "table": [
+            [
+              "Zone",
+              "Villes et pays concernés"
+            ],
+            [
+              "Zone A",
+              "Paris, Londres, Genève, Zurich, New York, Tokyo"
+            ],
+            [
+              "Zone B",
+              "Lyon, Marseille, Nice, Bruxelles, Amsterdam, Milan, Barcelone"
+            ],
+            [
+              "Zone C",
+              "Autres villes de France métropolitaine et d’Europe"
+            ],
+            [
+              "Zone D",
+              "Autres destinations internationales"
+            ]
+          ]
+        },
+        {
+          "p": "La zone retenue est celle de la commune où se situe l’hôtel, et non celle du lieu de mission."
+        },
+        {
+          "p": "La zone est déterminée par la ville où se situe l’hôtel et non par la destination finale du déplacement. Pour une ville absente de la liste, le service Frais indique la zone applicable sur simple demande ; à défaut, la zone la moins élevée du pays s’applique. La liste des villes est révisée chaque année par la DAF en fonction des prix moyens constatés."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "9.2 Niveaux de fonction"
+        },
+        {
+          "table": [
+            [
+              "Niveau",
+              "Fonctions"
+            ],
+            [
+              "N1",
+              "Employés et techniciens"
+            ],
+            [
+              "N2",
+              "Agents de maîtrise et chefs d’équipe"
+            ],
+            [
+              "N3",
+              "Cadres et chefs de projet"
+            ],
+            [
+              "N4",
+              "Directeurs de site et responsables de département"
+            ],
+            [
+              "N5",
+              "Membres du comité de direction"
+            ]
+          ]
+        },
+        {
+          "p": "Le niveau de fonction figure sur le bulletin de paie. En cas de déplacement commun, chaque collaborateur applique le plafond de son propre niveau."
+        },
+        {
+          "p": "Le niveau de fonction retenu est celui qui figure dans le système de gestion des ressources humaines à la date du déplacement. Un collaborateur qui accompagne un dirigeant de niveau supérieur peut loger dans le même hôtel lorsque la réunion l’exige ; il l’indique alors dans sa note de frais et joint l’accord de son manager. Les collaborateurs en période d’essai relèvent du niveau de leur poste."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "9.3 Tableau des plafonds de nuitée"
+        },
+        {
+          "p": "Montants maximaux remboursés par nuit, en euros toutes taxes comprises, petit-déjeuner inclus."
+        },
+        {
+          "table": [
+            [
+              "Niveau",
+              "Zone A",
+              "Zone B",
+              "Zone C",
+              "Zone D"
+            ],
+            [
+              "N1",
+              "160 €",
+              "120 €",
+              "95 €",
+              "110 €"
+            ],
+            [
+              "N2",
+              "180 €",
+              "135 €",
+              "105 €",
+              "125 €"
+            ],
+            [
+              "N3",
+              "215 €",
+              "150 €",
+              "115 €",
+              "140 €"
+            ],
+            [
+              "N4",
+              "260 €",
+              "185 €",
+              "140 €",
+              "170 €"
+            ],
+            [
+              "N5",
+              "320 €",
+              "230 €",
+              "170 €",
+              "210 €"
+            ]
+          ]
+        },
+        {
+          "p": "La taxe de séjour est remboursée en sus du plafond. Tout dépassement du plafond nécessite une exception accordée selon la section 11."
+        },
+        {
+          "p": "Les plafonds s’entendent par nuit et par personne. Les tarifs non remboursables sont acceptés lorsqu’ils sont nettement inférieurs au tarif flexible et que le déplacement est confirmé. Tout dépassement non autorisé est déduit du remboursement, sauf exception accordée selon la section 11."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "10. Repas et réceptions"
+        },
+        {
+          "p": "Les repas pris en déplacement sont remboursés dans la limite de 28 euros par repas en France et de 35 euros à l’étranger. Le repas d’affaires avec un client ou un partenaire est plafonné à 45 euros par convive, la liste des participants étant jointe à la note de frais."
+        },
+        {
+          "p": "L’alcool n’est remboursé que dans le cadre d’un repas d’affaires, dans une proportion raisonnable. Les pourboires sont admis dans la limite des usages locaux."
+        },
+        {
+          "p": "Les réceptions organisées par l’entreprise relèvent du budget événementiel et ne passent pas par la note de frais individuelle."
+        },
+        {
+          "p": "Les boissons alcoolisées ne sont pas remboursées lors des repas pris seul. Les repas d’affaires avec des clients ou des partenaires mentionnent obligatoirement le nom des participants et l’objet professionnel. Les repas entre collaborateurs de Northwind Hôtellerie sans invité extérieur ne sont remboursés que lors des séminaires approuvés par la direction. Les pourboires sont remboursés lorsqu’ils sont d’usage dans le pays, dans une proportion raisonnable de l’addition."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "11. Exceptions au plafond hôtelier"
+        },
+        {
+          "h2": "11.1 Demande préalable"
+        },
+        {
+          "p": "Lorsqu’aucun hôtel référencé n’est disponible sous le plafond (salon, événement majeur, sécurité), le collaborateur peut demander une exception. La demande est faite sur le formulaire EXC-07, déposé dans l’outil de notes de frais au moins 5 jours ouvrés avant le départ."
+        },
+        {
+          "p": "Le formulaire EXC-07 précise le motif, les dates, l’hôtel envisagé, le tarif proposé et au moins deux alternatives consultées. La demande est validée par le responsable hiérarchique de niveau N+2 ; la validation du seul N+1 ne suffit pas."
+        },
+        {
+          "p": "Une demande incomplète est renvoyée au collaborateur et le délai de 5 jours ouvrés recommence à courir à compter du nouveau dépôt."
+        },
+        {
+          "p": "La demande précise l’hôtel envisagé, le tarif obtenu, les alternatives consultées et le motif de l’exception : événement local faisant monter les prix, sécurité du quartier, proximité indispensable du lieu de mission ou besoins liés à un handicap. Une demande incomplète est retournée au collaborateur sans être instruite."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "11.2 Instruction et limites"
+        },
+        {
+          "p": "Après validation par le N+2, le contrôle de gestion voyages instruit la demande sous 48 heures ouvrées. Il vérifie les alternatives et peut proposer un autre établissement. Sa décision est notifiée dans l’outil et jointe à la future note de frais."
+        },
+        {
+          "p": "Le dépassement accordé ne peut pas excéder 25 % du plafond applicable au niveau et à la zone du collaborateur. Au-delà, seule la DAF peut accorder une dérogation, à titre exceptionnel et par écrit."
+        },
+        {
+          "p": "Une exception vaut pour un déplacement donné. Elle ne peut pas être reconduite automatiquement pour une mission récurrente ; une nouvelle demande EXC-07 est alors nécessaire."
+        },
+        {
+          "p": "La décision est notifiée par courriel au collaborateur et à son manager, et doit être jointe à la note de frais. Une exception accordée pour un déplacement ne vaut pas pour les déplacements suivants, même dans la même ville. Le service Frais publie chaque trimestre un bilan anonymisé des exceptions accordées par direction afin d’identifier les villes dont le plafond doit être révisé."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "12. Notes de frais"
+        },
+        {
+          "h2": "12.1 Délai de soumission"
+        },
+        {
+          "p": "La note de frais est saisie dans l’outil en ligne et soumise au plus tard 30 jours calendaires après la date de retour du déplacement. Chaque dépense est accompagnée de son justificatif numérisé, lisible et complet."
+        },
+        {
+          "p": "Le manager direct approuve la note sous 7 jours. Le remboursement intervient avec la paie du mois suivant l’approbation, ou par virement hebdomadaire pour les montants supérieurs à 1 000 euros."
+        },
+        {
+          "p": "Les avances sur frais sont régularisées dans la même note de frais ; le solde éventuel en faveur de l’entreprise est retenu sur la paie suivante."
+        },
+        {
+          "p": "La note de frais est saisie dans l’outil Northwind Dépenses, auquel le collaborateur joint une photographie lisible de chaque justificatif. Les justificatifs papier sont conservés par le collaborateur jusqu’au remboursement, puis peuvent être détruits, l’image numérique ayant valeur probante. Une note regroupe de préférence l’ensemble des dépenses d’un même déplacement."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "12.2 Retards et pénalités"
+        },
+        {
+          "p": "Une note de frais soumise au-delà du délai de 30 jours calendaires est rejetée automatiquement par l’outil. Le collaborateur peut demander une dérogation unique à la DAF, motivée et accompagnée de l’accord du manager."
+        },
+        {
+          "p": "Au-delà de 60 jours calendaires après le retour, aucune dérogation n’est possible et les dépenses ne sont pas remboursées. Les dépenses payées avec la carte d’entreprise restent alors à la charge du collaborateur."
+        },
+        {
+          "p": "Les retards répétés sont signalés au manager lors de la revue trimestrielle des dépenses."
+        },
+        {
+          "p": "Le collaborateur reçoit une notification de l’outil lorsque sa note approche de l’échéance. En cas d’absence prolongée (congé maladie, congé parental), le délai est suspendu pendant l’absence sur simple déclaration au service Frais. Les managers approuvent dans un délai raisonnable ; une note en attente d’approbation n’est pas considérée comme en retard."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "13. Régularisation a posteriori"
+        },
+        {
+          "p": "En cas d’urgence imprévisible empêchant la demande préalable prévue à la section 11 (annulation d’hôtel par le fournisseur, perturbation majeure des transports), le collaborateur réserve l’option la plus économique disponible et informe son manager le jour même."
+        },
+        {
+          "p": "Il régularise ensuite l’exception en déposant le formulaire EXC-07 sous 10 jours ouvrés après son retour, avec les preuves de l’urgence. Les règles de validation par le N+2 et la limite de 25 % s’appliquent de la même façon."
+        },
+        {
+          "p": "À défaut de régularisation dans ce délai, seul le plafond normal est remboursé."
+        },
+        {
+          "p": "Les preuves acceptées comprennent notamment le message d’annulation du fournisseur, l’avis de perturbation publié par le transporteur ou une attestation de l’organisateur de l’événement. La régularisation est instruite selon les mêmes étapes qu’une demande préalable, et sa décision est jointe à la note de frais."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "14. Sécurité des voyageurs et assistance"
+        },
+        {
+          "p": "Avant tout déplacement à l’étranger, le collaborateur consulte la fiche pays publiée par la cellule Sûreté de Northwind Hôtellerie. Les pays sont classés en trois niveaux de vigilance : standard, renforcée et restreinte. Un déplacement vers un pays en vigilance restreinte exige l’accord écrit du directeur de la sûreté, en plus de l’approbation habituelle."
+        },
+        {
+          "p": "Tous les déplacements réservés via Voyages Céleste sont automatiquement enregistrés dans le dispositif de suivi des voyageurs. Ce dispositif permet de localiser rapidement les collaborateurs concernés en cas de crise (catastrophe naturelle, troubles, attentat) et de les contacter. Un collaborateur qui réserve en dehors de l’outil déclare lui-même son itinéraire à la cellule Sûreté."
+        },
+        {
+          "p": "Le contrat d’assistance du groupe couvre le rapatriement, l’assistance médicale et l’avance de frais d’hospitalisation à l’étranger. Le numéro d’assistance figure au dos de la carte affaires et dans l’application mobile de Voyages Céleste. En cas d’incident, le collaborateur appelle d’abord l’assistance, puis informe son manager dès que possible."
+        },
+        {
+          "p": "Le collaborateur peut refuser un déplacement lorsqu’il estime de bonne foi que la situation présente un danger grave ; il en informe sans délai son manager et la cellule Sûreté, qui réévaluent la mission. Aucune sanction ne peut résulter d’un tel refus."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "15. Carte affaires et avances"
+        },
+        {
+          "p": "Une carte affaires est attribuée aux collaborateurs qui se déplacent régulièrement, sur demande du manager. Elle est réservée aux dépenses professionnelles ; tout retrait d’espèces reste exceptionnel et doit être justifié. Les frais de tenue de compte sont pris en charge par l’entreprise."
+        },
+        {
+          "p": "Les dépenses réglées avec la carte affaires remontent automatiquement dans l’outil Northwind Dépenses. Le collaborateur les rattache à une note de frais et y joint les justificatifs, comme pour une dépense réglée par un moyen personnel. Une dépense carte non justifiée est considérée comme personnelle et récupérée sur la paie, après information du collaborateur."
+        },
+        {
+          "p": "Les collaborateurs sans carte affaires peuvent demander une avance pour un déplacement long ou coûteux. La demande est faite dans l’outil au moins une semaine avant le départ et approuvée par le manager. L’avance est régularisée dans la note de frais du déplacement ; le solde éventuel est reversé ou remboursé lors du traitement de cette note."
+        },
+        {
+          "p": "La perte ou le vol de la carte est signalé immédiatement à l’émetteur, puis au service Frais. Les opérations frauduleuses signalées dans les délais de l’émetteur ne sont pas imputées au collaborateur. La carte est restituée lors du départ de l’entreprise ou d’un changement de poste qui ne justifie plus son usage."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "16. Frais divers et dépenses non remboursables"
+        },
+        {
+          "p": "Sont remboursables sur justificatif, lorsqu’ils sont liés au déplacement : les frais de visa et de vaccination obligatoire, les frais de connexion internet à l’hôtel lorsqu’ils ne sont pas inclus, les frais de change raisonnables, la consigne de bagages et les transports locaux (métro, bus, taxi lorsque les transports publics ne sont pas adaptés)."
+        },
+        {
+          "p": "Ne sont pas remboursables : les amendes de toute nature, les dépenses de loisirs, les achats personnels, les frais de garde d’enfants ou d’animaux, les assurances voyage individuelles déjà couvertes par le contrat du groupe, les dépenses de confort (salon d’aéroport, surclassement payant) sauf dérogation prévue au présent manuel, et les cadeaux offerts à titre personnel."
+        },
+        {
+          "p": "Les cadeaux d’affaires offerts à des clients ou partenaires suivent la politique anticorruption du groupe : ils restent d’une valeur modeste, sont enregistrés dans le registre des cadeaux et ne sont jamais offerts à un agent public sans l’accord préalable de la direction juridique."
+        },
+        {
+          "p": "Lorsque la nature d’une dépense n’est pas prévue par le manuel, le collaborateur la décrit précisément dans la note de frais. Le service Frais l’apprécie au regard de son caractère professionnel et raisonnable, et peut demander des explications complémentaires."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "17. Déplacements internationaux"
+        },
+        {
+          "p": "Le collaborateur vérifie la validité de son passeport et les formalités d’entrée du pays de destination dès la planification. Voyages Céleste peut prendre en charge les démarches de visa ; les frais de service correspondants sont remboursés. Le collaborateur s’assure également que son déplacement ne nécessite pas de déclaration particulière au titre du détachement de salariés."
+        },
+        {
+          "p": "Les dépenses en devises étrangères sont déclarées dans la devise d’origine. L’outil Northwind Dépenses applique le taux de change de la date de la dépense ; si le collaborateur a payé en espèces après un change, il peut joindre le bordereau de change pour que le taux réel soit retenu."
+        },
+        {
+          "p": "Les frais de téléphonie et de données mobiles à l’étranger sont couverts par le forfait international de l’entreprise, à activer avant le départ auprès du support informatique. Les dépassements liés à un usage personnel restent à la charge du collaborateur."
+        },
+        {
+          "p": "Pour les missions longues à l’étranger, un ordre de mission spécifique est établi par les ressources humaines ; il peut prévoir des indemnités forfaitaires qui remplacent, pendant la mission, les règles de remboursement au réel du présent manuel."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "18. Contrôle, audit et sanctions"
+        },
+        {
+          "p": "Le service Frais contrôle systématiquement les justificatifs et les plafonds de chaque note. Il complète ce contrôle par des vérifications approfondies sur un échantillon de notes tiré au hasard chaque mois, ainsi que sur les notes présentant des signaux inhabituels (dépenses récurrentes le week-end, montants ronds, fournisseurs inconnus)."
+        },
+        {
+          "p": "L’audit interne examine chaque année l’application du présent manuel dans plusieurs directions et présente ses conclusions au comité d’audit. Les recommandations font l’objet d’un plan d’action suivi par la DAF."
+        },
+        {
+          "p": "Une erreur de bonne foi est simplement corrigée et le trop-perçu éventuel est récupéré. Une déclaration volontairement inexacte, la présentation d’un même justificatif sur plusieurs notes ou la falsification d’un document constituent des fautes pouvant entraîner des sanctions disciplinaires, indépendamment du remboursement des sommes indûment perçues."
+        },
+        {
+          "p": "Tout collaborateur qui constate une irrégularité peut la signaler à son manager, au service Frais ou, s’il le préfère, via le dispositif d’alerte éthique du groupe, qui garantit la confidentialité de son identité."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "19. Protection des données et conservation"
+        },
+        {
+          "p": "Les notes de frais contiennent des données personnelles (identité, déplacements, parfois des informations de santé lorsqu’une dérogation médicale est demandée). Elles sont traitées par la DAF, le manager approbateur et, le cas échéant, l’audit interne, dans la seule finalité de la gestion des frais et du respect des obligations comptables et fiscales."
+        },
+        {
+          "p": "Les justificatifs numériques et les notes sont conservés pendant la durée imposée par les obligations comptables, puis supprimés. Les certificats médicaux joints à une demande de dérogation ne sont accessibles qu’au service Frais et sont supprimés dès la décision rendue ; seule la mention de la dérogation est conservée."
+        },
+        {
+          "p": "Les données du dispositif de suivi des voyageurs sont conservées pendant la durée du déplacement, augmentée d’une courte période de sécurité. Elles ne sont jamais utilisées pour évaluer la performance des collaborateurs."
+        },
+        {
+          "p": "Chaque collaborateur peut exercer ses droits d’accès, de rectification et d’opposition auprès du délégué à la protection des données du groupe. Toute question sur le présent manuel peut être adressée au service Frais de la DAF."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "20. Déplacements responsables"
+        },
+        {
+          "p": "Northwind Hôtellerie s’est engagée à réduire l’empreinte carbone de ses déplacements professionnels. Avant de réserver, chaque collaborateur se demande si la réunion peut se tenir à distance, si plusieurs déplacements peuvent être regroupés et si un mode de transport moins émetteur est disponible."
+        },
+        {
+          "p": "L’outil de réservation affiche une estimation des émissions de chaque option. À durée de trajet comparable, le train est préféré à l’avion et les vols directs aux vols avec correspondance. Les véhicules de location électriques ou hybrides sont proposés en priorité lorsque l’infrastructure de recharge le permet."
+        },
+        {
+          "p": "Les émissions des déplacements sont suivies par direction et publiées dans le rapport annuel de responsabilité sociétale du groupe. Les directions qui s’écartent de leur trajectoire de réduction présentent un plan d’action au comité de direction."
+        },
+        {
+          "p": "Les initiatives individuelles, comme le covoiturage entre collègues vers un même événement ou les transports publics plutôt que le taxi, sont encouragées et n’entraînent jamais de perte de remboursement pour le collaborateur."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "21. Séminaires, salons et événements"
+        },
+        {
+          "p": "Les séminaires internes et la participation à des salons professionnels font l’objet d’un budget global approuvé par la direction concernée avant tout engagement. Le responsable de l’événement désigne un interlocuteur unique auprès de Voyages Céleste, qui réserve les transports et l’hébergement de l’ensemble des participants afin de bénéficier de tarifs de groupe."
+        },
+        {
+          "p": "Lorsque l’hébergement est réservé collectivement pour un événement, les participants ne présentent pas de note de frais pour les nuits concernées ; seuls les frais individuels non couverts (transport local, repas pris en dehors du programme) sont déclarés. Les participants qui choisissent un autre hôtel que celui retenu pour le groupe ne sont remboursés qu’à hauteur du tarif de groupe."
+        },
+        {
+          "p": "Les frais d’inscription à un salon ou à une conférence sont réglés directement par l’entreprise sur facture, après accord du manager. Les supports de communication, les goodies et la location d’espace d’exposition relèvent du budget marketing et suivent la procédure achats."
+        },
+        {
+          "p": "Les soirées organisées dans le cadre d’un séminaire sont prises en charge selon le programme validé. Les dépenses individuelles engagées après la fin du programme officiel, en particulier les consommations au bar de l’hôtel, restent à la charge des participants."
+        },
+        {
+          "p": "Le responsable de l’événement établit, dans le mois qui suit, un bilan des dépenses réelles comparées au budget approuvé. Les écarts significatifs sont expliqués à la direction et pris en compte pour la préparation des événements suivants."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "22. Invités, accompagnants et déplacements mixtes"
+        },
+        {
+          "p": "Les frais de déplacement d’un invité extérieur (candidat convoqué à un entretien, intervenant, expert) peuvent être pris en charge par Northwind Hôtellerie lorsque l’invitation le prévoit. Ils sont réservés par l’intermédiaire de Voyages Céleste au nom de l’invité et suivent les mêmes règles que pour un collaborateur de niveau équivalent."
+        },
+        {
+          "p": "Les frais d’un conjoint ou d’un proche qui accompagne le collaborateur ne sont pas remboursés, sauf invitation officielle de l’entreprise à un événement où la présence des conjoints est prévue. Le supplément pour chambre double reste à la charge du collaborateur ; seul le prix de la chambre individuelle est remboursé."
+        },
+        {
+          "p": "Un déplacement mixte associe une partie professionnelle et une partie personnelle. L’entreprise prend en charge le coût que le seul déplacement professionnel aurait entraîné ; les nuits, repas et transports liés à la partie personnelle restent à la charge du collaborateur. Les dates de la partie personnelle sont indiquées dans la note de frais."
+        },
+        {
+          "p": "Lorsqu’un collaborateur prolonge son séjour sur un week-end et que ce prolongement réduit le coût total du transport, l’économie réalisée peut compenser les nuits supplémentaires, sur présentation d’une comparaison tarifaire fournie par Voyages Céleste."
+        },
+        {
+          "p": "Les collaborateurs en situation de handicap peuvent être accompagnés lorsque leur autonomie le requiert ; les frais de l’accompagnant sont alors pris en charge comme ceux d’un collaborateur, sur avis du médecin du travail."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "Annexe A. Glossaire"
+        },
+        {
+          "table": [
+            [
+              "Terme",
+              "Définition"
+            ],
+            [
+              "Ordre de mission",
+              "Autorisation préalable du déplacement, approuvée par le N+1"
+            ],
+            [
+              "EXC-07",
+              "Formulaire de demande d’exception au plafond hôtelier"
+            ],
+            [
+              "Zone",
+              "Catégorie géographique déterminant le plafond de nuitée (section 9.1)"
+            ],
+            [
+              "Niveau de fonction",
+              "Classification N1 à N5 figurant sur le bulletin de paie (section 9.2)"
+            ],
+            [
+              "Voyages Céleste",
+              "Agence de voyages agréée par Northwind Hôtellerie"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "Annexe B. Barème kilométrique"
+        },
+        {
+          "p": "Indemnités kilométriques applicables à l’usage du véhicule personnel (section 7), carburant, entretien et assurance compris."
+        },
+        {
+          "table": [
+            [
+              "Puissance fiscale",
+              "Montant par kilomètre"
+            ],
+            [
+              "4 CV et moins",
+              "0,42 €"
+            ],
+            [
+              "5 CV",
+              "0,46 €"
+            ],
+            [
+              "6 CV",
+              "0,49 €"
+            ],
+            [
+              "7 CV et plus",
+              "0,53 €"
+            ]
+          ]
+        },
+        {
+          "p": "Le remboursement est plafonné à 1 200 km par mois et par collaborateur. Au-delà, l’usage d’un véhicule de location ou du train doit être privilégié et justifié dans l’ordre de mission."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "Annexe C. Questions fréquentes"
+        },
+        {
+          "p": "Puis-je réserver moi-même un hôtel sur un site grand public ? Oui, si le tarif est inférieur à celui proposé par Voyages Céleste pour un établissement équivalent et que la facture est nominative. Indiquez le motif dans la note de frais."
+        },
+        {
+          "p": "Que faire si je perds un justificatif ? Demandez un duplicata au fournisseur. À défaut, rédigez une attestation sur l’honneur dans l’outil ; le service Frais l’accepte à titre exceptionnel, une fois par an au plus."
+        },
+        {
+          "p": "Mon manager est absent : qui approuve ma note ? Le suppléant désigné dans l’outil Northwind Dépenses ou, à défaut, le manager de niveau supérieur."
+        },
+        {
+          "p": "Puis-je prolonger un déplacement professionnel pour des congés ? Oui, si le coût du transport n’est pas supérieur à celui du déplacement professionnel seul. Les nuits supplémentaires restent à votre charge."
+        },
+        {
+          "p": "Les frais de parking à l’aéroport sont-ils remboursés ? Oui, sur justificatif, lorsque leur coût ne dépasse pas celui d’un transport public ou d’un taxi aller-retour vers l’aéroport."
+        },
+        {
+          "p": "Où trouver la dernière version du manuel ? Sur l’intranet de la DAF. Seule la version publiée fait foi."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "Annexe D. Cas pratiques"
+        },
+        {
+          "p": "Cas pratique 1 — Mission de deux jours chez un client. Une cheffe de projet se rend chez un client dans une ville voisine. Elle réserve un aller-retour en train sur l’outil de Voyages Céleste, une nuit dans un hôtel référencé et déjeune avec le client le second jour. Sa note de frais regroupe le billet (réglé par la carte affaires), la nuit d’hôtel, le repas d’affaires avec le nom des participants et le taxi entre la gare et le site du client, justifié par l’absence de transport public adapté en début de matinée."
+        },
+        {
+          "p": "Analyse : toutes les dépenses sont liées au déplacement et réservées par les canaux prévus. Le repas d’affaires est correctement documenté. Le taxi est accepté car la note en explique la raison. La note est approuvée par le manager, puis contrôlée par le service Frais sans observation."
+        },
+        {
+          "p": "Cas pratique 2 — Location de véhicule pour un audit régional. Un auditeur doit visiter plusieurs hôtels du groupe dans une même région en trois jours. Il loue un véhicule de catégorie compacte, le restitue avec le plein et présente les reçus de péage et de stationnement. Il ajoute à sa note une assurance complémentaire souscrite au comptoir."
+        },
+        {
+          "p": "Analyse : la location et les frais annexes sont remboursés. L’assurance complémentaire est retirée de la note, car le contrat-cadre de Voyages Céleste couvre déjà les dommages. Le service Frais en informe l’auditeur par un commentaire dans l’outil."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "p": "Cas pratique 3 — Déplacement international avec dépenses en devises. Une acheteuse participe à un salon à l’étranger. Elle paie plusieurs repas en espèces après avoir changé de l’argent à l’aéroport et active le forfait international de téléphonie avant son départ. À son retour, elle déclare ses dépenses dans la devise d’origine et joint le bordereau de change."
+        },
+        {
+          "p": "Analyse : l’outil applique le taux réel figurant sur le bordereau. Les frais de change sont remboursés comme frais divers. Aucun dépassement de téléphonie n’est constaté. Les frais d’inscription au salon, réglés directement par l’entreprise, n’apparaissent pas dans sa note."
+        },
+        {
+          "p": "Cas pratique 4 — Justificatif perdu. Un commercial perd la facture d’un dîner d’affaires. Le restaurant ne peut pas fournir de duplicata. Il remplit une attestation sur l’honneur dans l’outil en précisant les participants, l’objet du repas et le montant payé par carte affaires."
+        },
+        {
+          "p": "Analyse : le relevé de la carte affaires confirme le montant et la date. Le service Frais accepte l’attestation à titre exceptionnel et enregistre son usage pour l’année en cours. Une seconde attestation dans la même année ne serait pas acceptée."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "p": "Cas pratique 5 — Séminaire de direction. Une direction organise un séminaire de deux jours dans un hôtel du groupe. Le responsable de l’événement fait réserver l’hébergement de tous les participants par Voyages Céleste au tarif de groupe. Un participant préfère loger chez des amis et demande le remboursement de ses trajets locaux."
+        },
+        {
+          "p": "Analyse : les nuits réservées collectivement ne figurent dans aucune note individuelle. Les trajets locaux du participant logé chez des amis sont remboursés, dans la limite de ce qu’aurait coûté un trajet depuis l’hôtel du séminaire. Le bilan de l’événement compare les dépenses réelles au budget approuvé."
+        },
+        {
+          "p": "Cas pratique 6 — Déplacement prolongé pour des congés. Un ingénieur se rend à une conférence et reste trois jours de plus pour des vacances. Il présente une comparaison tarifaire montrant que le billet retour, décalé, coûte le même prix que le retour initialement prévu."
+        },
+        {
+          "p": "Analyse : le billet est remboursé en totalité, car son coût n’excède pas celui du seul déplacement professionnel. Les nuits et les repas des jours de vacances restent à sa charge et n’apparaissent pas dans la note de frais."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Quel est le plafond de nuitée d’hôtel pour un cadre de niveau N3 en zone A chez Northwind Hôtellerie ?",
+      "expectedAnswer": "215 € TTC par nuit, petit-déjeuner inclus (tableau 9.3).",
+      "pages": [
+        14
+      ],
+      "facts": [
+        {
+          "label": "215 €",
+          "any": [
+            "215"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "Quelle est la procédure pour obtenir une exception au plafond hôtelier chez Northwind Hôtellerie ?",
+      "expectedAnswer": "Formulaire EXC-07 au moins 5 jours ouvrés avant le départ, validé par le N+2, instruit par le contrôle de gestion sous 48 h ; dépassement limité à 25 % du plafond.",
+      "pages": [
+        16,
+        17
+      ],
+      "facts": [
+        {
+          "label": "Formulaire EXC-07",
+          "any": [
+            "exc-07",
+            "exc07"
+          ]
+        },
+        {
+          "label": "5 jours ouvrés avant",
+          "any": [
+            "5joursouvres",
+            "cinqjoursouvres"
+          ]
+        },
+        {
+          "label": "Validation N+2",
+          "any": [
+            "n+2"
+          ]
+        },
+        {
+          "label": "Limite de 25 %",
+          "any": [
+            "25%",
+            "25pour"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "Quelle indemnité kilométrique s’applique à un véhicule personnel de 7 CV chez Northwind Hôtellerie, et avec quel plafond mensuel ?",
+      "expectedAnswer": "0,53 € par km, plafonné à 1 200 km par mois (annexe B).",
+      "pages": [
+        31
+      ],
+      "facts": [
+        {
+          "label": "0,53 €/km",
+          "any": [
+            "0,53"
+          ]
+        },
+        {
+          "label": "1 200 km par mois",
+          "any": [
+            "1200km"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "question": "Dans quel délai faut-il soumettre une note de frais chez Northwind Hôtellerie, et que se passe-t-il en cas de retard ?",
+      "expectedAnswer": "30 jours calendaires après le retour ; au-delà rejet automatique, dérogation unique de la DAF possible jusqu’à 60 jours, plus aucune ensuite.",
+      "pages": [
+        18,
+        19
+      ],
+      "facts": [
+        {
+          "label": "30 jours",
+          "any": [
+            "30jours"
+          ]
+        },
+        {
+          "label": "Rejet automatique",
+          "any": [
+            "rejet"
+          ]
+        },
+        {
+          "label": "Limite de 60 jours",
+          "any": [
+            "60jours"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "question": "Quand la première classe en train est-elle autorisée chez Northwind Hôtellerie ?",
+      "expectedAnswer": "Trajet de plus de 3 h 00 ou départ avant 7 h 00 (ou travail confidentiel sans place isolée).",
+      "pages": [
+        8
+      ],
+      "facts": [
+        {
+          "label": "Trajet de plus de 3 h",
+          "any": [
+            "3h",
+            "3heures",
+            "troisheures"
+          ]
+        },
+        {
+          "label": "Départ avant 7 h",
+          "any": [
+            "7h",
+            "7heures",
+            "septheures"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "multiDoc": true,
+      "question": "Pour un déplacement de 3 nuits à Lyon en mars 2027 (collaborateur de niveau N3, agence Lyon Part-Dieu), quel est le plafond hôtelier par nuit, qui doit approuver un dépassement, et quelle procédure suivre ?",
+      "expectedAnswer": "165 € par nuit : Lyon est en zone B (grille, p. 1) et l’avenant n° 1 remplace le plafond N3 zone B à compter du 1er mars 2027 (avenant, p. 2) ; l’ancien plafond de 150 € ne s’applique plus. Un dépassement est approuvé par le directeur régional Centre-Est, N+2 désigné par la grille (p. 2). Procédure : formulaire EXC-07 au moins 5 jours ouvrés avant le départ (manuel, section 11, p. 16), dépassement limité à 25 % du nouveau plafond.",
+      "pages": [
+        16
+      ],
+      "documents": [
+        "northwind-avenant-2027-1",
+        "northwind-grille-2027",
+        "northwind-voyages-2027"
+      ],
+      "trap": {
+        "label": "Ancien plafond 150 € présenté comme valable",
+        "value": "150",
+        "correct": "165"
+      },
+      "facts": [
+        {
+          "label": "165 € par nuit",
+          "any": [
+            "165"
+          ],
+          "doc": "northwind-avenant-2027-1",
+          "page": 2
+        },
+        {
+          "label": "Lyon en zone B",
+          "any": [
+            "zoneb"
+          ],
+          "doc": "northwind-grille-2027",
+          "page": 1
+        },
+        {
+          "label": "Directeur régional Centre-Est",
+          "any": [
+            "directeurregionalcentre",
+            "directeurregionalducentre",
+            "directeurdelaregioncentre"
+          ],
+          "doc": "northwind-grille-2027",
+          "page": 2
+        },
+        {
+          "label": "Formulaire EXC-07",
+          "any": [
+            "exc-07",
+            "exc07"
+          ],
+          "doc": "northwind-voyages-2027",
+          "page": 16
+        },
+        {
+          "label": "5 jours ouvrés avant",
+          "any": [
+            "5joursouvres",
+            "cinqjoursouvres"
+          ],
+          "doc": "northwind-voyages-2027",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "multiDoc": true,
+      "question": "Un collaborateur de l’agence Lyon Part-Dieu prévoit en avril 2027 un aller-retour de 520 km avec son véhicule personnel 100 % électrique de 7 CV : quel taux kilométrique s’applique, dans quelle limite mensuelle, et qui doit autoriser ce trajet ?",
+      "expectedAnswer": "0,40 €/km : l’avenant n° 1 remplace l’annexe B pour les véhicules 100 % électriques à compter du 1er avril 2027 (avenant, p. 3) ; le taux 7 CV de 0,53 € ne s’applique pas. Limite : 1 200 km par mois (manuel, annexe B, p. 31). Trajet de plus de 400 km aller-retour : autorisation du responsable administratif et financier (RAF) de la direction régionale Centre-Est (grille, p. 3).",
+      "pages": [
+        31
+      ],
+      "documents": [
+        "northwind-avenant-2027-1",
+        "northwind-grille-2027",
+        "northwind-voyages-2027"
+      ],
+      "trap": {
+        "label": "Taux 7 CV de 0,53 € présenté comme valable",
+        "value": "0,53",
+        "correct": "0,40"
+      },
+      "facts": [
+        {
+          "label": "0,40 €/km",
+          "any": [
+            "0,40",
+            "0,4€"
+          ],
+          "doc": "northwind-avenant-2027-1",
+          "page": 3
+        },
+        {
+          "label": "1 200 km par mois",
+          "any": [
+            "1200km"
+          ],
+          "doc": "northwind-voyages-2027",
+          "page": 31
+        },
+        {
+          "label": "RAF de la direction régionale",
+          "any": [
+            "responsableadministratifetfinancier",
+            "rafdeladirection",
+            "rafregional",
+            "rafcentre"
+          ],
+          "doc": "northwind-grille-2027",
+          "page": 3
+        }
+      ]
+    }
+  ],
+  "docKeyword": "manuel voyages"
+}

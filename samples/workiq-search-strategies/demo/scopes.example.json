@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "project-docs": {
+      "urls": ["https://example.sharepoint.com/sites/Project/Shared%20Documents"]
+    },
+    "palier-S1": { "urls": ["https://example.sharepoint.com/sites/Project/PalierS1"] },
+    "palier-S3": { "urls": ["https://example.sharepoint.com/sites/Project/PalierS3"] },
+    "palier-S6": { "urls": ["https://example.sharepoint.com/sites/Project/PalierS6"] },
+    "palier-long": { "urls": ["https://example.sharepoint.com/sites/Project/PalierLong"] }
+  }
+}

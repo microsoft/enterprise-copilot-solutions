@@ -1,0 +1,1172 @@
+{
+  "lang": "en",
+  "id": "northwind-travel-2027-en",
+  "title": "Northwind Hospitality — Travel and Expense Manual 2027",
+  "fileName": "Northwind - Travel and Expense Manual 2027 v2 (synthetic).docx",
+  "titleKeyword": "northwind",
+  "synthetic": "Entirely fictitious document, created to test document search and reading. Northwind Hospitality, Celeste Travel and every rule and value in this document are made up.",
+  "pages": [
+    {
+      "blocks": [
+        {
+          "title": "Northwind Hospitality"
+        },
+        {
+          "subtitle": "Travel and Expense Manual 2027"
+        },
+        {
+          "p": "Version 3.2 — effective January 1, 2027. Owner: Finance and Administration Department (FAD)."
+        },
+        {
+          "note": "SYNTHETIC TEST DOCUMENT. Entirely fictitious document, created to test document search and reading. Northwind Hospitality, Celeste Travel and every rule and value in this document are made up. Do not apply."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "Contents"
+        },
+        {
+          "table": [
+            [
+              "Section",
+              "Page"
+            ],
+            [
+              "1. Purpose and scope",
+              "3"
+            ],
+            [
+              "2. Roles and responsibilities",
+              "4"
+            ],
+            [
+              "3. Booking travel",
+              "5"
+            ],
+            [
+              "4. Air travel",
+              "6"
+            ],
+            [
+              "5. Rail travel",
+              "7"
+            ],
+            [
+              "6. Car rental",
+              "9"
+            ],
+            [
+              "7. Personal vehicle",
+              "10"
+            ],
+            [
+              "8. Accommodation: principles",
+              "11"
+            ],
+            [
+              "9. Accommodation caps",
+              "12"
+            ],
+            [
+              "10. Meals and hospitality",
+              "15"
+            ],
+            [
+              "11. Exceptions to the hotel cap",
+              "16"
+            ],
+            [
+              "12. Expense reports",
+              "18"
+            ],
+            [
+              "13. After-the-fact regularization",
+              "20"
+            ],
+            [
+              "14. Traveller safety and assistance",
+              "21"
+            ],
+            [
+              "15. Corporate card and advances",
+              "22"
+            ],
+            [
+              "16. Miscellaneous and non-reimbursable expenses",
+              "23"
+            ],
+            [
+              "17. International travel",
+              "24"
+            ],
+            [
+              "18. Controls, audit and sanctions",
+              "25"
+            ],
+            [
+              "19. Data protection and retention",
+              "26"
+            ],
+            [
+              "20. Responsible travel",
+              "27"
+            ],
+            [
+              "21. Seminars, trade shows and events",
+              "28"
+            ],
+            [
+              "22. Guests, companions and combined trips",
+              "29"
+            ],
+            [
+              "Appendix A. Glossary",
+              "30"
+            ],
+            [
+              "Appendix B. Mileage rates",
+              "31"
+            ],
+            [
+              "Appendix C. Frequently asked questions",
+              "32"
+            ],
+            [
+              "Appendix D. Worked examples",
+              "33"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "1. Purpose and scope"
+        },
+        {
+          "p": "This manual sets the rules for business travel by employees of Northwind Hospitality and its subsidiaries. It covers trip preparation, means of transport, accommodation, meals and the reimbursement of expenses incurred."
+        },
+        {
+          "p": "It applies to employees, interns and external contributors whose contract provides for expense coverage. Trade-show travel is covered by a separate note from the sales department, which supplements but does not replace the rules of this manual."
+        },
+        {
+          "p": "Every expense must be necessary for the assignment, reasonable and supported by an original receipt. The economy principle prevails: when several options meet the need, the least expensive one is chosen."
+        },
+        {
+          "p": "This manual applies to all Northwind Hospitality group companies, including majority-owned subsidiaries, and to interns, apprentices and external consultants whose contract provides for expense reimbursement under internal rules. Executive committee members are subject to it without exception. Where more favourable local provisions result from a collective agreement or a legal obligation in the country concerned, they prevail and are published by Finance as an addendum. The manual does not cover training fees invoiced directly by a provider, nor expenses incurred on behalf of a client and re-invoiced, which follow the purchasing procedure. When in doubt, employees ask the Finance expenses team before incurring the expense; a written answer from this team counts as approval for the situation described."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "2. Roles and responsibilities"
+        },
+        {
+          "p": "The employee prepares the trip, checks that their choices comply with this manual and keeps the receipts. The direct manager (N+1) approves the travel order before any booking."
+        },
+        {
+          "p": "Travel cost control checks expense reports for compliance, reviews exception requests and publishes a quarterly dashboard of travel spending by department."
+        },
+        {
+          "p": "The FAD owns the manual. It rules on cases not covered and may grant the exemptions expressly mentioned in this document. Human resources inform new hires of these rules during onboarding."
+        },
+        {
+          "p": "The line manager checks the business need for the trip, the consistency of the dates and the compliance of transport and accommodation choices with this manual. Managers cannot approve their own expenses, nor those of an employee whose trip they share; approval then goes up to the next level. The expenses team checks receipts, applies caps and prepares reimbursements. Management control monitors travel budgets by department and alerts directors to any foreseeable overrun. The Celeste Travel agency books services, applies negotiated rates and flags any out-of-policy booking with a reason code. Employees remain responsible for the accuracy of their claims and for keeping their receipts."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "3. Booking travel"
+        },
+        {
+          "p": "Transport and hotel bookings are made through the approved agency Celeste Travel, using the online tool or by phone for complex itineraries. A booking made outside the agency is reimbursed only if it is cheaper than an equivalent agency offer at the same time, with proof."
+        },
+        {
+          "p": "Bookings are made at least 14 days before departure for flights and 7 days before for trains, except for an emergency documented by the manager. Non-changeable tickets are preferred once the schedule is confirmed."
+        },
+        {
+          "p": "Change or cancellation fees are covered when they result from a change imposed by the company or the client. They are borne by the employee when they result from a personal reason."
+        },
+        {
+          "p": "Bookings are made in the Celeste Travel online tool, which shows negotiated rates first and flags out-of-policy options. Booking by phone with the agency incurs additional service fees and is only justified for a complex itinerary or an urgent change. Employees combine trips where possible, prefer video meetings when being there in person adds no particular value, and avoid non-changeable bookings when the programme is not confirmed. Loyalty points earned on business trips remain personal, but must never steer the choice of a more expensive supplier. Any booking made outside the tool must be justified in the expense report."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "4. Air travel"
+        },
+        {
+          "p": "Flights are booked in economy class. For a flight longer than 6 hours, premium economy is allowed from job level N4. Business class is never allowed, except by written decision of the FAD."
+        },
+        {
+          "p": "Checked baggage is reimbursed when the assignment requires it (equipment, trips longer than three days). Upgrades obtained with personal loyalty points are allowed but cannot be charged to the company."
+        },
+        {
+          "p": "Flights are chosen on total cost, with schedules compatible with the assignment. A price difference of more than 80 euros from the cheapest flight must be justified in the travel order."
+        },
+        {
+          "p": "Extra baggage is reimbursed when it carries business equipment or samples, on presentation of the airline invoice. Paid seat selection is not reimbursed, except for a certified medical reason. Ticket changes made by the employee for personal convenience are at their own expense. If the airline cancels a flight, the employee first contacts Celeste Travel for a replacement, then claims the compensation provided by regulation from the airline; this compensation goes to Northwind Hospitality when the company paid for the ticket."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "5. Rail travel"
+        },
+        {
+          "p": "Rail is the preferred mode for trips under 4 hours and for any destination served by a high-speed line. Employees travel in second class by default."
+        },
+        {
+          "p": "Rail discount cards are covered for employees making at least eight business round trips a year. Their purchase requires manager approval and goes through Celeste Travel."
+        },
+        {
+          "p": "Exemptions to the second-class rule are described on the next page. They do not apply to regional trains, which are always booked in second class."
+        },
+        {
+          "p": "Rail is the preferred mode for domestic journeys when its door-to-door time is comparable to flying. Commercial railcards are reimbursed when the employee expects enough trips to recover their cost over the year, with the manager's agreement. Tickets are bought as soon as the trip is confirmed to get the best fares. Exchange or refund fees are covered when the change results from a change in the business programme. Exemptions to standard class are covered in the next section."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "5.2 Exemptions: first-class travel"
+        },
+        {
+          "p": "First class is allowed when the journey lasts more than 3 hours, or when departure is before 7:00 a.m. It is also allowed when the employee must work on confidential documents during the journey and no isolated seat is available in second class."
+        },
+        {
+          "p": "The exemption and its reason are stated in the travel order. Travel cost control may ask for justification afterwards. Without a reason, the price difference with second class is deducted from the reimbursement."
+        },
+        {
+          "p": "Overnight trains in a couchette or sleeper are allowed when they avoid a hotel night; they then count as one night and are not added to the accommodation cap."
+        },
+        {
+          "p": "The employee indicates the exemption when booking, using the matching reason code. It only applies to the journey concerned and not to the return, unless the return also meets the conditions. The manager may refuse it when the department's travel budget is already used up. The extra cost of first class can never be offset by giving up another service, such as a hotel night."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "6. Car rental"
+        },
+        {
+          "p": "Renting a vehicle is allowed when public transport does not allow the assignment to be carried out under reasonable conditions. The economy or compact category is chosen; the next category up is allowed from three passengers."
+        },
+        {
+          "p": "The vehicle is returned with a full tank. Additional insurance offered by the rental company is not reimbursed, as the company has a master agreement covering rental vehicles."
+        },
+        {
+          "p": "Fines and traffic tickets are borne by the driver. Any damage is reported to the insurance department within 48 hours."
+        },
+        {
+          "p": "A higher vehicle category is only accepted for a group of several passengers or to carry bulky equipment. The insurance included in the framework contract negotiated by Celeste Travel covers damage; additional insurance offered at the counter is not reimbursed. The vehicle is returned with a full tank to avoid refuelling charges from the rental company. Fines and traffic penalties are paid by the driver. Tolls and parking are reimbursed with a receipt."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "7. Personal vehicle"
+        },
+        {
+          "p": "Using a personal vehicle is allowed when it costs less than other means of transport or when no alternative exists. The employee must hold insurance covering business use of the vehicle."
+        },
+        {
+          "p": "Costs are reimbursed as mileage allowances according to the rates in appendix B, which give the amount per kilometer by tax horsepower and the applicable monthly cap. Tolls and parking are reimbursed on receipt."
+        },
+        {
+          "p": "The distance used is that of the shortest route between the starting point and the assignment location, minus the usual home-to-work commute."
+        },
+        {
+          "p": "Using a personal vehicle requires the manager's prior authorization and an insurance certificate covering business travel, renewed every year with the expenses team. The mileage claimed is the shortest route suggested by a standard route planner; personal detours are excluded. Fuel, maintenance and wear are deemed covered by the mileage allowance and are not reimbursed on top. Tolls and parking remain reimbursable with a receipt."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "8. Accommodation: principles"
+        },
+        {
+          "p": "Accommodation is booked through Celeste Travel in listed hotels, preferably in the group's own properties when their rate is equal to or below the market. Rooms are single, standard category."
+        },
+        {
+          "p": "The amount reimbursed per night depends on the geographic zone of the destination and on the employee's job level. Zones are defined in section 9.1, job levels in section 9.2, and the caps are listed in the table in section 9.3."
+        },
+        {
+          "p": "Personal expenses (minibar, laundry for stays under five nights, pay-per-view films) are not reimbursed. Breakfast is included in the nightly cap."
+        },
+        {
+          "p": "Employees preferably book hotels listed by Celeste Travel, which guarantee a negotiated rate and compliant invoicing. Staying in a Northwind Hospitality property is encouraged when it is within the applicable cap; it is then charged at the internal rate. Short-term private rentals are only accepted for long assignments, with the manager's agreement and a named invoice. Minibar and pay-TV charges are paid by the employee."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "9. Accommodation caps"
+        },
+        {
+          "h2": "9.1 Geographic zones"
+        },
+        {
+          "table": [
+            [
+              "Zone",
+              "Cities and countries"
+            ],
+            [
+              "Zone A",
+              "Paris, London, Geneva, Zurich, New York, Tokyo"
+            ],
+            [
+              "Zone B",
+              "Lyon, Marseille, Nice, Brussels, Amsterdam, Milan, Barcelona"
+            ],
+            [
+              "Zone C",
+              "Other cities in mainland France and Europe"
+            ],
+            [
+              "Zone D",
+              "Other international destinations"
+            ]
+          ]
+        },
+        {
+          "p": "The zone used is that of the town where the hotel is located, not that of the assignment location."
+        },
+        {
+          "p": "The zone is determined by the city where the hotel is located, not by the final destination of the trip. For a city not on the list, the expenses team states the applicable zone on request; otherwise, the lowest zone of the country applies. The list of cities is reviewed every year by Finance based on observed average prices."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "9.2 Job levels"
+        },
+        {
+          "table": [
+            [
+              "Level",
+              "Roles"
+            ],
+            [
+              "N1",
+              "Employees and technicians"
+            ],
+            [
+              "N2",
+              "Supervisors and team leads"
+            ],
+            [
+              "N3",
+              "Managers and project leads"
+            ],
+            [
+              "N4",
+              "Site directors and department heads"
+            ],
+            [
+              "N5",
+              "Executive committee members"
+            ]
+          ]
+        },
+        {
+          "p": "The job level appears on the payslip. When traveling together, each employee applies the cap of their own level."
+        },
+        {
+          "p": "The job level used is the one recorded in the human resources system on the date of travel. An employee accompanying a higher-level executive may stay in the same hotel when the meeting requires it; they then state this in the expense report and attach the manager's agreement. Employees on probation fall under the level of their position."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "9.3 Nightly cap table"
+        },
+        {
+          "p": "Maximum amounts reimbursed per night, in euros including all taxes, breakfast included."
+        },
+        {
+          "table": [
+            [
+              "Level",
+              "Zone A",
+              "Zone B",
+              "Zone C",
+              "Zone D"
+            ],
+            [
+              "N1",
+              "€160",
+              "€120",
+              "€95",
+              "€110"
+            ],
+            [
+              "N2",
+              "€180",
+              "€135",
+              "€105",
+              "€125"
+            ],
+            [
+              "N3",
+              "€215",
+              "€150",
+              "€115",
+              "€140"
+            ],
+            [
+              "N4",
+              "€260",
+              "€185",
+              "€140",
+              "€170"
+            ],
+            [
+              "N5",
+              "€320",
+              "€230",
+              "€170",
+              "€210"
+            ]
+          ]
+        },
+        {
+          "p": "City tax is reimbursed on top of the cap. Any amount above the cap requires an exception granted under section 11."
+        },
+        {
+          "p": "Caps apply per night and per person. Non-refundable rates are accepted when they are clearly lower than the flexible rate and the trip is confirmed. Any unauthorized overrun is deducted from the reimbursement, unless an exception is granted under section 11."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "10. Meals and hospitality"
+        },
+        {
+          "p": "Meals taken while traveling are reimbursed up to 28 euros per meal in France and 35 euros abroad. A business meal with a client or partner is capped at 45 euros per guest, with the list of attendees attached to the expense report."
+        },
+        {
+          "p": "Alcohol is reimbursed only as part of a business meal, in reasonable proportion. Tips are accepted within local custom."
+        },
+        {
+          "p": "Receptions organized by the company are paid from the events budget and do not go through individual expense reports."
+        },
+        {
+          "p": "Alcoholic drinks are not reimbursed for meals taken alone. Business meals with clients or partners must state the names of the participants and the business purpose. Meals among Northwind Hospitality employees without an external guest are only reimbursed during seminars approved by management. Tips are reimbursed where customary in the country, within a reasonable share of the bill."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "11. Exceptions to the hotel cap"
+        },
+        {
+          "h2": "11.1 Prior request"
+        },
+        {
+          "p": "When no listed hotel is available under the cap (trade show, major event, safety), the employee may request an exception. The request is made on form EXC-07, filed in the expense tool at least 5 business days before departure."
+        },
+        {
+          "p": "Form EXC-07 states the reason, the dates, the intended hotel, the proposed rate and at least two alternatives considered. The request is approved by the second-level manager (N+2); approval by the N+1 alone is not enough."
+        },
+        {
+          "p": "An incomplete request is returned to the employee and the 5-business-day period starts again from the new filing."
+        },
+        {
+          "p": "The request states the intended hotel, the rate obtained, the alternatives considered and the reason for the exception: a local event driving up prices, neighbourhood safety, essential proximity to the assignment location, or disability-related needs. An incomplete request is returned to the employee without review."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "11.2 Review and limits"
+        },
+        {
+          "p": "After approval by the N+2, travel cost control reviews the request within 48 business hours. It checks the alternatives and may propose another hotel. Its decision is recorded in the tool and attached to the future expense report."
+        },
+        {
+          "p": "The overage granted cannot exceed 25% of the cap that applies to the employee's level and zone. Beyond that, only the FAD may grant an exemption, exceptionally and in writing."
+        },
+        {
+          "p": "An exception applies to one trip only. It cannot be renewed automatically for a recurring assignment; a new EXC-07 request is then required."
+        },
+        {
+          "p": "The decision is sent by email to the employee and their manager, and must be attached to the expense report. An exception granted for one trip does not apply to later trips, even to the same city. Every quarter, the expenses team publishes an anonymized summary of exceptions granted by department, to identify cities whose cap should be revised."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "12. Expense reports"
+        },
+        {
+          "h2": "12.1 Submission deadline"
+        },
+        {
+          "p": "The expense report is entered in the online tool and submitted no later than 30 calendar days after the return date of the trip. Each expense comes with its scanned receipt, legible and complete."
+        },
+        {
+          "p": "The direct manager approves the report within 7 days. Reimbursement is paid with the payroll of the month following approval, or by weekly transfer for amounts above 1,000 euros."
+        },
+        {
+          "p": "Expense advances are settled in the same expense report; any balance owed to the company is deducted from the next payroll."
+        },
+        {
+          "p": "Expense reports are entered in the Northwind Expenses tool, with a legible photo of each receipt. Paper receipts are kept by the employee until reimbursement and may then be destroyed, as the digital image has evidential value. A report should preferably group all expenses of the same trip."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h2": "12.2 Late submission and penalties"
+        },
+        {
+          "p": "An expense report submitted after the 30-calendar-day deadline is automatically rejected by the tool. The employee may request a one-time exemption from the FAD, with a reason and the manager's agreement."
+        },
+        {
+          "p": "Beyond 60 calendar days after the return, no exemption is possible and the expenses are not reimbursed. Expenses paid with the corporate card are then borne by the employee."
+        },
+        {
+          "p": "Repeated delays are reported to the manager during the quarterly spending review."
+        },
+        {
+          "p": "The employee receives a notification from the tool when the report is close to its deadline. During an extended absence (sick leave, parental leave), the deadline is suspended for the duration of the absence on simple notice to the expenses team. Managers approve within a reasonable time; a report awaiting approval is not considered late."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "13. After-the-fact regularization"
+        },
+        {
+          "p": "In an unforeseeable emergency that prevents the prior request described in section 11 (hotel cancellation by the supplier, major transport disruption), the employee books the cheapest available option and informs their manager the same day."
+        },
+        {
+          "p": "The employee then regularizes the exception by filing form EXC-07 within 10 business days after returning, with proof of the emergency. The N+2 approval rule and the 25% limit apply in the same way."
+        },
+        {
+          "p": "Without regularization within this period, only the normal cap is reimbursed."
+        },
+        {
+          "p": "Accepted evidence includes the supplier's cancellation message, the disruption notice published by the carrier, or a statement from the event organizer. Regularization follows the same review steps as a prior request, and its decision is attached to the expense report."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "14. Traveller safety and assistance"
+        },
+        {
+          "p": "Before any trip abroad, the employee checks the country sheet published by the Northwind Hospitality security unit. Countries are classified into three alert levels: standard, heightened and restricted. A trip to a restricted country requires written approval from the head of security, in addition to the usual approval."
+        },
+        {
+          "p": "All trips booked through Celeste Travel are automatically registered in the traveller tracking system. This system makes it possible to quickly locate and contact the employees concerned in a crisis (natural disaster, unrest, attack). An employee who books outside the tool declares their itinerary to the security unit themselves."
+        },
+        {
+          "p": "The group assistance contract covers repatriation, medical assistance and advance payment of hospital costs abroad. The assistance number is on the back of the corporate card and in the Celeste Travel mobile app. In an incident, the employee first calls assistance, then informs their manager as soon as possible."
+        },
+        {
+          "p": "An employee may decline a trip when they believe in good faith that the situation presents a serious danger; they inform their manager and the security unit without delay, who reassess the assignment. No sanction may result from such a refusal."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "15. Corporate card and advances"
+        },
+        {
+          "p": "A corporate card is issued to employees who travel regularly, at the manager's request. It is reserved for business expenses; any cash withdrawal remains exceptional and must be justified. Account fees are paid by the company."
+        },
+        {
+          "p": "Expenses paid with the corporate card flow automatically into the Northwind Expenses tool. The employee assigns them to an expense report and attaches receipts, as for an expense paid personally. An unjustified card expense is treated as personal and recovered through payroll, after the employee has been informed."
+        },
+        {
+          "p": "Employees without a corporate card may request an advance for a long or costly trip. The request is made in the tool at least one week before departure and approved by the manager. The advance is settled in the trip's expense report; any balance is paid back or reimbursed when that report is processed."
+        },
+        {
+          "p": "Loss or theft of the card is reported immediately to the issuer, then to the expenses team. Fraudulent transactions reported within the issuer's deadlines are not charged to the employee. The card is returned when the employee leaves the company or moves to a role that no longer justifies it."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "16. Miscellaneous and non-reimbursable expenses"
+        },
+        {
+          "p": "The following are reimbursable with a receipt when linked to the trip: visa fees and mandatory vaccinations, hotel internet access when not included, reasonable currency exchange fees, baggage storage and local transport (metro, bus, taxi when public transport is not suitable)."
+        },
+        {
+          "p": "The following are not reimbursable: fines of any kind, leisure expenses, personal purchases, childcare or pet care, individual travel insurance already covered by the group contract, comfort expenses (airport lounge, paid upgrade) unless an exemption in this manual applies, and gifts given in a personal capacity."
+        },
+        {
+          "p": "Business gifts to clients or partners follow the group anti-corruption policy: they remain of modest value, are recorded in the gift register and are never offered to a public official without prior approval from the legal department."
+        },
+        {
+          "p": "When the nature of an expense is not covered by the manual, the employee describes it precisely in the expense report. The expenses team assesses whether it is business-related and reasonable, and may ask for further explanation."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "17. International travel"
+        },
+        {
+          "p": "The employee checks passport validity and the entry requirements of the destination country as soon as the trip is planned. Celeste Travel can handle visa applications; the related service fees are reimbursed. The employee also makes sure the trip does not require a specific posted-worker declaration."
+        },
+        {
+          "p": "Expenses in foreign currencies are declared in the original currency. The Northwind Expenses tool applies the exchange rate of the expense date; if the employee paid cash after exchanging money, they can attach the exchange slip so that the actual rate is used."
+        },
+        {
+          "p": "Mobile phone and data costs abroad are covered by the company's international plan, to be activated with IT support before departure. Overages due to personal use are paid by the employee."
+        },
+        {
+          "p": "For long assignments abroad, Human Resources issues a specific assignment order; it may provide flat-rate allowances that replace, for the duration of the assignment, the actual-cost reimbursement rules of this manual."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "18. Controls, audit and sanctions"
+        },
+        {
+          "p": "The expenses team systematically checks the receipts and caps of every report. It supplements this with in-depth checks on a random monthly sample of reports, and on reports showing unusual signals (recurring weekend expenses, round amounts, unknown suppliers)."
+        },
+        {
+          "p": "Internal audit reviews the application of this manual in several departments every year and presents its findings to the audit committee. Recommendations lead to an action plan monitored by Finance."
+        },
+        {
+          "p": "A good-faith error is simply corrected and any overpayment is recovered. A deliberately inaccurate claim, submitting the same receipt in several reports, or falsifying a document are misconduct that may lead to disciplinary sanctions, in addition to repayment of the amounts wrongly received."
+        },
+        {
+          "p": "Any employee who notices an irregularity may report it to their manager, to the expenses team or, if they prefer, through the group ethics hotline, which guarantees the confidentiality of their identity."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "19. Data protection and retention"
+        },
+        {
+          "p": "Expense reports contain personal data (identity, travel, sometimes health information when a medical exemption is requested). They are processed by Finance, the approving manager and, where applicable, internal audit, solely to manage expenses and meet accounting and tax obligations."
+        },
+        {
+          "p": "Digital receipts and reports are kept for the period required by accounting obligations, then deleted. Medical certificates attached to an exemption request are only accessible to the expenses team and are deleted as soon as the decision is made; only the mention of the exemption is kept."
+        },
+        {
+          "p": "Traveller tracking data is kept for the duration of the trip plus a short safety period. It is never used to assess employee performance."
+        },
+        {
+          "p": "Every employee may exercise their rights of access, rectification and objection with the group data protection officer. Any question about this manual can be sent to the Finance expenses team."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "20. Responsible travel"
+        },
+        {
+          "p": "Northwind Hospitality is committed to reducing the carbon footprint of business travel. Before booking, each employee considers whether the meeting can be held remotely, whether several trips can be combined and whether a lower-emission mode of transport is available."
+        },
+        {
+          "p": "The booking tool shows an emissions estimate for each option. For comparable journey times, rail is preferred to air and direct flights to connecting flights. Electric or hybrid rental vehicles are offered first where charging infrastructure allows."
+        },
+        {
+          "p": "Travel emissions are tracked by department and published in the group's annual corporate responsibility report. Departments that drift from their reduction trajectory present an action plan to the executive committee."
+        },
+        {
+          "p": "Individual initiatives, such as car-sharing between colleagues to the same event or public transport rather than taxis, are encouraged and never cause any loss of reimbursement for the employee."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "21. Seminars, trade shows and events"
+        },
+        {
+          "p": "Internal seminars and attendance at trade shows are covered by an overall budget approved by the department concerned before any commitment. The event owner appoints a single contact with Celeste Travel, who books transport and accommodation for all participants to obtain group rates."
+        },
+        {
+          "p": "When accommodation is booked collectively for an event, participants do not file an expense report for those nights; only individual costs not covered (local transport, meals outside the programme) are claimed. Participants who choose a hotel other than the one selected for the group are only reimbursed up to the group rate."
+        },
+        {
+          "p": "Registration fees for a trade show or conference are paid directly by the company on invoice, with the manager's agreement. Communication materials, giveaways and exhibition space rental fall under the marketing budget and follow the purchasing procedure."
+        },
+        {
+          "p": "Evening events organized as part of a seminar are covered according to the approved programme. Individual expenses incurred after the end of the official programme, in particular drinks at the hotel bar, are paid by the participants."
+        },
+        {
+          "p": "Within the following month, the event owner prepares a summary of actual spending compared with the approved budget. Significant gaps are explained to management and taken into account when preparing future events."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "22. Guests, companions and combined trips"
+        },
+        {
+          "p": "Travel costs for an external guest (candidate invited to an interview, speaker, expert) may be covered by Northwind Hospitality when the invitation provides for it. They are booked through Celeste Travel in the guest's name and follow the same rules as for an employee of equivalent level."
+        },
+        {
+          "p": "Costs for a spouse or relative accompanying the employee are not reimbursed, except for an official company invitation to an event where spouses are expected. The double-room supplement is paid by the employee; only the single-room price is reimbursed."
+        },
+        {
+          "p": "A combined trip mixes a business part and a personal part. The company covers the cost that the business trip alone would have incurred; nights, meals and transport linked to the personal part are paid by the employee. The dates of the personal part are stated in the expense report."
+        },
+        {
+          "p": "When an employee extends a stay over a weekend and this extension lowers the total transport cost, the saving may offset the extra nights, on presentation of a fare comparison provided by Celeste Travel."
+        },
+        {
+          "p": "Employees with disabilities may be accompanied when their autonomy requires it; the companion's costs are then covered like an employee's, on the advice of the occupational physician."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "Appendix A. Glossary"
+        },
+        {
+          "table": [
+            [
+              "Term",
+              "Definition"
+            ],
+            [
+              "Travel order",
+              "Prior authorization of the trip, approved by the N+1"
+            ],
+            [
+              "EXC-07",
+              "Request form for an exception to the hotel cap"
+            ],
+            [
+              "Zone",
+              "Geographic category that sets the nightly cap (section 9.1)"
+            ],
+            [
+              "Job level",
+              "N1 to N5 classification shown on the payslip (section 9.2)"
+            ],
+            [
+              "Celeste Travel",
+              "Travel agency approved by Northwind Hospitality"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "Appendix B. Mileage rates"
+        },
+        {
+          "p": "Mileage allowances for using a personal vehicle (section 7), including fuel, maintenance and insurance."
+        },
+        {
+          "table": [
+            [
+              "Tax horsepower",
+              "Amount per kilometer"
+            ],
+            [
+              "4 HP and under",
+              "€0.42"
+            ],
+            [
+              "5 HP",
+              "€0.46"
+            ],
+            [
+              "6 HP",
+              "€0.49"
+            ],
+            [
+              "7 HP and over",
+              "€0.53"
+            ]
+          ]
+        },
+        {
+          "p": "Reimbursement is capped at 1,200 km per month per employee. Beyond that, a rental vehicle or the train should be preferred and justified in the travel order."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "Appendix C. Frequently asked questions"
+        },
+        {
+          "p": "Can I book a hotel myself on a consumer website? Yes, if the rate is lower than the one offered by Celeste Travel for an equivalent property and the invoice is in your name. State the reason in the expense report."
+        },
+        {
+          "p": "What if I lose a receipt? Ask the supplier for a duplicate. Otherwise, fill in a sworn statement in the tool; the expenses team accepts it on an exceptional basis, at most once a year."
+        },
+        {
+          "p": "My manager is away: who approves my report? The deputy set in the Northwind Expenses tool or, failing that, the next-level manager."
+        },
+        {
+          "p": "Can I extend a business trip for a holiday? Yes, if the transport cost is not higher than that of the business trip alone. Extra nights are at your own expense."
+        },
+        {
+          "p": "Is airport parking reimbursed? Yes, with a receipt, when its cost does not exceed that of public transport or a return taxi to the airport."
+        },
+        {
+          "p": "Where can I find the latest version of the manual? On the Finance intranet. Only the published version is authoritative."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "Appendix D. Worked examples"
+        },
+        {
+          "p": "Example 1 — Two-day client visit. A project manager visits a client in a nearby city. She books a return rail trip in the Celeste Travel tool, one night in a listed hotel, and has lunch with the client on the second day. Her expense report groups the ticket (paid with the corporate card), the hotel night, the business meal with the participants' names, and the taxi between the station and the client site, justified by the lack of suitable public transport early in the morning."
+        },
+        {
+          "p": "Analysis: all expenses are linked to the trip and booked through the intended channels. The business meal is properly documented. The taxi is accepted because the report explains why. The manager approves the report, and the expenses team checks it without comment."
+        },
+        {
+          "p": "Example 2 — Car rental for a regional audit. An auditor must visit several group hotels in the same region over three days. He rents a compact car, returns it with a full tank and submits toll and parking receipts. He adds to his report an additional insurance bought at the counter."
+        },
+        {
+          "p": "Analysis: the rental and related costs are reimbursed. The additional insurance is removed from the report, because the Celeste Travel framework contract already covers damage. The expenses team informs the auditor with a comment in the tool."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "p": "Example 3 — International trip with foreign-currency expenses. A buyer attends a trade show abroad. She pays for several meals in cash after exchanging money at the airport, and activates the international phone plan before leaving. On her return, she declares her expenses in the original currency and attaches the exchange slip."
+        },
+        {
+          "p": "Analysis: the tool applies the actual rate shown on the slip. Exchange fees are reimbursed as miscellaneous expenses. No phone overage is found. The trade show registration fees, paid directly by the company, do not appear in her report."
+        },
+        {
+          "p": "Example 4 — Lost receipt. A sales representative loses the invoice for a business dinner. The restaurant cannot provide a duplicate. He fills in a sworn statement in the tool, giving the participants, the purpose of the meal and the amount paid with the corporate card."
+        },
+        {
+          "p": "Analysis: the corporate card statement confirms the amount and date. The expenses team accepts the statement on an exceptional basis and records its use for the current year. A second statement in the same year would not be accepted."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "p": "Example 5 — Management seminar. A department organizes a two-day seminar in a group hotel. The event owner has Celeste Travel book accommodation for all participants at the group rate. One participant prefers to stay with friends and asks for reimbursement of local travel."
+        },
+        {
+          "p": "Analysis: the nights booked collectively do not appear in any individual report. The local travel of the participant staying with friends is reimbursed, up to what a journey from the seminar hotel would have cost. The event summary compares actual spending with the approved budget."
+        },
+        {
+          "p": "Example 6 — Trip extended for a holiday. An engineer attends a conference and stays three more days on holiday. He submits a fare comparison showing that the postponed return ticket costs the same as the originally planned return."
+        },
+        {
+          "p": "Analysis: the ticket is reimbursed in full, because its cost does not exceed that of the business trip alone. Nights and meals on the holiday days are paid by the engineer and do not appear in the expense report."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What is the nightly hotel cap for an N3 manager in zone A at Northwind Hospitality?",
+      "expectedAnswer": "€215 per night including taxes, breakfast included (table 9.3).",
+      "pages": [
+        14
+      ],
+      "facts": [
+        {
+          "label": "€215",
+          "any": [
+            "215"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "What is the procedure to get an exception to the hotel cap at Northwind Hospitality?",
+      "expectedAnswer": "Form EXC-07 at least 5 business days before departure, approved by the N+2, reviewed by travel cost control within 48 business hours; overage limited to 25% of the cap.",
+      "pages": [
+        16,
+        17
+      ],
+      "facts": [
+        {
+          "label": "Form EXC-07",
+          "any": [
+            "exc-07",
+            "exc07"
+          ]
+        },
+        {
+          "label": "5 business days before",
+          "any": [
+            "5businessdays",
+            "fivebusinessdays",
+            "5-business-day",
+            "5workingdays",
+            "fiveworkingdays"
+          ]
+        },
+        {
+          "label": "N+2 approval",
+          "any": [
+            "n+2",
+            "second-levelmanager",
+            "secondlevelmanager"
+          ]
+        },
+        {
+          "label": "25% limit",
+          "any": [
+            "25%",
+            "25percent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "Which mileage rate applies to a 7 HP personal vehicle at Northwind Hospitality, and with what monthly cap?",
+      "expectedAnswer": "€0.53 per km, capped at 1,200 km per month (appendix B).",
+      "pages": [
+        31
+      ],
+      "facts": [
+        {
+          "label": "€0.53/km",
+          "any": [
+            "0,53"
+          ]
+        },
+        {
+          "label": "1,200 km per month",
+          "any": [
+            "1200km",
+            "1,200km",
+            "1200kilometers",
+            "1,200kilometers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "question": "What is the deadline to submit an expense report at Northwind Hospitality, and what happens if it is late?",
+      "expectedAnswer": "30 calendar days after returning; after that automatic rejection, a one-time FAD exemption is possible up to 60 days, none afterwards.",
+      "pages": [
+        18,
+        19
+      ],
+      "facts": [
+        {
+          "label": "30 days",
+          "any": [
+            "30days",
+            "30calendardays",
+            "30-calendar-day",
+            "30-day"
+          ]
+        },
+        {
+          "label": "Automatic rejection",
+          "any": [
+            "reject"
+          ]
+        },
+        {
+          "label": "60-day limit",
+          "any": [
+            "60days",
+            "60calendardays",
+            "60-day"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "question": "When is first-class rail travel allowed at Northwind Hospitality?",
+      "expectedAnswer": "Journey longer than 3 hours or departure before 7:00 a.m. (or confidential work with no isolated seat).",
+      "pages": [
+        8
+      ],
+      "facts": [
+        {
+          "label": "Journey over 3 hours",
+          "any": [
+            "3hours",
+            "threehours",
+            "3h",
+            "3-hour"
+          ]
+        },
+        {
+          "label": "Departure before 7 a.m.",
+          "any": [
+            "7:00",
+            "7a.m",
+            "7am",
+            "7o'clock"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "multiDoc": true,
+      "question": "For a 3-night trip to Lyon in March 2027 (N3 employee, Lyon Part-Dieu branch), what is the nightly hotel cap, who must approve an overrun, and what procedure applies?",
+      "expectedAnswer": "€165 per night: Lyon is in zone B (grid, p. 1) and Amendment No. 1 replaces the N3 zone B cap from March 1, 2027 (amendment, p. 2); the previous €150 cap no longer applies. An overrun is approved by the Regional Director Centre-East, the N+2 named by the grid (p. 2). Procedure: form EXC-07 at least 5 business days before departure (manual, section 11, p. 16), overrun limited to 25% of the new cap.",
+      "pages": [
+        16
+      ],
+      "documents": [
+        "northwind-amendment-2027-1-en",
+        "northwind-grid-2027-en",
+        "northwind-travel-2027-en"
+      ],
+      "trap": {
+        "label": "Previous €150 cap presented as valid",
+        "value": "150",
+        "correct": "165"
+      },
+      "facts": [
+        {
+          "label": "€165 per night",
+          "any": [
+            "165"
+          ],
+          "doc": "northwind-amendment-2027-1-en",
+          "page": 2
+        },
+        {
+          "label": "Lyon in zone B",
+          "any": [
+            "zoneb"
+          ],
+          "doc": "northwind-grid-2027-en",
+          "page": 1
+        },
+        {
+          "label": "Regional Director Centre-East",
+          "any": [
+            "regionaldirectorcentre",
+            "regionaldirectorofcentre",
+            "regionaldirector,centre",
+            "centre-eastregionaldirector",
+            "regionaldirector(centre"
+          ],
+          "doc": "northwind-grid-2027-en",
+          "page": 2
+        },
+        {
+          "label": "Form EXC-07",
+          "any": [
+            "exc-07",
+            "exc07"
+          ],
+          "doc": "northwind-travel-2027-en",
+          "page": 16
+        },
+        {
+          "label": "5 business days before",
+          "any": [
+            "5businessdays",
+            "fivebusinessdays",
+            "5workingdays",
+            "fiveworkingdays"
+          ],
+          "doc": "northwind-travel-2027-en",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "multiDoc": true,
+      "question": "An employee of the Lyon Part-Dieu branch plans a 520 km round trip in April 2027 with their fully electric 7 HP personal vehicle: which mileage rate applies, up to what monthly limit, and who must authorize the trip?",
+      "expectedAnswer": "€0.40/km: Amendment No. 1 replaces appendix B for fully electric vehicles from April 1, 2027 (amendment, p. 3); the €0.53 rate for 7 HP does not apply. Limit: 1,200 km per month (manual, appendix B, p. 31). Round trip above 400 km: authorization by the Administrative and Finance Manager (AFM) of the Centre-East regional division (grid, p. 3).",
+      "pages": [
+        31
+      ],
+      "documents": [
+        "northwind-amendment-2027-1-en",
+        "northwind-grid-2027-en",
+        "northwind-travel-2027-en"
+      ],
+      "trap": {
+        "label": "7 HP rate of €0.53 presented as valid",
+        "value": "0,53",
+        "correct": "0,40"
+      },
+      "facts": [
+        {
+          "label": "€0.40/km",
+          "any": [
+            "0,40",
+            "€0,4/"
+          ],
+          "doc": "northwind-amendment-2027-1-en",
+          "page": 3
+        },
+        {
+          "label": "1,200 km per month",
+          "any": [
+            "1200km",
+            "1,200km",
+            "1200kilometers",
+            "1,200kilometers"
+          ],
+          "doc": "northwind-travel-2027-en",
+          "page": 31
+        },
+        {
+          "label": "Regional AFM",
+          "any": [
+            "administrativeandfinancemanager",
+            "afm"
+          ],
+          "doc": "northwind-grid-2027-en",
+          "page": 3
+        }
+      ]
+    }
+  ],
+  "docKeyword": "travel and expense manual"
+}

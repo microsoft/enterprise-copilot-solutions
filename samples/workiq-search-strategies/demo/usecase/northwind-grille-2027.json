@@ -1,0 +1,164 @@
+{
+  "id": "northwind-grille-2027",
+  "lang": "fr",
+  "role": "supplement",
+  "title": "Northwind Hôtellerie — Grille des zones et des approbateurs 2027",
+  "fileName": "Northwind - Grille des zones et des approbateurs 2027 (synthetique).docx",
+  "titleKeyword": "northwind",
+  "docKeyword": "grille des zones",
+  "synthetic": "Document entièrement fictif, créé pour tester la recherche et la lecture de documents. Northwind Hôtellerie et toutes les règles et valeurs de ce document sont inventées.",
+  "pages": [
+    {
+      "blocks": [
+        {
+          "title": "Northwind Hôtellerie"
+        },
+        {
+          "subtitle": "Grille des zones et des approbateurs 2027"
+        },
+        {
+          "p": "En vigueur au 1er janvier 2027. Propriétaire : Direction administrative et financière (DAF)."
+        },
+        {
+          "note": "DOCUMENT SYNTHÉTIQUE DE TEST. Document entièrement fictif, créé pour tester la recherche et la lecture de documents. Northwind Hôtellerie et toutes les règles et valeurs de ce document sont inventées. Ne pas appliquer."
+        },
+        {
+          "h1": "1. Objet"
+        },
+        {
+          "p": "Cette grille indique, pour chaque agence, la zone hôtelière des principales villes de mission et le titulaire de chaque rôle d’approbation prévu par le Manuel Voyages et Notes de frais 2027. Elle ne fixe aucun montant : les plafonds figurent dans le manuel et ses avenants."
+        },
+        {
+          "h1": "2. Villes, zones hôtelières et rattachements"
+        },
+        {
+          "table": [
+            [
+              "Ville",
+              "Zone hôtelière",
+              "Agence",
+              "Direction régionale"
+            ],
+            [
+              "Paris",
+              "A",
+              "Paris Siège",
+              "Siège"
+            ],
+            [
+              "Lyon",
+              "B",
+              "Lyon Part-Dieu",
+              "Direction régionale Centre-Est"
+            ],
+            [
+              "Grenoble",
+              "C",
+              "Grenoble Gare",
+              "Direction régionale Centre-Est"
+            ],
+            [
+              "Marseille",
+              "B",
+              "Marseille Vieux-Port",
+              "Direction régionale Sud"
+            ],
+            [
+              "Nice",
+              "B",
+              "Nice Promenade",
+              "Direction régionale Sud"
+            ],
+            [
+              "Toulouse",
+              "C",
+              "Toulouse Capitole",
+              "Direction régionale Sud-Ouest"
+            ]
+          ]
+        },
+        {
+          "p": "Rappel : la zone retenue est celle de la commune de l’hôtel (article 9.1 du manuel)."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "3. Approbation des dépassements du plafond hôtelier"
+        },
+        {
+          "p": "La section 11 du manuel exige la validation du N+2 pour toute exception au plafond hôtelier. Le tableau ci-dessous désigne le titulaire de ce rôle selon l’entité et le niveau du collaborateur."
+        },
+        {
+          "table": [
+            [
+              "Entité du collaborateur",
+              "Niveaux N1 à N3",
+              "Niveaux N4 et N5"
+            ],
+            [
+              "Agences de la Direction régionale Centre-Est",
+              "Directeur régional Centre-Est",
+              "Directeur des opérations France"
+            ],
+            [
+              "Agences de la Direction régionale Sud",
+              "Directrice régionale Sud",
+              "Directeur des opérations France"
+            ],
+            [
+              "Agences de la Direction régionale Sud-Ouest",
+              "Directeur régional Sud-Ouest",
+              "Directeur des opérations France"
+            ],
+            [
+              "Siège",
+              "Directeur de la fonction concernée",
+              "Directeur général adjoint"
+            ]
+          ]
+        },
+        {
+          "p": "Au-delà d’un dépassement de 25 %, seule la DAF peut accorder l’exception, conformément à la section 11 du manuel."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "4. Autorisation d’usage du véhicule personnel"
+        },
+        {
+          "p": "L’autorisation préalable d’usage du véhicule personnel prévue à la section 7 du manuel est donnée par le rôle suivant, selon la distance aller-retour du trajet :"
+        },
+        {
+          "table": [
+            [
+              "Distance aller-retour",
+              "Rôle qui autorise"
+            ],
+            [
+              "Jusqu’à 400 km",
+              "Manager direct (N+1)"
+            ],
+            [
+              "Plus de 400 km",
+              "Responsable administratif et financier (RAF) de la direction régionale"
+            ]
+          ]
+        },
+        {
+          "p": "Pour les collaborateurs du siège, le RAF de la direction régionale est remplacé par le contrôle de gestion voyages."
+        },
+        {
+          "h1": "5. Mise à jour"
+        },
+        {
+          "p": "La DAF met à jour cette grille à chaque réorganisation des directions régionales. La version publiée dans la bibliothèque Finance fait foi."
+        }
+      ]
+    }
+  ],
+  "questions": []
+}

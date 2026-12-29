@@ -1,0 +1,110 @@
+{
+  "id": "northwind-amendment-2027-1-en",
+  "lang": "en",
+  "role": "supplement",
+  "title": "Northwind Hospitality — Amendment No. 1 to the Travel and Expense Manual 2027",
+  "fileName": "Northwind - Amendment 2027-1 to the Travel and Expense Manual (synthetic).docx",
+  "titleKeyword": "northwind",
+  "docKeyword": "amendment",
+  "synthetic": "Entirely fictitious document, created to test document search and reading. Northwind Hospitality and every rule and value in this document are made up.",
+  "pages": [
+    {
+      "blocks": [
+        {
+          "title": "Northwind Hospitality"
+        },
+        {
+          "subtitle": "Amendment No. 1 to the Travel and Expense Manual 2027"
+        },
+        {
+          "p": "Adopted by the Finance and Administration Department (FAD) on January 15, 2027."
+        },
+        {
+          "note": "SYNTHETIC TEST DOCUMENT. Entirely fictitious document, created to test document search and reading. Northwind Hospitality and every rule and value in this document are made up. Do not apply."
+        },
+        {
+          "h1": "Preamble"
+        },
+        {
+          "p": "This amendment changes the Travel and Expense Manual 2027 (version 3.2) on two points: zone B hotel caps and the allowance for fully electric personal vehicles. Every other provision of the manual still applies, in particular the exception procedure in section 11."
+        },
+        {
+          "h2": "Scope"
+        },
+        {
+          "p": "The amendment applies to every Northwind Hospitality employee, whatever their branch and level. In case of conflict, the amendment prevails over the manual for the points it changes only."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "Article 1. Zone B hotel caps"
+        },
+        {
+          "p": "For nights from March 1, 2027, the “Zone B” column of the table in article 9.3 of the manual is replaced by the amounts below. The zone A, C and D columns are unchanged."
+        },
+        {
+          "table": [
+            [
+              "Level",
+              "Zone B — previous cap (nights until February 28, 2027)",
+              "Zone B — new cap (nights from March 1, 2027)"
+            ],
+            [
+              "N1",
+              "€120",
+              "€130"
+            ],
+            [
+              "N2",
+              "€135",
+              "€145"
+            ],
+            [
+              "N3",
+              "€150",
+              "€165"
+            ],
+            [
+              "N4",
+              "€185",
+              "€200"
+            ],
+            [
+              "N5",
+              "€230",
+              "€245"
+            ]
+          ]
+        },
+        {
+          "p": "Amounts are per night, in euros including all taxes, breakfast included. Nights before March 1, 2027 are still reimbursed under the previous cap, even when the expense report is filed after that date."
+        },
+        {
+          "p": "Any amount above the new cap still requires the exception procedure in section 11 of the manual; the 25% overrun limit is computed on the new cap."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "h1": "Article 2. Fully electric personal vehicles"
+        },
+        {
+          "p": "From April 1, 2027, trips made with a fully electric personal vehicle are reimbursed at €0.40 per kilometer, whatever the tax horsepower. For these vehicles only, this rate replaces the rates in appendix B of the manual."
+        },
+        {
+          "p": "The monthly mileage cap, the insurance certificate and the prior authorization required by the manual still apply to electric vehicles. Charging costs are deemed covered by the allowance."
+        },
+        {
+          "h1": "Article 3. Effective date and publication"
+        },
+        {
+          "p": "Article 1 applies to nights from March 1, 2027; article 2 to trips from April 1, 2027. The amendment is published in the Finance document library next to the manual and the zones and approvers grid."
+        }
+      ]
+    }
+  ],
+  "questions": []
+}
