@@ -20,9 +20,10 @@ Each path shows the answer and its citations first, then:
 
 - **Total time**, measured by the server from launch to the path's final answer, including opening the shared Work IQ connection. It does **not** include the time an orchestrator would spend choosing a strategy.
 - **Characters sent to the model** (instructions and tool schemas, replayed history, new content), **tokens** reported by the API (input, cached, output), **model and tool calls**, **pages read or sent** and **excerpts received**.
+- **Work IQ credits**: 0.1 credit per call sent to Work IQ (`retrieve`, each `call_function`, each `get_document_pages` batch of `read_full_document`), shown as `0.6 credits · 6 Work IQ actions`. Refused searches cost 0; model calls are billed separately and not counted; `ask` is never used (it is priced differently). The rate is `WORKIQ_CREDITS_PER_ACTION` in `server/pipeline.ts`, an assumption to check against current Work IQ pricing. Each step of the trace shows its own cost.
 - A detailed trace: time breakdown, every turn and tool call with arguments and response, Work IQ and model transport bodies.
 
-**Export measures (JSON)** downloads `GET /api/metrics`: a summary of every finished comparison of the server session, kept in memory (500 at most) and cleared on exit. Per path it holds the tools, time, characters, tokens, calls, searches, pages, titles of documents read and the grade. The export contains **no document content**: no excerpt, page text or answer. Summarize it with [`summarize-export.mjs`](../skills/workiq-search-strategy/scripts/summarize-export.mjs).
+**Export measures (JSON)** downloads `GET /api/metrics`: a summary of every finished comparison of the server session, kept in memory (500 at most) and cleared on exit. Per path it holds the tools, time, characters, tokens, Work IQ actions and credits (`workiqActions`, `workiqCredits`), calls, searches, pages, titles of documents read and the grade. The export contains **no document content**: no excerpt, page text or answer. Summarize it with [`summarize-export.mjs`](../skills/workiq-search-strategy/scripts/summarize-export.mjs).
 
 ## Synthetic use case and grading
 

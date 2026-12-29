@@ -48,6 +48,18 @@ Measured on one small synthetic corpus (3 PDFs, 41 pages, about 55k characters),
 - A search cap of 2 starved A and C on one question; multi-document questions need 3.
 - Chaining turns with `previous_response_id` cut B's transmitted characters from about 171k to 57k-82k per question; input tokens did not drop, but most became cached.
 
+### Work IQ credits
+
+The demo counts **0.1 credit per call sent to the Work IQ MCP server**: each `retrieve` and each `call_function` (`get_site_key`, `semantic_search`, `get_table_of_contents`, `get_document_pages`). For C, `read_full_document` is a local tool; each `get_document_pages` batch it sends is counted, not the local call. Searches refused by the search cap make no Work IQ call and cost 0. Model calls are billed separately and are not counted. `ask` is never used in this sample; it is priced differently. The rate is the constant `WORKIQ_CREDITS_PER_ACTION` in [`demo/server/pipeline.ts`](demo/server/pipeline.ts): an assumption to check against current Work IQ pricing.
+
+| Path | Credits per question (derived from the measured runs) | What drives it |
+|---|---|---|
+| A | 0.2-0.3 | Number of `retrieve` calls, bounded by the search cap |
+| B | 0.4-0.8 | `retrieve`, site key, `semantic_search` and page reads; does not grow with document size |
+| C | 0.4-0.8 when it read documents | `retrieve`, site key and `floor(pages / 25) + 1` page batches per document; grows with page count (about 1.0 to read a 200-page document) |
+
+These ranges are derived from tool-call counts of the last measured series (see [`findings.md`](skills/workiq-search-strategy/references/findings.md#work-iq-credits-derived)); the demo now measures and exports `workiqActions` and `workiqCredits` per path.
+
 ### Provisional thresholds
 
 | Key | Value | Status |
@@ -58,7 +70,7 @@ Measured on one small synthetic corpus (3 PDFs, 41 pages, about 55k characters),
 | `wideCitationPages` | more than 5 pages per document | Grading rule |
 | `searchCap` | 3 (2 for a single-document lookup) | Measured |
 
-Run the tier series (S1, S3, S6, long; see [`test-documents`](test-documents/)), export the measures from the demo and run `node skills/workiq-search-strategy/scripts/summarize-export.mjs <export.json>` to replace these values. The update rule is in the [skill](skills/workiq-search-strategy/SKILL.md#provisional-thresholds).
+Run the tier series (S1, S3, S6, long; see [`test-documents`](test-documents/)), export the measures (including credits) from the demo and run `node skills/workiq-search-strategy/scripts/summarize-export.mjs <export.json>` to replace these values. The update rule is in the [skill](skills/workiq-search-strategy/SKILL.md#provisional-thresholds).
 
 ## Prerequisites
 

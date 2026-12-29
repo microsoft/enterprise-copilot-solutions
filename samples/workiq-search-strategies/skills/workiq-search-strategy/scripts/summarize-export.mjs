@@ -40,6 +40,9 @@ for (const run of runs) {
       llmCalls: p.llmCalls ?? 0,
       searches: `${p.searches ?? 0}/${p.searchesRefused ?? 0}`,
       pagesRead: p.pagesRead ?? 0,
+      // Work IQ credits: 0.1 per Work IQ call sent (assumed rate); model calls not included; ask is not used.
+      wqActions: p.workiqActions ?? "-",
+      credits: p.workiqCredits ?? "-",
     });
   }
 }
@@ -51,22 +54,24 @@ for (const r of rows) {
   const key = `${r.series}|${r.question}|${r.cap}`;
   groups.set(key, { ...groups.get(key), [r.path]: r });
 }
-console.log("\nB vs C per series and question (tipping point: B >= C in score AND C costs > 20 % more)");
+console.log("\nB vs C per series and question (tipping point: B >= C in score AND C costs > 20 % more in time, input tokens or Work IQ credits)");
 const verdicts = [];
 for (const [key, g] of groups) {
   if (!g.b || !g.c) continue;
   const [series, question, cap] = key.split("|");
   const slower = g.c.seconds > 1.2 * g.b.seconds;
   const costlier = g.c.input > 1.2 * g.b.input;
+  const moreCredits = typeof g.c.credits === "number" && typeof g.b.credits === "number" && g.c.credits > 1.2 * g.b.credits;
   verdicts.push({
     series, question, cap,
     scoreB: g.b.score, scoreC: g.c.score,
     secondsB: g.b.seconds, secondsC: g.c.seconds,
     inputB: g.b.input, inputC: g.c.input,
+    creditsB: g.b.credits, creditsC: g.c.credits,
     pagesReadC: g.c.pagesRead,
     prefer: g.b.score > g.c.score ? "B (more accurate)"
       : g.c.score > g.b.score ? "C (more accurate)"
-      : slower || costlier ? "B (C costs > 20 % more)" : "C",
+      : slower || costlier || moreCredits ? "B (C costs > 20 % more)" : "C",
   });
 }
 console.table(verdicts);

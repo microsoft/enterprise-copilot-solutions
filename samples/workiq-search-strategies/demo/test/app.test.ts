@@ -6,7 +6,7 @@ import { test } from "node:test";
 import { parseProfiles, resultLocation } from "../server/scope.ts";
 import { checkToolCall, resultData } from "../server/workiq.ts";
 import { pageTexts, passages, siteKey, tableOfContents } from "../server/extract.ts";
-import { budgets } from "../server/pipeline.ts";
+import { budgets, WORKIQ_CREDITS_PER_ACTION } from "../server/pipeline.ts";
 import { agentBudgets } from "../server/agent.ts";
 import { createChat, inputChars, messageChars, toInput } from "../server/model.ts";
 import { answerSources, pageNumbers } from "../server/sources.ts";
@@ -273,6 +273,31 @@ test("plafond de recherches : même plafond pour A, B et C, refus visible sans a
   assert.equal(m.maxSearches, 2);
   assert.deepEqual([m.paths.b.searches, m.paths.b.searchesRefused], [2, 2]);
   assert.equal(typeof m.paths.b.grade.citedPages, "number");
+  // Credits: refused searches make no Work IQ call and cost 0; every call sent costs one action.
+  assert(searches.slice(1).every((s) => s.workiqCredits === undefined));
+  const sentB = run.b.steps.filter((s: any) => s.transport).length;
+  assert.equal(run.b.workiqActions, sentB);
+  assert.deepEqual([m.paths.b.workiqActions, m.paths.b.workiqCredits], [sentB, Math.round(sentB * WORKIQ_CREDITS_PER_ACTION * 100) / 100]);
+});
+
+test("crédits Work IQ : 0,1 par appel envoyé, C compte chaque lot de pages, total = appels reçus par Work IQ", async (t) => {
+  const saved = budgets.fullBatch;
+  budgets.fullBatch = 5;
+  t.after(() => { budgets.fullBatch = saved; });
+  const h = await harness();
+  t.after(h.close);
+  const { run } = await h.compare(prompt1);
+  // C: retrieve, site key, then 12 pages in batches of 5 (1-5, 6-10, 11-15): 5 Work IQ actions; read_full_document itself costs 0.
+  const batches = run.c.steps.filter((s: any) => s.operation === "/sharepoint/get_document_pages");
+  assert.equal(batches.length, 3);
+  assert(batches.every((s: any) => s.workiqCredits === WORKIQ_CREDITS_PER_ACTION));
+  assert.equal(toolSteps(run.c).find((s) => s.operation === "read_full_document").workiqCredits, undefined);
+  assert.deepEqual([run.c.workiqActions, run.c.workiqCredits], [5, 0.5]);
+  assert.deepEqual([run.b.workiqActions, run.b.workiqCredits], [4, 0.4]);
+  assert.equal(run.a.workiqActions + run.b.workiqActions + run.c.workiqActions, h.workiq.calls.length);
+  for (const key of ["a", "b", "c"]) assert.equal(run[key].steps.filter((s: any) => s.operation === "responses").every((s: any) => !s.workiqCredits), true);
+  const [m] = (await h.request("/api/metrics")).json.runs;
+  assert.deepEqual([m.paths.c.workiqActions, m.paths.c.workiqCredits], [5, 0.5]);
 });
 test("mesures par parcours : caractères = entrées reçues par le modèle cumulées sur tous les tours, appels LLM et d'outils, durée serveur", async (t) => {
   const h = await harness();

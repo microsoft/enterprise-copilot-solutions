@@ -25,6 +25,7 @@ All three use the same model, the Responses API, the same reasoning effort, the 
 | What the model sees | Indexed excerpts per file | Scored passages (page pointers), then the pages it chooses | Every page of the documents it chooses |
 | Citations | Document-level; page numbers are guesses | Precise pages (1-2 per document) | Right pages, sometimes wide ranges |
 | Cost profile | Cheapest: 3 LLM calls, 18k-52k chars sent, 4k-12k input tokens | Most turns: 5-6 LLM calls, 56k-82k chars, 29k-51k input tokens, 66-77 % cached | Few turns: 3-4 LLM calls, 77k-111k chars, 24k-49k input tokens, 23-56 % cached |
+| Work IQ credits (0.1 per call) | 0.2-0.3 derived (2-3 `retrieve`) | 0.4-0.8 derived (`retrieve` + site key + `semantic_search` + page reads), independent of document size | 0.4-0.8 derived when it read documents (`retrieve` + site key + one call per 25-page batch per document); grows with pages |
 | Latency measured | 12-41 s | 22-42 s | 17-36 s |
 | Failure modes | Wrong pages; can miss amendments (fell into the superseded-value trap once); unscoped results vary between runs; files outside the intended corpus | Low search cap starves multi-document questions; misleading if passages are ranked by score alone | Cost grows linearly with document size; truncation past the context budget; wide citations; nothing to read if `retrieve` found nothing |
 
@@ -89,7 +90,7 @@ come from the first `get_document_pages` batch or from `missingPageNumbers`.
 
 | Key | Value | Status | Export fields used to update it |
 |---|---|---|---|
-| `smallCorpusPages` | 45 pages in total | `[provisional]` C was accurate up to 41 pages; nothing larger measured | `paths.c.pagesRead`, `grade`, `durationMs`, `usage` per `series` |
+| `smallCorpusPages` | 45 pages in total | `[provisional]` C was accurate up to 41 pages; nothing larger measured | `paths.c.pagesRead`, `grade`, `durationMs`, `usage`, `workiqCredits` per `series` |
 | `smallCorpusChars` | 120k characters sent | `[provisional]` max measured for C: 111k | `paths.c.llmChars` |
 | `longDocumentPages` | 60 pages | `[provisional]` extrapolated; to be measured on the 200-page `long` series | `series = long`, B vs C |
 | `wideCitationPages` | more than 5 pages per document | Grading rule of the demonstrator | `grade.citedPages`, `grade.wideCitation` |
@@ -97,7 +98,7 @@ come from the first `get_document_pages` batch or from `missingPageNumbers`.
 | `contextBudgetChars` (C) | 600k | Configuration, never reached | `paths.c.llmChars` |
 
 Update rule: per `series`, find the smallest corpus where B is at least as accurate as C (facts, trap, right page)
-**and** C's `durationMs` or input tokens exceed B's by more than 20 %. Set `smallCorpusPages` just below that size.
+**and** C's `durationMs`, input tokens or `workiqCredits` exceed B's by more than 20 %. Set `smallCorpusPages` just below that size.
 
 ## Operating rules learned
 
@@ -110,6 +111,11 @@ Update rule: per `series`, find the smallest corpus where B is at least as accur
   questions; use 3 for multi-document questions, because B spends one search on `retrieve` and then needs one
   `semantic_search` per document. Beyond the cap, return "search limit reached, answer with what you have" without
   calling Work IQ, and state the cap in the system prompt so the agent plans its searches.
+- **Credits.** Each Work IQ MCP call sent (`retrieve`, each `call_function`) is counted at 0.1 credit (assumed rate: check
+  current Work IQ pricing). Searches refused by the cap cost 0; model calls are billed separately; `ask` is not used
+  and is priced differently. The search cap and C's 25-page batch size directly bound credits. C's credits grow with
+  page count: per document, `floor(pages / 25) + 1` batches (at most 8 for 200 pages), so a 200-page document costs
+  about 1.0 credit to read whole, while B stays near 0.4-0.8 whatever the size.
 - **Run independent tool calls in parallel** within a turn (one `semantic_search` or one full read per document).
 - **Bound `semantic_search` output.** Keep at most 8 passages, each reduced to page range, score and a 600-character
   excerpt. Raw output reached 44k characters, close to reading the whole 35-page document.
@@ -143,6 +149,7 @@ Return, in this order:
    date. Write `none found` only after the search in escalation rule 2.
 5. **Coverage**: files found but not read (budget, protection, error, search cap), and `truncated` if C hit its budget.
 6. **Measures** (optional, for tuning): `durationMs`, `llmCalls`, `toolCalls`, `searches`, `searchesRefused`,
+   `workiqActions`, `workiqCredits`,
    `llmChars`, input, cached and output tokens, `pagesRead`.
 
 ## Rules

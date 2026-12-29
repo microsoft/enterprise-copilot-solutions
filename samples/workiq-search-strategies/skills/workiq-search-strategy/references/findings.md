@@ -64,6 +64,24 @@ Four runs on the same corpus. Tokens are the API `usage` totals across all turns
 - **B vs C on this corpus:** equal accuracy. C used fewer LLM calls and similar or fewer input tokens; B was faster
   on Q6, C on Q1 and Q7. There is **no B/C tipping point at about 55k characters / 41 pages**.
 
+### Work IQ credits (derived)
+
+The demonstrator did not count credits during these runs. The values below are **derived** from the tool-call counts
+above at 0.1 credit per Work IQ call (assumed rate). A: every tool call is a `retrieve`. B: every tool call is a Work IQ
+call (assumes none was refused by the cap). C: `retrieve` calls + one site key + `floor(pages / 25) + 1` page batches
+per document read (35-page manual: 2; 3-page companions: 1 each). Model calls are not included; `ask` was never used.
+
+| Run | A | B | C |
+|---|---|---|---|
+| Q1, cap 2 | 0.2 | 0.5 | 0.2 (read nothing) |
+| Q1, cap 3 | 0.3 | 0.4 | 0.4 |
+| Q7, cap 3 | 0.3 | 0.8 | 0.7 |
+| Q6, cap 3 | 0.3 | 0.6 | 0.8 |
+
+On this 41-page corpus B and C cost about the same in credits. C's credits grow with page count, B's do not: on the
+200-page `long` tier, reading the compendium whole takes 8 batches (about 1.0 credit with `retrieve` and the site key).
+The demonstrator now exports `workiqActions` and `workiqCredits` per path, so the tier series will measure them.
+
 ## Earlier lessons (fixed-pipeline phase, before the agent design)
 
 - `/v1/chat/completions` returns HTTP 400 for function tools with `reasoning_effort`; `/v1/responses` works.
@@ -87,7 +105,7 @@ Not yet run. Same questions (Q3, Q6, Q7), cap 3, one document library per tier (
 | `long` | one consolidated 200-page compendium (same facts, different pages) | 200 | Single long document: C cost and truncation vs B targeted reads |
 
 For each run and path the export records `series`, `maxSearches`, `searches`, `searchesRefused`, `durationMs`,
-`llmChars`, `llmCalls`, `toolCalls`, input, cached and output tokens, `pagesRead`, and the grade (facts, trap,
+`llmChars`, `llmCalls`, `toolCalls`, `workiqActions`, `workiqCredits`, input, cached and output tokens, `pagesRead`, and the grade (facts, trap,
 documents, citation, cited pages, wide citation, evidence). It also tells whether a library URL is honoured as a
 `retrieve` scope, which has not been observed live yet.
 

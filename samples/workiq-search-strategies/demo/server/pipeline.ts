@@ -32,6 +32,15 @@ export interface GroundingItem {
   block?: { of?: number; sections: string[] };
 }
 
+/**
+ * Work IQ credits per MCP tool call sent (retrieve, and each call_function). Assumption taken from the Work IQ
+ * pricing at the time of writing: check it against current Work IQ billing. `ask` is priced differently and is never
+ * used here. Model calls are billed separately and are not counted.
+ */
+export const WORKIQ_CREDITS_PER_ACTION = 0.1;
+
+export const roundCredits = (credits: number) => Math.round(credits * 100) / 100;
+
 export interface Step {
   id: string;
   label: L;
@@ -46,6 +55,8 @@ export interface Step {
   startMs?: number;
   durationMs?: number;
   transport?: TransportCall;
+  /** Work IQ credits of this step: set when a Work IQ tool call is sent (refused searches and local tools cost 0). */
+  workiqCredits?: number;
   model?: ModelCall;
   /** Agent path: the tool call exactly as the model emitted it, and the tool message returned to the model. */
   toolCall?: { id: string; name: string; arguments: string };
@@ -109,6 +120,9 @@ export interface PathRun {
   /** Searches run (retrieve, semantic_search) and refused by the per-path cap. */
   searches?: number;
   searchesRefused?: number;
+  /** Work IQ tool calls sent (retrieve, call_function, read_full_document batches) and their credits. */
+  workiqActions?: number;
+  workiqCredits?: number;
   scopeWarnings?: number;
   stopped?: "turns" | "deadline";
 }
@@ -215,9 +229,12 @@ export function newStep(path: PathRun, step: Omit<Step, "status" | "grounding">)
   return created;
 }
 
-export async function workiq(ctx: Ctx, step: Step, name: string, args: Record<string, unknown>): Promise<unknown> {
+export async function workiq(ctx: Ctx, path: PathRun, step: Step, name: string, args: Record<string, unknown>): Promise<unknown> {
   return ctx.limit(async () => {
     step.startMs = Math.round(performance.now() - ctx.t0);
+    step.workiqCredits = WORKIQ_CREDITS_PER_ACTION;
+    path.workiqActions = (path.workiqActions ?? 0) + 1;
+    path.workiqCredits = roundCredits((path.workiqActions) * WORKIQ_CREDITS_PER_ACTION);
     try {
       const { data, trace } = await ctx.session.call(name, args, ctx.signal);
       step.transport = trace;
@@ -251,7 +268,7 @@ export async function readWholeFile(ctx: Ctx, path: PathRun, idPrefix: string, f
     let texts: { pageNumber: number; text: string }[] = [];
     let missing: number[] | undefined;
     try {
-      const data = await workiq(ctx, step, "call_function",
+      const data = await workiq(ctx, path, step, "call_function",
         { functionUrl: "/sharepoint/get_document_pages", jsonBody: { siteKey: key, driveId: file.driveId, itemId: file.itemId, pageNumbers: numbers } });
       texts = pageTexts(data);
       missing = missingPages(data);
@@ -297,8 +314,8 @@ export function summarize(files: Record<PathKey, RetrievedFile[]>, outOfScope: {
     const excerpts = path.steps.reduce((n, s) => n + s.grounding.filter((g) => g.kind === "excerpt").length, 0);
     const K = key.toUpperCase();
     statements.push(l(
-      `${K} : ${path.turns} tour(s) du modèle, ${path.toolCalls ?? 0} appel(s) d'outil, ${path.searches ?? 0} recherche(s) sur ${run.maxSearches} autorisée(s)${path.searchesRefused ? ` (${path.searchesRefused} refusée(s))` : ""}, ${excerpts} extrait(s) indexé(s) reçu(s), ${p.read} page(s) lue(s) (${p.sent} renvoyée(s) au modèle, ${p.sentChars} caractères), ${path.llmChars} caractères envoyés au LLM en cumulé${path.truncated ? " ; tronqué par le budget du document complet" : ""}.`,
-      `${K}: ${path.turns} model turn(s), ${path.toolCalls ?? 0} tool call(s), ${path.searches ?? 0} search(es) of ${run.maxSearches} allowed${path.searchesRefused ? ` (${path.searchesRefused} refused)` : ""}, ${excerpts} indexed excerpt(s) received, ${p.read} page(s) read (${p.sent} returned to the model, ${p.sentChars} characters), ${path.llmChars} characters sent to the LLM in total${path.truncated ? "; truncated by the full-document budget" : ""}.`));
+      `${K} : ${path.turns} tour(s) du modèle, ${path.toolCalls ?? 0} appel(s) d'outil, ${path.searches ?? 0} recherche(s) sur ${run.maxSearches} autorisée(s)${path.searchesRefused ? ` (${path.searchesRefused} refusée(s))` : ""}, ${excerpts} extrait(s) indexé(s) reçu(s), ${p.read} page(s) lue(s) (${p.sent} renvoyée(s) au modèle, ${p.sentChars} caractères), ${path.llmChars} caractères envoyés au LLM en cumulé, ${path.workiqActions ?? 0} action(s) Work IQ (${path.workiqCredits ?? 0} crédit(s))${path.truncated ? " ; tronqué par le budget du document complet" : ""}.`,
+      `${K}: ${path.turns} model turn(s), ${path.toolCalls ?? 0} tool call(s), ${path.searches ?? 0} search(es) of ${run.maxSearches} allowed${path.searchesRefused ? ` (${path.searchesRefused} refused)` : ""}, ${excerpts} indexed excerpt(s) received, ${p.read} page(s) read (${p.sent} returned to the model, ${p.sentChars} characters), ${path.llmChars} characters sent to the LLM in total, ${path.workiqActions ?? 0} Work IQ action(s) (${path.workiqCredits ?? 0} credit(s))${path.truncated ? "; truncated by the full-document budget" : ""}.`));
   }
   if (run.b.scopeWarnings) statements.push(l(`Garde de périmètre : ${run.b.scopeWarnings} appel(s) retrieve de l'agent B hors du profil (signalés, non bloqués, comme dans le sample).`,
     `Scope guard: ${run.b.scopeWarnings} agent B retrieve call(s) outside the profile (flagged, not blocked, as in the sample).`));

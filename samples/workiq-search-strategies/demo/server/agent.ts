@@ -124,6 +124,8 @@ export async function runAgent(parent: Ctx, path: PathRun, prompt: string, scope
   path.scopeWarnings = 0;
   path.searches = 0;
   path.searchesRefused = 0;
+  path.workiqActions = 0;
+  path.workiqCredits = 0;
   path.truncated = kind === "c" ? false : undefined;
   const count = (trace?: ModelCall) => {
     if (!trace?.request) return;
@@ -161,7 +163,7 @@ export async function runAgent(parent: Ctx, path: PathRun, prompt: string, scope
       siteKeys.set(site, (async () => {
         const keyStep = newStep(path, { id: `${step.id}.0`, turn: step.turn, label: l("Clé du site (côté serveur, pour read_full_document)", "Site key (server side, for read_full_document)"),
           operation: "/sharepoint/get_site_key", scope: l(site, site), filtered: true });
-        const key = siteKey(await workiq(ctx, keyStep, "call_function", { functionUrl: "/sharepoint/get_site_key", jsonBody: { siteUrl: site } }));
+        const key = siteKey(await workiq(ctx, path, keyStep, "call_function", { functionUrl: "/sharepoint/get_site_key", jsonBody: { siteUrl: site } }));
         if (!key) { keyStep.status = "error"; keyStep.error = "Site key not found in the Work IQ response"; throw new Error(keyStep.error); }
         keyStep.status = "done";
         keyStep.grounding.push({ kind: "site-key", text: key, fed: false, use: l("Identifiant technique : non transmis au modèle", "Technical identifier: not sent to the model") });
@@ -285,7 +287,7 @@ export async function runAgent(parent: Ctx, path: PathRun, prompt: string, scope
     if (kind === "b" && name === "retrieve" && !filtered) path.scopeWarnings! += 1;
     let data: unknown;
     try {
-      data = await workiq(ctx, step, name, sent);
+      data = await workiq(ctx, path, step, name, sent);
     } catch (error) {
       return finish(`Error: ${errorMessage(error)}`);
     }

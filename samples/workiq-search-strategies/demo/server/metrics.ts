@@ -1,7 +1,7 @@
 // Exportable per-run measures, kept in memory for the server session. No document content: no excerpt, page text,
 // answer or tool payload; only the user's question, counts, timings, file names and grading verdicts.
 import type { Usage } from "./model.ts";
-import type { Comparison, PathKey, PathRun } from "./pipeline.ts";
+import { WORKIQ_CREDITS_PER_ACTION, type Comparison, type PathKey, type PathRun } from "./pipeline.ts";
 import type { CitationVerdict, Grade } from "./usecase.ts";
 
 export interface PathMetrics {
@@ -15,6 +15,9 @@ export interface PathMetrics {
   /** Searches run (retrieve, semantic_search) and refused by the per-path cap. */
   searches: number;
   searchesRefused: number;
+  /** Work IQ tool calls sent and their credits (WORKIQ_CREDITS_PER_ACTION each; model calls not included). */
+  workiqActions: number;
+  workiqCredits: number;
   usage?: Usage;
   state?: "chained" | "replay";
   excerpts: number;
@@ -54,6 +57,8 @@ export const timingNote = {
   en: "durationMs: from the comparison launch to the path's answer, opening the shared Work IQ connection included; excludes the time an orchestrator would spend choosing the search strategy before starting it.",
 };
 
+export const creditsNote = "workiqCredits: WORKIQ_CREDITS_PER_ACTION per Work IQ tool call sent (retrieve, each call_function, each get_document_pages batch of read_full_document); refused searches cost 0; model calls are billed separately; ask is not used (priced differently). Rate is an assumption: check current Work IQ pricing.";
+
 function gradeOf(grade: Grade | undefined): PathMetrics["grade"] {
   if (!grade) return undefined;
   return { factsFound: grade.found, factsTotal: grade.total, citation: grade.citation, evidence: grade.evidence,
@@ -68,6 +73,7 @@ function pathMetrics(path: PathRun, grade: Grade | undefined): PathMetrics {
   return {
     status: path.status, tools, durationMs: path.durationMs, llmChars: path.llmChars, llmCalls: path.llmCalls, toolCalls: path.toolCalls ?? 0,
     searches: path.searches ?? 0, searchesRefused: path.searchesRefused ?? 0,
+    workiqActions: path.workiqActions ?? 0, workiqCredits: path.workiqCredits ?? 0,
     usage: path.usage, state: path.state,
     excerpts: path.steps.reduce((n, s) => n + (s.grounding ?? []).filter((g) => g.kind === "excerpt").length, 0),
     pagesRead: docs.reduce((n, d) => n + d.read.length, 0), pagesSent: docs.reduce((n, d) => n + d.sent.length, 0),
@@ -88,5 +94,6 @@ export function runMetrics(run: Comparison): RunMetrics {
 /** The export file: every finished run of this server session, oldest first. */
 export function metricsExport(runs: RunMetrics[]) {
   return { kind: "workiq-demo-metrics", version: 1, exportedAt: new Date().toISOString(), timing: timingNote,
+    credits: { perAction: WORKIQ_CREDITS_PER_ACTION, note: creditsNote },
     content: "Aucun contenu de document / No document content", runs };
 }
